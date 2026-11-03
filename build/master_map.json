@@ -1,0 +1,10007 @@
+[
+ {
+  "n": 1,
+  "texts": [
+   {
+    "t": "WooCommerce",
+    "x": 10.75,
+    "y": 1.36,
+    "w": 1.85,
+    "h": 0.34
+   },
+   {
+    "t": "COURSE SLIDES  ·  WSQ",
+    "x": 0.9,
+    "y": 2.3,
+    "w": 12.0,
+    "h": 0.6
+   },
+   {
+    "t": "AI for eCommerce",
+    "x": 0.9,
+    "y": 2.85,
+    "w": 12.0,
+    "h": 1.9
+   },
+   {
+    "t": "WSQ Course Code: TGS-2026064474\nConducted by Tertiary Infotech Academy Pte Ltd  ·  UEN 201200696W",
+    "x": 0.9,
+    "y": 5.05,
+    "w": 12.0,
+    "h": 1.4
+   },
+   {
+    "t": "Version v16.0  ·  30 October 2026",
+    "x": 0.9,
+    "y": 6.5,
+    "w": 12.0,
+    "h": 0.4
+   },
+   {
+    "t": "© 2026 Tertiary Infotech Academy Pte Ltd. All rights reserved.  ·  www.tertiarycourses.com.sg",
+    "x": 0.9,
+    "y": 6.85,
+    "w": 12.0,
+    "h": 0.34
+   }
+  ],
+  "pics": [
+   {
+    "file": "s001_1.png",
+    "x": 0.85,
+    "y": 0.7,
+    "w": 1.05,
+    "h": 1.05
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 2,
+  "texts": [
+   {
+    "t": "COURSE ADMINISTRATION",
+    "x": 1.25,
+    "y": 2.55,
+    "w": 11.0,
+    "h": 0.6
+   },
+   {
+    "t": "Welcome & Housekeeping",
+    "x": 1.25,
+    "y": 3.0,
+    "w": 11.4,
+    "h": 1.6
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 3,
+  "texts": [
+   {
+    "t": "TRAQOM · SSG DIGITAL ATTENDANCE",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Digital Attendance (Mandatory)",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "MORNING (AM)\nScan on arrival",
+    "x": 1.01,
+    "y": 4.1,
+    "w": 3.33,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 4.46,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "AFTERNOON (PM)\nScan after lunch",
+    "x": 5.0,
+    "y": 4.1,
+    "w": 3.33,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 8.45,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "ASSESSMENT\nScan before you begin",
+    "x": 8.99,
+    "y": 4.1,
+    "w": 3.33,
+    "h": 1.45
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 4,
+  "texts": [
+   {
+    "t": "TRAQOM · SSG DIGITAL ATTENDANCE",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "How Digital Attendance Works",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Mandatory for WSQ funding\nAM, PM and Assessment attendance must all be taken on the training day.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "The QR code\nThe trainer or administrator displays the QR code generated from the SSG portal.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "How to submit\nScan the QR code with your mobile phone camera and submit your attendance.",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "75% minimum\nAt least 75% attendance is required to be eligible for assessment and funding.",
+    "x": 7.89,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 5,
+  "texts": [
+   {
+    "t": "YOUR TRAINER · GENERAL",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "About the Trainer",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "p?",
+    "x": 1.82,
+    "y": 2.93,
+    "w": 1.7,
+    "h": 0.84
+   },
+   {
+    "t": "NAME PATRICK FOO\n____________________________________________",
+    "x": 5.22,
+    "y": 1.98,
+    "w": 7.0,
+    "h": 0.55
+   },
+   {
+    "t": "TITLE / DESIGNATION Certified trainer and courseware developer\n____________________________________________",
+    "x": 5.22,
+    "y": 2.8,
+    "w": 7.0,
+    "h": 0.55
+   },
+   {
+    "t": "QUALIFICATIONS ACTA(ACLP / DDDLP\n____________________________________________",
+    "x": 5.22,
+    "y": 3.62,
+    "w": 7.0,
+    "h": 0.55
+   },
+   {
+    "t": "AREAS OF EXPERTISE Work with AI (Claude/Gemini/ChatGPT), WordPress Web design, and WooCommerce & Shopify eCommerce, Xero Accounting setups, Search & Generative Engine Optimisation _________________________________________",
+    "x": 5.22,
+    "y": 4.36,
+    "w": 7.0,
+    "h": 0.69
+   },
+   {
+    "t": "TRAINING & INDUSTRY EXPERIENCE Over 20 in various industries covering mentioned specialties_______________________",
+    "x": 5.22,
+    "y": 5.27,
+    "w": 7.0,
+    "h": 0.5
+   },
+   {
+    "t": "CONTACT WhatsApp: 9817 3260\u000bEmail: patrick@businessonlinecentre.com\n\n____________________________________________",
+    "x": 5.22,
+    "y": 5.86,
+    "w": 7.0,
+    "h": 0.96
+   },
+   {
+    "t": "Patrick Foo",
+    "x": 0.6,
+    "y": 4.03,
+    "w": 3.6,
+    "h": 0.6
+   },
+   {
+    "t": "ACTA/DDDLP",
+    "x": 0.6,
+    "y": 4.58,
+    "w": 3.6,
+    "h": 0.4
+   }
+  ],
+  "pics": [
+   {
+    "file": "s005_1.png",
+    "x": 2.2,
+    "y": 3.03,
+    "w": 0.49,
+    "h": 0.49
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 6,
+  "texts": [
+   {
+    "t": "YOUR TRAINER",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "About the Trainer",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "AA",
+    "x": 1.82,
+    "y": 2.5,
+    "w": 1.7,
+    "h": 1.7
+   },
+   {
+    "t": "Dr. Alfred Ang",
+    "x": 1.0,
+    "y": 4.55,
+    "w": 3.35,
+    "h": 0.6
+   },
+   {
+    "t": "Principal Trainer\nTertiary Infotech Academy Pte Ltd",
+    "x": 1.0,
+    "y": 5.2,
+    "w": 3.35,
+    "h": 1.2
+   },
+   {
+    "t": "ROLE\nPrincipal Trainer, Tertiary Infotech Academy Pte Ltd",
+    "x": 5.22,
+    "y": 1.95,
+    "w": 7.0,
+    "h": 1.02
+   },
+   {
+    "t": "EXPERTISE\neCommerce, WordPress and WooCommerce content management systems.",
+    "x": 5.22,
+    "y": 3.17,
+    "w": 7.0,
+    "h": 1.02
+   },
+   {
+    "t": "DELIVERS\nWSQ courses on eCommerce, web development, digital marketing and data analytics.",
+    "x": 5.22,
+    "y": 4.4,
+    "w": 7.0,
+    "h": 1.02
+   },
+   {
+    "t": "FOUNDER\nFounder and lead instructor at Tertiary Infotech / Tertiary Courses.",
+    "x": 5.22,
+    "y": 5.62,
+    "w": 7.0,
+    "h": 1.02
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 7,
+  "texts": [
+   {
+    "t": "ICE-BREAKER",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Let's Know Each Other",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Who you are\nYour name, your organisation and the role you play there.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 10.31,
+    "h": 1.22
+   },
+   {
+    "t": "What you've used\nYour experience with WordPress, eCommerce or running an online store.",
+    "x": 1.93,
+    "y": 3.77,
+    "w": 10.31,
+    "h": 1.22
+   },
+   {
+    "t": "What you'll sell\nOne product or business you would like to sell online by the end of today.",
+    "x": 1.93,
+    "y": 5.45,
+    "w": 10.31,
+    "h": 1.22
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 8,
+  "texts": [
+   {
+    "t": "HOUSEKEEPING",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Ground Rules",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Set your mobile phone to silent mode.",
+    "x": 1.93,
+    "y": 2.05,
+    "w": 4.34,
+    "h": 1.26
+   },
+   {
+    "t": "Participate actively — no question is too small.",
+    "x": 7.89,
+    "y": 2.05,
+    "w": 4.34,
+    "h": 1.26
+   },
+   {
+    "t": "Mutual respect: agree to disagree.",
+    "x": 1.93,
+    "y": 3.73,
+    "w": 4.34,
+    "h": 1.26
+   },
+   {
+    "t": "One conversation at a time.",
+    "x": 7.89,
+    "y": 3.73,
+    "w": 4.34,
+    "h": 1.26
+   },
+   {
+    "t": "Be punctual; return from breaks on time.",
+    "x": 1.93,
+    "y": 5.41,
+    "w": 4.34,
+    "h": 1.26
+   },
+   {
+    "t": "75% attendance is required.",
+    "x": 7.89,
+    "y": 5.41,
+    "w": 4.34,
+    "h": 1.26
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 9,
+  "texts": [
+   {
+    "t": "BEFORE WE START",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Prerequisite",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Basic WordPress\nBasic WordPress operation is assumed in this course.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Comfortable with a browser\nYou can navigate a WordPress admin dashboard and upload an image.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "A store to build\nBring a product idea — you will build a real catalogue around it today.",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "No coding required\nEverything in this course is done through the WooCommerce interface.",
+    "x": 7.89,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 10,
+  "texts": [
+   {
+    "t": "COURSE PORTAL",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   }
+  ],
+  "pics": [
+   {
+    "file": "s010_1.png",
+    "x": 0.8,
+    "y": 1.08,
+    "w": 11.43,
+    "h": 5.78
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 11,
+  "texts": [
+   {
+    "t": "COURSE PORTAL",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Download Your Course Material",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "🔒  lms-tms.tertiaryinfotech.com",
+    "x": 2.13,
+    "y": 2.07,
+    "w": 4.9,
+    "h": 0.29
+   },
+   {
+    "t": "Tertiary Infotech  ·  LMS / TMS",
+    "x": 1.13,
+    "y": 2.47,
+    "w": 6.0,
+    "h": 0.72
+   },
+   {
+    "t": "MY COURSES",
+    "x": 1.13,
+    "y": 3.37,
+    "w": 5.94,
+    "h": 0.35
+   },
+   {
+    "t": "AI for eCommerce\nTGS-2026064474",
+    "x": 1.37,
+    "y": 3.73,
+    "w": 5.4,
+    "h": 0.78
+   },
+   {
+    "t": "PDF",
+    "x": 1.21,
+    "y": 4.77,
+    "w": 0.42,
+    "h": 0.32
+   },
+   {
+    "t": "Learner Slides",
+    "x": 1.75,
+    "y": 4.7,
+    "w": 3.2,
+    "h": 0.46
+   },
+   {
+    "t": "⤓ Download",
+    "x": 6.0,
+    "y": 4.78,
+    "w": 0.95,
+    "h": 0.3
+   },
+   {
+    "t": "PDF",
+    "x": 1.21,
+    "y": 5.33,
+    "w": 0.42,
+    "h": 0.32
+   },
+   {
+    "t": "Learner Guide",
+    "x": 1.75,
+    "y": 5.26,
+    "w": 3.2,
+    "h": 0.46
+   },
+   {
+    "t": "⤓ Download",
+    "x": 6.0,
+    "y": 5.34,
+    "w": 0.95,
+    "h": 0.3
+   },
+   {
+    "t": "PDF",
+    "x": 1.21,
+    "y": 5.89,
+    "w": 0.42,
+    "h": 0.32
+   },
+   {
+    "t": "Lesson Plan",
+    "x": 1.75,
+    "y": 5.82,
+    "w": 3.2,
+    "h": 0.46
+   },
+   {
+    "t": "⤓ Download",
+    "x": 6.0,
+    "y": 5.9,
+    "w": 0.95,
+    "h": 0.3
+   },
+   {
+    "t": "Go to lms-tms.tertiaryinfotech.com\nOpen the portal in any browser.",
+    "x": 8.58,
+    "y": 1.95,
+    "w": 3.7,
+    "h": 0.78
+   },
+   {
+    "t": "Log in with your registered email\nThe same address used to enrol.",
+    "x": 8.58,
+    "y": 2.89,
+    "w": 3.7,
+    "h": 0.78
+   },
+   {
+    "t": "Open this course\nAI for eCommerce.",
+    "x": 8.58,
+    "y": 3.83,
+    "w": 3.7,
+    "h": 0.78
+   },
+   {
+    "t": "Download the material\nSlides, Learner Guide and Lesson Plan.",
+    "x": 8.58,
+    "y": 4.78,
+    "w": 3.7,
+    "h": 0.78
+   },
+   {
+    "t": "Keep them open in class\nThe assessment is open book.",
+    "x": 8.58,
+    "y": 5.72,
+    "w": 3.7,
+    "h": 0.78
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 12,
+  "texts": [
+   {
+    "t": "SKILLS FRAMEWORK",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Skills Framework — TSC",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "TSC Title\nContent Management System Utilisation",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "TSC Code\nRET-CIE-4002-1.1",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Sector\nRetail",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Proficiency\nLevel 4 — Manage the utilisation of content management systems to create, curate and publish web content, measure performance and recommend improvements.",
+    "x": 7.89,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 13,
+  "texts": [
+   {
+    "t": "WHAT THIS COURSE DEVELOPS  ·  A1–A3",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "TSC Abilities — Assessed by the Practical Performance",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "A1\nMonitor adherence to content management policies, guidelines and permissions on content management",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 10.31,
+    "h": 1.22
+   },
+   {
+    "t": "A2\nDevelop and review metrics to measure performance of content management systems",
+    "x": 1.93,
+    "y": 3.77,
+    "w": 10.31,
+    "h": 1.22
+   },
+   {
+    "t": "A3\nRecommend areas for improvements for a better customer experience in terms of organisation's web properties and assets",
+    "x": 1.93,
+    "y": 5.45,
+    "w": 10.31,
+    "h": 1.22
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 14,
+  "texts": [
+   {
+    "t": "WHAT THIS COURSE DEVELOPS  ·  A4–A6",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "TSC Abilities — Assessed by the Practical Performance (cont.)",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "A4\nEnsure smooth maintenance and consistent updates of content management systems",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 10.31,
+    "h": 1.22
+   },
+   {
+    "t": "A5\nHighlight and resolve issues related to content management systems",
+    "x": 1.93,
+    "y": 3.77,
+    "w": 10.31,
+    "h": 1.22
+   },
+   {
+    "t": "A6\nEdit and curate web content",
+    "x": 1.93,
+    "y": 5.45,
+    "w": 10.31,
+    "h": 1.22
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 15,
+  "texts": [
+   {
+    "t": "WHAT THIS COURSE DEVELOPS  ·  K1–K4",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "TSC Knowledge — Assessed by Oral Questioning",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "K1\nContent management policies, guidelines and permissions on content management",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 10.31,
+    "h": 0.8
+   },
+   {
+    "t": "K2\nWeb content for deployment",
+    "x": 1.93,
+    "y": 3.35,
+    "w": 10.31,
+    "h": 0.8
+   },
+   {
+    "t": "K3\nOrganisation's web properties and assets",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 10.31,
+    "h": 0.8
+   },
+   {
+    "t": "K4\nCreation and curation of web content guidelines",
+    "x": 1.93,
+    "y": 5.87,
+    "w": 10.31,
+    "h": 0.8
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 16,
+  "texts": [
+   {
+    "t": "WHAT THIS COURSE DEVELOPS  ·  K5–K7",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "TSC Knowledge — Assessed by Oral Questioning (cont.)",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "K5\nWeb content and platform management systems",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 10.31,
+    "h": 1.22
+   },
+   {
+    "t": "K6\nTypes of performance metrics of content management systems",
+    "x": 1.93,
+    "y": 3.77,
+    "w": 10.31,
+    "h": 1.22
+   },
+   {
+    "t": "K7\nCriteria for evaluating metrics to measure performance of content management systems",
+    "x": 1.93,
+    "y": 5.45,
+    "w": 10.31,
+    "h": 1.22
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 17,
+  "texts": [
+   {
+    "t": "SCHEDULE · DAY 1 · 9:30am – 6:30pm",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Lesson Plan — Day 1",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Morning  ·  9:30am – 12:30pm",
+    "x": 1.1,
+    "y": 2.15,
+    "w": 5.2,
+    "h": 0.4
+   },
+   {
+    "t": "Afternoon  ·  1:30pm – 6:30pm",
+    "x": 7.2,
+    "y": 2.15,
+    "w": 5.0,
+    "h": 0.4
+   },
+   {
+    "t": "–  Digital Attendance (AM) · Introductions\n–  Learning outcomes, outline & TSC briefing\n–  Topic 1: AI for WordPress and WooCommerce\n–  Topic 2: Overview of WooCommerce CMS  (LO1)\n–  Lab 1: Set Up Your WooCommerce Store\n–  Coffee Break — 15 mins\n–  Topic 3: Manage Products  (LO2, LO3)\n–  Lab 2: Create and Curate a Simple Product\n–  Lunch Break — 1 hour",
+    "x": 1.1,
+    "y": 2.7,
+    "w": 5.2,
+    "h": 3.34
+   },
+   {
+    "t": "–  Digital Attendance (PM)\n–  Lab 3: Variable Product · Lab 4: Curate Catalogue\n–  Topic 4: Payments & Shipping  (LO4)  ·  Lab 5\n–  Coffee Break — 15 mins\n–  Topic 5: Manage Sales  (LO5)  ·  Lab 6\n–  Topic 6: Manage Performance  (LO6)  ·  Lab 7\n–  Topic 7: SEO in the Age of AI Search\n–  Course Feedback & TRAQOM Survey\n–  Final Assessment — PP (75 min) + OQ (15 min)",
+    "x": 7.2,
+    "y": 2.7,
+    "w": 5.05,
+    "h": 3.34
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 18,
+  "texts": [
+   {
+    "t": "WHAT YOU'LL ACHIEVE",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Learning Outcomes",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "LO1 · Setup and monitor\nSetup and monitor WooCommerce CMS to ensure adherence to guidelines and policies. (A1, K1)",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 10.31,
+    "h": 0.38
+   },
+   {
+    "t": "LO2 · Edit and curate\nEdit and curate product website on WooCommerce CMS. (A6, K2, K4)",
+    "x": 1.93,
+    "y": 2.93,
+    "w": 10.31,
+    "h": 0.38
+   },
+   {
+    "t": "LO3 · Maintain content\nMaintain product web content on WooCommerce CMS. (A4, K2, K4)",
+    "x": 1.93,
+    "y": 3.77,
+    "w": 10.31,
+    "h": 0.38
+   },
+   {
+    "t": "LO4 · Payments & shipping\nRecommend payment and shipping methods to improve customer experience. (A3, K3)",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 10.31,
+    "h": 0.38
+   },
+   {
+    "t": "LO5 · Manage issues\nManage issues such as sales, out-of-stock and promotion. (A5, K5)",
+    "x": 1.93,
+    "y": 5.45,
+    "w": 10.31,
+    "h": 0.38
+   },
+   {
+    "t": "LO6 · Manage performance\nManage WooCommerce CMS performance. (A2, K6, K7)",
+    "x": 1.93,
+    "y": 6.29,
+    "w": 10.31,
+    "h": 0.38
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 19,
+  "texts": [
+   {
+    "t": "SEVEN TOPICS · ONE DAY · SEVEN HANDS-ON LABS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Course Outline",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Topic 1 — AI for WordPress and WooCommerce\nAI tools, effective prompts, WordPress AI connectors and AI features in the editor.",
+    "x": 1.93,
+    "y": 1.9,
+    "w": 8.6,
+    "h": 0.62
+   },
+   {
+    "t": "AI",
+    "x": 10.6,
+    "y": 1.9,
+    "w": 1.8,
+    "h": 0.62
+   },
+   {
+    "t": "Topic 2 — Overview of WooCommerce CMS\nSetup, themes, widgets, shortcodes, settings, currency and tax.",
+    "x": 1.93,
+    "y": 2.6,
+    "w": 8.6,
+    "h": 0.62
+   },
+   {
+    "t": "WOOCOMMERCE",
+    "x": 10.6,
+    "y": 2.6,
+    "w": 1.8,
+    "h": 0.62
+   },
+   {
+    "t": "Topic 3 — Manage Products\nProduct types, images, variations, categories, attributes, up-sells and CSV import.",
+    "x": 1.93,
+    "y": 3.3,
+    "w": 8.6,
+    "h": 0.62
+   },
+   {
+    "t": "WOOCOMMERCE",
+    "x": 10.6,
+    "y": 3.3,
+    "w": 1.8,
+    "h": 0.62
+   },
+   {
+    "t": "Topic 4 — Payments & Shipping\nPayment gateways, shipping zones, flat rate, free shipping and local pickup.",
+    "x": 1.93,
+    "y": 4.0,
+    "w": 8.6,
+    "h": 0.62
+   },
+   {
+    "t": "WOOCOMMERCE",
+    "x": 10.6,
+    "y": 4.0,
+    "w": 1.8,
+    "h": 0.62
+   },
+   {
+    "t": "Topic 5 — Manage Sales\nOrders, statuses, refunds, restocking, coupons and promotions.",
+    "x": 1.93,
+    "y": 4.7,
+    "w": 8.6,
+    "h": 0.62
+   },
+   {
+    "t": "WOOCOMMERCE",
+    "x": 10.6,
+    "y": 4.7,
+    "w": 1.8,
+    "h": 0.62
+   },
+   {
+    "t": "Topic 6 — Manage Performance\nSales, customer and stock reports, dashboard widgets and Google Analytics.",
+    "x": 1.93,
+    "y": 5.4,
+    "w": 8.6,
+    "h": 0.62
+   },
+   {
+    "t": "WOOCOMMERCE",
+    "x": 10.6,
+    "y": 5.4,
+    "w": 1.8,
+    "h": 0.62
+   },
+   {
+    "t": "Topic 7 — SEO in the Age of AI Search\nHow search works, SEO / AEO / GEO, E-E-A-T, AI for SEO and on-page SEO.",
+    "x": 1.93,
+    "y": 6.1,
+    "w": 8.6,
+    "h": 0.62
+   },
+   {
+    "t": "SEO",
+    "x": 10.6,
+    "y": 6.1,
+    "w": 1.8,
+    "h": 0.62
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 20,
+  "texts": [
+   {
+    "t": "WHAT YOU'LL BUILD  ·  https://woocommerce.com",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Hands-On Labs on WooCommerce",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Morning · Labs 1–2",
+    "x": 1.1,
+    "y": 2.2,
+    "w": 3.2,
+    "h": 0.6
+   },
+   {
+    "t": "•  Set up your WooCommerce store\n•  Configure currency and tax\n•  Create your first product",
+    "x": 1.1,
+    "y": 2.95,
+    "w": 3.2,
+    "h": 3.4
+   },
+   {
+    "t": "Afternoon · Labs 3–5",
+    "x": 5.25,
+    "y": 2.2,
+    "w": 3.2,
+    "h": 0.6
+   },
+   {
+    "t": "•  Build a variable product\n•  Curate the catalogue & CSV import\n•  Payments and shipping zones",
+    "x": 5.25,
+    "y": 2.95,
+    "w": 3.2,
+    "h": 3.4
+   },
+   {
+    "t": "Afternoon · Labs 6–7",
+    "x": 9.4,
+    "y": 2.2,
+    "w": 3.2,
+    "h": 0.6
+   },
+   {
+    "t": "•  Orders, refunds and coupons\n•  Reports and dashboard widgets\n•  Google Analytics integration",
+    "x": 9.4,
+    "y": 2.95,
+    "w": 3.2,
+    "h": 3.4
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 21,
+  "texts": [
+   {
+    "t": "HANDS-ON LAB ENVIRONMENT · TERTIARYTRAINING.COM",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Lab Environment — Demo WordPress Sites",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Your demo site\nEach learner is assigned ONE demo site by the trainer: wp1.tertiarytraining.com – wp5.tertiarytraining.com.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Log in\nOpen your site's /wp-admin page — Username: admin · Password: admin12345. For example https://wp1.tertiarytraining.com/wp-admin.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "The demo store\nAll seven labs build Harbour & Co — a small Singapore apparel and accessories retailer going online. The Practical Performance uses the same retailer, so the labs rehearse the assessment.",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Reset each class\nThe sites are wiped and re-imaged before every class — experiment freely; nothing you do can break anything that matters.",
+    "x": 7.89,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 22,
+  "texts": [
+   {
+    "t": "BEFORE YOU BEGIN",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Briefing for Assessment",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Place phones and other materials under the table or on the floor.",
+    "x": 1.93,
+    "y": 2.05,
+    "w": 4.34,
+    "h": 1.26
+   },
+   {
+    "t": "No photos or recording of assessment scripts.",
+    "x": 7.89,
+    "y": 2.05,
+    "w": 4.34,
+    "h": 1.26
+   },
+   {
+    "t": "No discussion during the assessment.",
+    "x": 1.93,
+    "y": 3.73,
+    "w": 4.34,
+    "h": 1.26
+   },
+   {
+    "t": "Use a black or blue pen for hard-copy assessments.",
+    "x": 7.89,
+    "y": 3.73,
+    "w": 4.34,
+    "h": 1.26
+   },
+   {
+    "t": "No liquid paper or correction tape.",
+    "x": 1.93,
+    "y": 5.41,
+    "w": 4.34,
+    "h": 1.26
+   },
+   {
+    "t": "Scripts are collected when the time is up.",
+    "x": 7.89,
+    "y": 5.41,
+    "w": 4.34,
+    "h": 1.26
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 23,
+  "texts": [
+   {
+    "t": "ASSESSMENT · 90 MINUTES TOTAL · END OF DAY",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Final Assessment",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Practical Performance — 75 min",
+    "x": 1.1,
+    "y": 2.2,
+    "w": 3.2,
+    "h": 0.6
+   },
+   {
+    "t": "•  Build and manage a WooCommerce store\n•  Assesses abilities A1–A6\n•  Open book, done individually",
+    "x": 1.1,
+    "y": 2.95,
+    "w": 3.2,
+    "h": 3.4
+   },
+   {
+    "t": "Oral Questioning — 15 min",
+    "x": 5.25,
+    "y": 2.2,
+    "w": 3.2,
+    "h": 0.6
+   },
+   {
+    "t": "•  Open-ended questions, 1:1\n•  Assesses knowledge K1–K7\n•  Open book",
+    "x": 5.25,
+    "y": 2.95,
+    "w": 3.2,
+    "h": 3.4
+   },
+   {
+    "t": "What you may use",
+    "x": 9.4,
+    "y": 2.2,
+    "w": 3.2,
+    "h": 0.6
+   },
+   {
+    "t": "•  The course slides\n•  Your Learner Guide\n•  Approved materials only\n•  An appeal process is available",
+    "x": 9.4,
+    "y": 2.95,
+    "w": 3.2,
+    "h": 3.4
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 24,
+  "texts": [
+   {
+    "t": "ON ASSESSMENT DAY",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Assessment Flow",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "TRAQOM survey — scan the QR code on the LMS",
+    "x": 1.01,
+    "y": 4.1,
+    "w": 1.33,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 2.46,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "Assessment digital attendance — scan the SSG QR",
+    "x": 3.0,
+    "y": 4.1,
+    "w": 1.33,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 4.46,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "Complete the Practical Performance — 75 min",
+    "x": 5.0,
+    "y": 4.1,
+    "w": 1.33,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 6.46,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "Answer the Oral Questioning — 15 min, 1:1",
+    "x": 7.0,
+    "y": 4.1,
+    "w": 1.33,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 8.45,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "Submit your work as directed",
+    "x": 8.99,
+    "y": 4.1,
+    "w": 1.33,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 10.45,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "Sign the Assessment Summary Record",
+    "x": 10.98,
+    "y": 4.1,
+    "w": 1.33,
+    "h": 1.45
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 25,
+  "texts": [
+   {
+    "t": "WSQ FUNDING REQUIREMENTS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Criteria for Funding",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Attendance\nMinimum attendance rate of 75% based on the SSG Digital Attendance record.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Assessment\nComplete the assessment and be assessed as 'Competent'.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Digital attendance\nAM, PM and Assessment attendance must all be taken.",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "TRAQOM survey\nComplete the mandatory feedback survey on the LMS.",
+    "x": 7.89,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 26,
+  "texts": [
+   {
+    "t": "DAY 1",
+    "x": 1.25,
+    "y": 2.55,
+    "w": 11.0,
+    "h": 0.6
+   },
+   {
+    "t": "Building, Running and Measuring a WooCommerce Store",
+    "x": 1.25,
+    "y": 3.0,
+    "w": 11.4,
+    "h": 1.6
+   },
+   {
+    "t": "Topics 1–7  ·  Seven hands-on labs  ·  Final assessment",
+    "x": 1.27,
+    "y": 4.55,
+    "w": 11.0,
+    "h": 0.8
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 27,
+  "texts": [
+   {
+    "t": "SECTION 1",
+    "x": 1.25,
+    "y": 2.55,
+    "w": 11.0,
+    "h": 0.6
+   },
+   {
+    "t": "Artificial Intelligence (AI)",
+    "x": 1.25,
+    "y": 3.0,
+    "w": 11.4,
+    "h": 1.0
+   },
+   {
+    "t": "Topic 1  ·  AI for WordPress and WooCommerce",
+    "x": 1.27,
+    "y": 4.1,
+    "w": 11.0,
+    "h": 0.8
+   },
+   {
+    "t": "AI",
+    "x": 10.0,
+    "y": 0.7,
+    "w": 2.8,
+    "h": 1.6
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 28,
+  "texts": [
+   {
+    "t": "TOPIC 1",
+    "x": 1.25,
+    "y": 2.55,
+    "w": 11.0,
+    "h": 0.6
+   },
+   {
+    "t": "AI for WordPress and WooCommerce",
+    "x": 1.25,
+    "y": 3.0,
+    "w": 11.4,
+    "h": 1.0
+   },
+   {
+    "t": "AI tools · Effective prompts · WordPress AI connectors · AI features in the editor",
+    "x": 1.27,
+    "y": 4.1,
+    "w": 11.0,
+    "h": 0.8
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 29,
+  "texts": [
+   {
+    "t": "TOPIC 01 · WHAT YOU'LL LEARN",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Key Concepts in This Topic",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Choosing an AI tool\nChatGPT, Gemini and Claude compared on strengths, ease of use and price.",
+    "x": 1.93,
+    "y": 2.05,
+    "w": 4.42,
+    "h": 1.22
+   },
+   {
+    "t": "Model tiers\nFrom fast and budget to heavy-duty models, for each provider.",
+    "x": 7.9,
+    "y": 2.05,
+    "w": 4.42,
+    "h": 1.22
+   },
+   {
+    "t": "Effective prompts\nRole, context, task, constraints, format and examples.",
+    "x": 1.93,
+    "y": 3.73,
+    "w": 4.42,
+    "h": 1.22
+   },
+   {
+    "t": "Prompting in practice\nGenerate a replacement About Us page in line with E-E-A-T.",
+    "x": 7.9,
+    "y": 3.73,
+    "w": 4.42,
+    "h": 1.22
+   },
+   {
+    "t": "WordPress AI Connectors\nConnect Google, Anthropic or OpenAI from Settings > Connectors (WordPress 7.0+).",
+    "x": 1.93,
+    "y": 5.41,
+    "w": 4.42,
+    "h": 1.22
+   },
+   {
+    "t": "AI in the editor\nEnable AI features, and know the WooCommerce Classic Editor limits.",
+    "x": 7.9,
+    "y": 5.41,
+    "w": 4.42,
+    "h": 1.22
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 30,
+  "texts": [
+   {
+    "t": "TOPIC 01 · CHOOSING A TOOL",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "ChatGPT, Gemini or Claude?",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   }
+  ],
+  "pics": [],
+  "tables": [
+   [
+    [
+     "Dimension",
+     "ChatGPT (OpenAI)",
+     "Google Gemini (Google)",
+     "Claude (Anthropic)"
+    ],
+    [
+     "Best Suited For",
+     "Generalist tool for daily tasks\nImage generation (DALL-E)\nComplex multi-step reasoning\nVoice interactions & custom GPTs",
+     "Deep integration with Google Workspace (Docs, Gmail, Drive)\nProcessing massive files/documents (up to 1M-2M context window)\nVideo/multimodal processing & YouTube research",
+     "Natural, human-like writing & long-form text editing\nComplex coding, refactoring & technical work\nDeep document analysis & instruction following"
+    ],
+    [
+     "Ease of Use",
+     "Very High\nExtremely intuitive interface, smooth mobile app, versatile cross-modality (voice, image, text) in one chat.",
+     "Very High\nMost seamless if you already use Google products—works directly inside your Docs, Gmail, and Drive without copy-pasting.",
+     "High\nClean, minimalist UI focused on text and code. Includes helpful project sidebars, though lacks native voice/image generation."
+    ],
+    [
+     "Free Tier",
+     "Free (Access to default models with message rate limits).",
+     "Free (Generous usage limits and web/search grounding).",
+     "Free (Strict rate limits on standard model)."
+    ],
+    [
+     "Individual Paid Tier",
+     "$20 / month (ChatGPT Plus)\nIncludes advanced voice, custom GPTs, DALL-E, higher limits.",
+     "$19.99 / month (Google AI Pro)\nIncludes 2TB–5TB Google One storage & Workspace integrations.",
+     "$20 / month (Claude Pro)\nDiscounted to ~$17/mo if billed annually. Includes higher limits & Claude Code access."
+    ]
+   ]
+  ]
+ },
+ {
+  "n": 31,
+  "texts": [
+   {
+    "t": "TOPIC 01 · CHOOSING A TOOL",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Which Tool for Which Job",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "ChatGPT",
+    "x": 1.15,
+    "y": 3.15,
+    "w": 3.2,
+    "h": 0.5
+   },
+   {
+    "t": "An all-in-one Swiss Army knife that handles images, voice chat, web searching and everyday broad assistance.",
+    "x": 1.15,
+    "y": 3.75,
+    "w": 3.2,
+    "h": 1.5
+   },
+   {
+    "t": "BEST FOR\nContent creation",
+    "x": 1.15,
+    "y": 5.0,
+    "w": 3.2,
+    "h": 1.0
+   },
+   {
+    "t": "Gemini",
+    "x": 5.1,
+    "y": 3.15,
+    "w": 3.2,
+    "h": 0.5
+   },
+   {
+    "t": "Use it within Google Workspace (Gmail, Docs, Drive), or to upload and summarise massive files, PDFs or videos.",
+    "x": 5.1,
+    "y": 3.75,
+    "w": 3.2,
+    "h": 1.5
+   },
+   {
+    "t": "BEST FOR\nSEO / GEO related",
+    "x": 5.1,
+    "y": 5.0,
+    "w": 3.2,
+    "h": 1.0
+   },
+   {
+    "t": "Claude",
+    "x": 9.05,
+    "y": 3.15,
+    "w": 3.2,
+    "h": 0.5
+   },
+   {
+    "t": "Choose it when the priority is writing quality, nuanced editing, long-form content or serious software engineering and coding.",
+    "x": 9.05,
+    "y": 3.75,
+    "w": 3.2,
+    "h": 1.5
+   },
+   {
+    "t": "BEST FOR\nMore detailed and complex requirements",
+    "x": 9.05,
+    "y": 5.0,
+    "w": 3.2,
+    "h": 1.0
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 32,
+  "texts": [
+   {
+    "t": "TOPIC 01 · CHOOSING A TOOL",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Models — Claude vs Gemini vs ChatGPT / Codex",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Ordered from least to most powerful — match the model tier to the task.",
+    "x": 0.85,
+    "y": 5.7,
+    "w": 11.63,
+    "h": 0.6
+   }
+  ],
+  "pics": [],
+  "tables": [
+   [
+    [
+     "Provider",
+     "Least Powerful\n(Fast / Budget)",
+     "Mid-Tier\n(Balanced)",
+     "Most Powerful\n(Heavy Duty)",
+     "Agentic\n(Maximum Capacity)"
+    ],
+    [
+     "Claude",
+     "Haiku",
+     "Sonnet",
+     "Opus",
+     "Fable"
+    ],
+    [
+     "Gemini",
+     "Flash",
+     "Pro",
+     "Argon",
+     "Covered By Argon"
+    ],
+    [
+     "Codex",
+     "Luna",
+     "Sol",
+     "Astra",
+     "Covered By Astra"
+    ]
+   ]
+  ]
+ },
+ {
+  "n": 33,
+  "texts": [
+   {
+    "t": "TOPIC 01 · PROMPTING",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Structure of an Effective Prompt",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Role · Context · Task · Constraint · Output",
+    "x": 9.75,
+    "y": 5.3,
+    "w": 2.75,
+    "h": 0.35
+   }
+  ],
+  "pics": [
+   {
+    "file": "s033_1.png",
+    "x": 9.75,
+    "y": 2.2,
+    "w": 2.75,
+    "h": 2.75
+   }
+  ],
+  "tables": [
+   [
+    [
+     "Component",
+     "What It Does",
+     "Example"
+    ],
+    [
+     "1. Role / Persona",
+     "Sets the AI's perspective, tone, and level of expertise.",
+     "\"Act as a senior B2B content strategist...\""
+    ],
+    [
+     "2. Context",
+     "Background details, target audience, constraints, or current situation.",
+     "\"We are launching a B2S SaaS product for small accounting firms with tight budgets.\""
+    ],
+    [
+     "3. Task (Instruction)",
+     "The specific action you want the AI to perform (use strong verbs).",
+     "\"Draft a 3-paragraph cold email sequence...\""
+    ],
+    [
+     "4. Constraints & Rules",
+     "What to avoid, negative constraints, word counts, or strict boundaries.",
+     "\"Do not use jargon or buzzwords like 'synergy'. Keep each email under 120 words.\""
+    ],
+    [
+     "5. Format / Output",
+     "How you want the final response laid out (table, bullet list, markdown).",
+     "\"Format as a table with columns: Subject Line | Email Body | Call to Action.\""
+    ],
+    [
+     "6. Examples (Optional)",
+     "One or two target examples showing the style or logic to emulate.",
+     "\"Style reference: Short, punchy, conversational tone similar to...\""
+    ]
+   ]
+  ]
+ },
+ {
+  "n": 34,
+  "texts": [
+   {
+    "t": "TOPIC 01 · PROMPTING IN PRACTICE",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Prompt to Generate a Replacement About Us Page",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "PROMPT\nYou are a professional website designer and we are going to revamp our website https://wc00.wptrainingsg.com. Please review the products that we sell and design a modern, professional and inviting about us page in line with Google’s EEAT elements. Use existing theme colours and layouts. Do not generate header. Ask me for more information should you require.",
+    "x": 1.15,
+    "y": 2.0,
+    "w": 7.9,
+    "h": 2.0
+   },
+   {
+    "t": "REPLY FROM AI\nI’ve produced a modern About Us concept that uses Harbour & Co’s existing Lato typeface, blue accent, retail navigation language, and catalogue focus. It replaces the generic template team section with an E-E-A-T-oriented story, product relevance, and a real trust-information area.",
+    "x": 1.15,
+    "y": 4.35,
+    "w": 7.9,
+    "h": 2.3
+   }
+  ],
+  "pics": [
+   {
+    "file": "s034_1.png",
+    "x": 9.78,
+    "y": 1.95,
+    "w": 2.49,
+    "h": 4.75
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 35,
+  "texts": [
+   {
+    "t": "TOPIC 01 · WORDPRESS AI CONNECTORS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Using WordPress AI Connectors",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "NOTE: only from WordPress version 7.0 onwards",
+    "x": 0.95,
+    "y": 1.95,
+    "w": 4.7,
+    "h": 0.5
+   },
+   {
+    "t": "Settings > Connectors",
+    "x": 1.85,
+    "y": 2.75,
+    "w": 3.8,
+    "h": 0.8
+   },
+   {
+    "t": "Choose the agent to be connected",
+    "x": 1.85,
+    "y": 3.75,
+    "w": 3.8,
+    "h": 0.8
+   },
+   {
+    "t": "Install the connector",
+    "x": 1.85,
+    "y": 4.75,
+    "w": 3.8,
+    "h": 0.8
+   },
+   {
+    "t": "Create an API key from the AI platform",
+    "x": 1.85,
+    "y": 5.75,
+    "w": 3.8,
+    "h": 0.8
+   }
+  ],
+  "pics": [
+   {
+    "file": "s035_1.png",
+    "x": 6.2,
+    "y": 1.95,
+    "w": 6.3,
+    "h": 4.04
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 36,
+  "texts": [
+   {
+    "t": "TOPIC 01 · WORDPRESS AI CONNECTORS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Create an API Key (Google) — Part 1",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "https://aistudio.google.com/app/api-keys   ·   you need to log in with a Google account",
+    "x": 0.85,
+    "y": 1.95,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "1   Click “Create API key”",
+    "x": 1.1,
+    "y": 2.8,
+    "w": 3.3,
+    "h": 0.6
+   },
+   {
+    "t": "2   Name the key and choose a project",
+    "x": 5.05,
+    "y": 2.8,
+    "w": 3.3,
+    "h": 0.6
+   },
+   {
+    "t": "3   No project yet? Create a new one",
+    "x": 9.0,
+    "y": 2.8,
+    "w": 3.3,
+    "h": 0.6
+   }
+  ],
+  "pics": [
+   {
+    "file": "s036_1.png",
+    "x": 1.05,
+    "y": 3.6,
+    "w": 3.33,
+    "h": 2.31
+   },
+   {
+    "file": "s036_2.png",
+    "x": 5.0,
+    "y": 3.6,
+    "w": 3.33,
+    "h": 1.64
+   },
+   {
+    "file": "s036_3.png",
+    "x": 8.95,
+    "y": 3.6,
+    "w": 3.33,
+    "h": 1.07
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 37,
+  "texts": [
+   {
+    "t": "TOPIC 01 · WORDPRESS AI CONNECTORS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Create an API Key (Google) — Part 2",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "1   Copy the key",
+    "x": 1.15,
+    "y": 1.95,
+    "w": 3.9,
+    "h": 0.62
+   },
+   {
+    "t": "2   Paste it into the connector",
+    "x": 1.15,
+    "y": 2.73,
+    "w": 3.9,
+    "h": 0.62
+   },
+   {
+    "t": "3   Click Save",
+    "x": 1.15,
+    "y": 3.51,
+    "w": 3.9,
+    "h": 0.62
+   },
+   {
+    "t": "4   Check for “Connected”",
+    "x": 1.15,
+    "y": 4.29,
+    "w": 3.9,
+    "h": 0.62
+   },
+   {
+    "t": "The API key details, with the copy button highlighted",
+    "x": 9.1,
+    "y": 2.0,
+    "w": 3.4,
+    "h": 0.35
+   },
+   {
+    "t": "Two NEW plugins are installed:",
+    "x": 9.1,
+    "y": 3.0,
+    "w": 3.4,
+    "h": 0.35
+   },
+   {
+    "t": "AI\nAI Provider for Google",
+    "x": 9.1,
+    "y": 3.35,
+    "w": 3.4,
+    "h": 1.4
+   }
+  ],
+  "pics": [
+   {
+    "file": "s037_1.png",
+    "x": 5.5,
+    "y": 1.95,
+    "w": 3.4,
+    "h": 2.96
+   },
+   {
+    "file": "s037_2.png",
+    "x": 5.5,
+    "y": 5.15,
+    "w": 6.06,
+    "h": 1.7
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 38,
+  "texts": [
+   {
+    "t": "TOPIC 01 · AI FEATURES",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Configure AI Features",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "1   Settings > AI",
+    "x": 1.2,
+    "y": 2.1,
+    "w": 5.3,
+    "h": 0.8
+   },
+   {
+    "t": "2   Enable / disable features accordingly",
+    "x": 1.2,
+    "y": 3.1,
+    "w": 5.3,
+    "h": 0.8
+   },
+   {
+    "t": "WHAT YOU CAN SWITCH ON\nImage generation and editing\nEditor experiments: alt text generation, content classification\nEditorial notes and updates",
+    "x": 0.85,
+    "y": 4.3,
+    "w": 5.8,
+    "h": 2.4
+   }
+  ],
+  "pics": [
+   {
+    "file": "s038_1.png",
+    "x": 7.88,
+    "y": 1.9,
+    "w": 4.14,
+    "h": 4.9
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 39,
+  "texts": [
+   {
+    "t": "TOPIC 01 · AI FEATURES",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Put It to the Test",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Pages > Add New, then use the AI Generate and Title suggestion tools",
+    "x": 0.85,
+    "y": 1.95,
+    "w": 11.6,
+    "h": 0.4
+   }
+  ],
+  "pics": [
+   {
+    "file": "s039_1.png",
+    "x": 1.12,
+    "y": 2.6,
+    "w": 4.97,
+    "h": 4.2
+   },
+   {
+    "file": "s039_2.png",
+    "x": 6.8,
+    "y": 2.6,
+    "w": 5.7,
+    "h": 2.76
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 40,
+  "texts": [
+   {
+    "t": "TOPIC 01 · CHOOSING A TOOL",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "WordPress “AI Provider for Google” vs Google Gemini",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   }
+  ],
+  "pics": [],
+  "tables": [
+   [
+    [
+     "Feature / Aspect",
+     "WordPress \"AI Provider for Google\"",
+     "Google Gemini (Standalone Ecosystem)"
+    ],
+    [
+     "Primary Usefulness",
+     "Acts as a standardized bridge to connect your WordPress backend directly to Gemini models for automating site tasks (text, image generation, speech).",
+     "A versatile, standalone AI assistant and multimodal engine used for general research, coding, content creation, and data analysis."
+    ],
+    [
+     "Pros",
+     "Native Integration: Works smoothly with the PHP AI Client SDK inside modern WordPress environments.\nFlexibility: Allows different plugins to tap into Google AI seamlessly through a unified layer.\nDirect Model Discovery: Automatically pulls available Gemini and Imagen models via API.",
+     "Massive Context Window: Exceptional at processing huge files, long videos, or entire codebases at once.\nMultimodal Excellence: Native understanding across text, code, audio, image, and video.\nReady-to-Use UI: Accessible immediately via web or app without needing site configuration."
+    ],
+    [
+     "Cons",
+     "Dependent Infrastructure: Requires manual API key configuration and relies heavily on other plugins or core components to deliver user-facing features.\nCost/Token Management: Unmonitored plugins can rack up unexpected API usage bills.",
+     "Disconnected Workflow: Content generated must be manually copied and pasted into WordPress (no automated native execution unless bridged by third-party tools).\nPrompt Dependency: Output quality varies heavily based on user prompt engineering skills."
+    ]
+   ]
+  ]
+ },
+ {
+  "n": 41,
+  "texts": [
+   {
+    "t": "TOPIC 01 · POINTS TO NOTE",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "WordPress.org’s Official AI Plugin and WooCommerce",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "The official AI plugin relies on the Gutenberg Block Editor to render its toolbar icons and sidebar experiments\nWooCommerce still defaults to the Classic Editor for managing products\nHence the Block Editor is not available for products\nA possible workaround is a small code snippet added to the active theme’s functions.php file\nThe UI is “horrible”",
+    "x": 0.85,
+    "y": 1.95,
+    "w": 6.0,
+    "h": 4.7
+   },
+   {
+    "t": "// Enable Gutenberg / Block Editor\n// for WooCommerce Products\nadd_filter( 'use_block_editor_for_post_type',\n  'enable_block_editor_for_woocommerce',\n  10, 2 );\n\nfunction enable_block_editor_for_woocommerce(\n    $use_block_editor, $post_type ) {\n  if ( $post_type === 'product' ) {\n    return true;\n  }\n  return $use_block_editor;\n}",
+    "x": 7.3,
+    "y": 2.1,
+    "w": 5.0,
+    "h": 4.4
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 42,
+  "texts": [
+   {
+    "t": "SECTION 2",
+    "x": 1.25,
+    "y": 2.55,
+    "w": 11.0,
+    "h": 0.6
+   },
+   {
+    "t": "WooCommerce",
+    "x": 1.25,
+    "y": 3.0,
+    "w": 11.4,
+    "h": 1.0
+   },
+   {
+    "t": "Topics 2–6  ·  Store setup, products, payments & shipping, sales and performance",
+    "x": 1.27,
+    "y": 4.1,
+    "w": 11.0,
+    "h": 0.8
+   },
+   {
+    "t": "WC",
+    "x": 10.0,
+    "y": 0.7,
+    "w": 2.8,
+    "h": 1.6
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 43,
+  "texts": [
+   {
+    "t": "TOPIC 2",
+    "x": 1.25,
+    "y": 2.55,
+    "w": 11.0,
+    "h": 0.6
+   },
+   {
+    "t": "Overview of WooCommerce CMS",
+    "x": 1.25,
+    "y": 3.0,
+    "w": 11.4,
+    "h": 1.6
+   },
+   {
+    "t": "What WooCommerce is · Setup wizard · Themes · Widgets & shortcodes · Settings, currency & tax",
+    "x": 1.27,
+    "y": 4.55,
+    "w": 11.0,
+    "h": 0.8
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 44,
+  "texts": [
+   {
+    "t": "TOPIC 02 · CONTEXT",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "What is WooCommerce",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "WooCommerce is an open-source, fully customisable eCommerce platform built on WordPress.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s044_1.png",
+    "x": 2.14,
+    "y": 1.9,
+    "w": 9.05,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 45,
+  "texts": [
+   {
+    "t": "THE OPPORTUNITY",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Why WooCommerce",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Open source\nFree to use, fully customisable, and owned by you — not rented from a hosted platform.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Built on WordPress\nRuns on the world's most widely used CMS, so your shop and your content live together.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Every product type\nPhysical, digital, virtual, variable, subscription and bookable products.",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Endlessly extensible\nHundreds of themes, payment gateways and extensions, plus a full developer API.",
+    "x": 7.89,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 46,
+  "texts": [
+   {
+    "t": "TOPIC 02 · WHAT YOU'LL LEARN",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Key Concepts in This Topic",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "What WooCommerce is\nAn open-source, fully customisable eCommerce platform built on WordPress, powering a large share of the world's online stores.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Six steps to a store\nChoose hosting, install WordPress, pick a theme, activate WooCommerce, run the setup wizard, then extend with plugins.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "System requirements\nPHP 7.2+, MySQL 5.6+ or MariaDB 10.0+, a 128 MB WordPress memory limit, and HTTPS support.",
+    "x": 1.93,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Taxonomies and post types\nWooCommerce adds its own post types and taxonomies to WordPress to group and structure products.",
+    "x": 7.89,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Themes and widgets\nThe theme sets the storefront's look; widgets surface products, filters and categories in widgetised areas.",
+    "x": 1.93,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Settings, currency and tax\nGeneral, Products, Tax, Shipping, Payments and Privacy settings define how the store behaves and prices goods.",
+    "x": 7.89,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 47,
+  "texts": [
+   {
+    "t": "TOPIC 02 · INSPIRATION",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "WooCommerce Store Showcases",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Real stores built on WooCommerce — https://woocommerce.com/showcase/",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s047_1.png",
+    "x": 2.67,
+    "y": 1.9,
+    "w": 7.99,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 48,
+  "texts": [
+   {
+    "t": "TOPIC 02 · INSPIRATION",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "WooCommerce Demo Store",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "The Storefront demo — https://themes.woocommerce.com/storefront/",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s048_1.png",
+    "x": 2.62,
+    "y": 1.9,
+    "w": 8.1,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 49,
+  "texts": [
+   {
+    "t": "TOPIC 02 · THE PATH",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Start with WooCommerce in 6 Steps",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "HOSTING\nMeet the requirements",
+    "x": 1.01,
+    "y": 4.1,
+    "w": 1.33,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 2.46,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "INSTALL WP\nSet up WordPress",
+    "x": 3.0,
+    "y": 4.1,
+    "w": 1.33,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 4.46,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "THEME\nPick Storefront",
+    "x": 5.0,
+    "y": 4.1,
+    "w": 1.33,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 6.46,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "ACTIVATE\nInstall the plugin",
+    "x": 7.0,
+    "y": 4.1,
+    "w": 1.33,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 8.45,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "SET UP\nRun the wizard",
+    "x": 8.99,
+    "y": 4.1,
+    "w": 1.33,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 10.45,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "EXTEND\nAdd plugins",
+    "x": 10.98,
+    "y": 4.1,
+    "w": 1.33,
+    "h": 1.45
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 50,
+  "texts": [
+   {
+    "t": "TOPIC 02 · BEFORE YOU INSTALL",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "System Requirements",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "PHP 7.2 or greater\nThe server-side language WordPress and WooCommerce run on.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "MySQL 5.6+ / MariaDB 10.0+\nThe database that stores products, orders and customers.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Memory limit 128 MB+\nWordPress needs headroom to process a catalogue and orders.",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "HTTPS support\nEssential — you are handling payment and customer data.",
+    "x": 7.89,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 51,
+  "texts": [
+   {
+    "t": "TOPIC 02 · INSTALL",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Install WooCommerce",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Plugins > Add New > search 'WooCommerce' by Automattic > Install Now > Activate.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s051_1.png",
+    "x": 1.78,
+    "y": 1.9,
+    "w": 9.77,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 52,
+  "texts": [
+   {
+    "t": "TOPIC 02 · INSTALL",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "The WooCommerce Setup Wizard",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "On first activation the Setup Wizard configures the store for you.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s052_1.png",
+    "x": 4.5,
+    "y": 1.9,
+    "w": 4.33,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 53,
+  "texts": [
+   {
+    "t": "TOPIC 02 · INSTALL",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Store Setup",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Location and currency, the type of goods you sell, and whether you sell in person.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s053_1.png",
+    "x": 4.5,
+    "y": 1.9,
+    "w": 4.33,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 54,
+  "texts": [
+   {
+    "t": "TOPIC 02 · HOW WOOCOMMERCE STRUCTURES CONTENT",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Taxonomies and Post Types",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Post types\nWordPress separates content into types — posts, pages, attachments. WooCommerce adds 'product'.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Taxonomies\nA grouping of post types — categories and tags. WooCommerce adds product categories, tags and attributes.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Why it matters\nThis structure is what lets you filter, browse and curate a catalogue rather than a pile of pages.",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Created for you\nThe setup wizard registers these automatically when WooCommerce is activated.",
+    "x": 7.89,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 55,
+  "texts": [
+   {
+    "t": "TOPIC 02 · THEMES",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Professional WooCommerce Themes",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Official themes — https://woocommerce.com/product-category/themes",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s055_1.png",
+    "x": 1.93,
+    "y": 1.9,
+    "w": 9.48,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 56,
+  "texts": [
+   {
+    "t": "TOPIC 02 · THEMES",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Third-Party WooCommerce Themes",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "ThemeForest — https://themeforest.net/category/wordpress/ecommerce/woocommerce",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s056_1.png",
+    "x": 1.3,
+    "y": 1.9,
+    "w": 10.74,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 57,
+  "texts": [
+   {
+    "t": "TOPIC 02 · THEMES",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Choosing the Right Theme",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Aesthetic\nDoes it suit your brand and the products you sell?",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Release frequency\nAn actively maintained theme keeps pace with WooCommerce updates.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Support\nIs there documentation and a responsive support channel?",
+    "x": 1.93,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Custom functionality\nWhat does it add beyond styling — and will that lock you in?",
+    "x": 7.89,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Responsive\nIt must work on a phone; most storefront traffic is mobile.",
+    "x": 1.93,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Compatibility\nConfirm it declares WooCommerce support explicitly.",
+    "x": 7.89,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 58,
+  "texts": [
+   {
+    "t": "TOPIC 02 · WIDGETS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "WooCommerce Widgets",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Product widgets\nProducts, Products by Rating, Recent Product Reviews, Recently Viewed Products.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Filter widgets\nFilter by Attribute, Filter by Price, Filter by Rating, plus Active Product Filters.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Navigation widgets\nProduct Categories as a list or dropdown, and a Product Tag Cloud.",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Utility widgets\nCart and Product Search, so customers can buy and find from any page.",
+    "x": 7.89,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 59,
+  "texts": [
+   {
+    "t": "TOPIC 02 · WIDGETS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Adding a Widget",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Appearance > Widgets — choose a widget area, then Add Widget.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s059_1.png",
+    "x": 4.05,
+    "y": 1.9,
+    "w": 5.24,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 60,
+  "texts": [
+   {
+    "t": "TOPIC 02 · WIDGETS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "The Products Widget",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Show products by date, price, sales or randomly — all, featured only, or on sale.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s060_1.png",
+    "x": 5.29,
+    "y": 1.9,
+    "w": 2.75,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 61,
+  "texts": [
+   {
+    "t": "TOPIC 02 · WIDGETS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Filter Products by Price",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "A slider that auto-detects the minimum and maximum prices on the page.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s061_1.png",
+    "x": 1.53,
+    "y": 1.9,
+    "w": 10.27,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 62,
+  "texts": [
+   {
+    "t": "TOPIC 02 · WIDGETS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Filter Products by Attribute",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Layered navigation — AND returns products matching both terms, OR matches either.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s062_1.png",
+    "x": 1.21,
+    "y": 1.9,
+    "w": 10.92,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 63,
+  "texts": [
+   {
+    "t": "TOPIC 02 · SHORTCODES — ADDED AUTOMATICALLY BY THE WIZARD",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Shortcodes Included with WooCommerce",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "[woocommerce_cart]\nRenders the cart page.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "[woocommerce_checkout]\nRenders the checkout page.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "[woocommerce_my_account]\nRenders the customer account page.",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "[woocommerce_order_tracking]\nRenders the order tracking form.",
+    "x": 7.89,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 64,
+  "texts": [
+   {
+    "t": "TOPIC 02 · THE ADMIN",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "WooCommerce Menu Items",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Orders, Coupons, Reports and Settings — the four places you work every day.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s064_1.png",
+    "x": 4.95,
+    "y": 1.9,
+    "w": 3.43,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 65,
+  "texts": [
+   {
+    "t": "TOPIC 02 · WOOCOMMERCE > SETTINGS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Configuring WooCommerce Settings",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "General\nStore address, selling and shipping locations, taxes and currency options.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Products\nShop pages, measurements, reviews, inventory and downloadable products.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Tax\nPrices entered with tax, tax rates, and how tax is calculated and displayed.",
+    "x": 1.93,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Shipping\nShipping zones, methods, classes and shipping options.",
+    "x": 7.89,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Payments\nWhich gateways are enabled and the order they appear at checkout.",
+    "x": 1.93,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Accounts & Privacy\nGuest checkout, account creation, and data retention policy.",
+    "x": 7.89,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 66,
+  "texts": [
+   {
+    "t": "TOPIC 02 · SETTINGS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Shop Currency",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "WooCommerce > Settings > General > Currency options.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s066_1.png",
+    "x": 2.93,
+    "y": 1.9,
+    "w": 7.48,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 67,
+  "texts": [
+   {
+    "t": "TOPIC 02 · TAX",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Enabling Taxes",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Tick 'Enable taxes and tax calculations' — the Tax tab then appears.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s067_1.png",
+    "x": 1.28,
+    "y": 1.9,
+    "w": 10.76,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 68,
+  "texts": [
+   {
+    "t": "TOPIC 02 · TAX",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Configuring Tax Options",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "WooCommerce > Settings > Tax — visible only once taxes are enabled.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s068_1.png",
+    "x": 4.57,
+    "y": 1.9,
+    "w": 4.18,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 69,
+  "texts": [
+   {
+    "t": "TOPIC 02 · THE MOST IMPORTANT TAX DECISION",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Prices Entered With Tax",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Inclusive\n'Yes, I will enter prices inclusive of tax' — catalogue prices already contain the base tax rate.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Exclusive\n'No, I will enter prices exclusive of tax' — tax is added on top at checkout.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Inclusive formula\ntax_amount = price − ( price / ( ( tax_rate% / 100 ) + 1 ) )",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Exclusive formula\ntax_amount = price × ( tax_rate% / 100 )",
+    "x": 7.89,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 70,
+  "texts": [
+   {
+    "t": "TOPIC 02 · HANDS-ON LAB",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Set Up Your WooCommerce Store",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "LAB 1",
+    "x": 0.85,
+    "y": 1.9,
+    "w": 1.75,
+    "h": 0.4
+   },
+   {
+    "t": "Set up and monitor a WooCommerce CMS so it adheres to store guidelines and policies (A1, K1).",
+    "x": 2.8,
+    "y": 1.87,
+    "w": 9.7,
+    "h": 0.55
+   },
+   {
+    "t": "Install the WooCommerce plugin on a WordPress site, work through the setup wizard to define the store's location, currency and industry, then apply the Storefront theme and confirm the shop, cart, checkout and My Account pages have been created. You finish by setting the currency and tax options that every price in the store will follow.",
+    "x": 0.85,
+    "y": 2.55,
+    "w": 11.7,
+    "h": 1.25
+   },
+   {
+    "t": "YOU'LL BUILD",
+    "x": 1.1,
+    "y": 4.17,
+    "w": 5.2,
+    "h": 0.35
+   },
+   {
+    "t": "A working WooCommerce store with its currency, tax and core pages configured",
+    "x": 1.1,
+    "y": 4.55,
+    "w": 5.25,
+    "h": 1.05
+   },
+   {
+    "t": "WHY THE BUSINESS CARES",
+    "x": 7.05,
+    "y": 4.17,
+    "w": 5.2,
+    "h": 0.35
+   },
+   {
+    "t": "The setup wizard is where store-wide policy is set. Currency, tax treatment and page structure decide how every product is priced and presented — getting them right first avoids re-pricing an entire catalogue later.",
+    "x": 7.05,
+    "y": 4.55,
+    "w": 5.25,
+    "h": 1.05
+   },
+   {
+    "t": "TOOLS   Plugins > Add New · WooCommerce Setup Wizard · Appearance > Themes · WooCommerce > Settings",
+    "x": 1.1,
+    "y": 5.95,
+    "w": 11.2,
+    "h": 0.62
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 71,
+  "texts": [
+   {
+    "t": "TOPIC 02 · HANDS-ON LAB",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Set Up Your WooCommerce Store",
+    "x": 0.85,
+    "y": 0.56,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "LAB 1",
+    "x": 0.85,
+    "y": 1.27,
+    "w": 1.75,
+    "h": 0.4
+   },
+   {
+    "t": "Set up and monitor a WooCommerce CMS so it adheres to store guidelines and policies (A1, K1).",
+    "x": 2.74,
+    "y": 1.18,
+    "w": 9.7,
+    "h": 0.55
+   }
+  ],
+  "pics": [],
+  "tables": [
+   [
+    [
+     "Login",
+     "Username",
+     "Password"
+    ],
+    [
+     "https://wc00.wptrainingsg.com/wp-admin",
+     "admin_wc00",
+     "Wc002026"
+    ],
+    [
+     "https://wc01.wptrainingsg.com/wp-admin",
+     "admin_wc01",
+     "Wc012026"
+    ],
+    [
+     "https://wc02.wptrainingsg.com/wp-admin",
+     "admin_wc02",
+     "Wc022026"
+    ],
+    [
+     "https://wc03.wptrainingsg.com/wp-admin",
+     "admin_wc03",
+     "Wc032026"
+    ],
+    [
+     "https://wc04.wptrainingsg.com/wp-admin",
+     "admin_wc04",
+     "Wc042026"
+    ]
+   ]
+  ]
+ },
+ {
+  "n": 72,
+  "texts": [
+   {
+    "t": "TOPIC 02 · HANDS-ON LAB",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Set Up Your WooCommerce Store",
+    "x": 0.85,
+    "y": 0.56,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "LAB 1",
+    "x": 0.85,
+    "y": 1.27,
+    "w": 1.75,
+    "h": 0.4
+   },
+   {
+    "t": "Set up and monitor a WooCommerce CMS so it adheres to store guidelines and policies (A1, K1).",
+    "x": 2.74,
+    "y": 1.18,
+    "w": 9.7,
+    "h": 0.55
+   }
+  ],
+  "pics": [],
+  "tables": [
+   [
+    [
+     "Login",
+     "Username",
+     "Password"
+    ],
+    [
+     "https://wp1.tertiarytraining.com/wp-admin ",
+     "training1@tertiaryinfotech.com",
+     "Tertiary@888"
+    ],
+    [
+     "https://wp2.tertiarytraining.com/wp-admin",
+     "training2@tertiaryinfotech.com",
+     ""
+    ],
+    [
+     "https://wp3.tertiarytraining.com/wp-admin",
+     "training3@tertiaryinfotech.com",
+     ""
+    ],
+    [
+     "https://wp4.tertiarytraining.com/wp-admin",
+     "training4@tertiaryinfotech.com",
+     ""
+    ],
+    [
+     "https://wp5.tertiarytraining.com/wp-admin",
+     "training5@tertiaryinfotech.com ",
+     ""
+    ]
+   ]
+  ]
+ },
+ {
+  "n": 73,
+  "texts": [
+   {
+    "t": "TOPIC 02 · HANDS-ON LAB",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Set Up Your WooCommerce Store",
+    "x": 0.85,
+    "y": 0.56,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "LAB 1",
+    "x": 0.85,
+    "y": 1.27,
+    "w": 1.75,
+    "h": 0.4
+   },
+   {
+    "t": "Set up and monitor a WooCommerce CMS so it adheres to store guidelines and policies (A1, K1).",
+    "x": 2.74,
+    "y": 1.18,
+    "w": 9.7,
+    "h": 0.55
+   }
+  ],
+  "pics": [
+   {
+    "file": "s073_1.png",
+    "x": 0.72,
+    "y": 1.87,
+    "w": 3.9,
+    "h": 3.31
+   },
+   {
+    "file": "s073_2.png",
+    "x": 5.0,
+    "y": 1.88,
+    "w": 3.2,
+    "h": 3.31
+   },
+   {
+    "file": "s073_3.png",
+    "x": 8.43,
+    "y": 1.88,
+    "w": 4.58,
+    "h": 0.92
+   },
+   {
+    "file": "s073_4.png",
+    "x": 7.57,
+    "y": 5.64,
+    "w": 5.43,
+    "h": 0.57
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 74,
+  "texts": [
+   {
+    "t": "TOPIC 02 · DISCUSSION",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Discussion — Content Management Policies for Your Store",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "DISCUSSION · 15 MIN",
+    "x": 0.85,
+    "y": 1.9,
+    "w": 2.5,
+    "h": 0.4
+   },
+   {
+    "t": "In pairs, consider a store you would run. Decide what content management policies, guidelines and user permissions it needs, and how you would monitor that people actually follow them.",
+    "x": 0.85,
+    "y": 2.6,
+    "w": 11.7,
+    "h": 0.95
+   },
+   {
+    "t": "Who should be able to publish a product, and who should only be able to draft one?",
+    "x": 1.01,
+    "y": 4.73,
+    "w": 2.39,
+    "h": 0.85
+   },
+   {
+    "t": "Which WordPress/WooCommerce roles map to those responsibilities?",
+    "x": 4.0,
+    "y": 4.73,
+    "w": 2.39,
+    "h": 0.85
+   },
+   {
+    "t": "What product-content guidelines would you set — image size, description length, mandatory fields?",
+    "x": 6.99,
+    "y": 4.73,
+    "w": 2.39,
+    "h": 0.85
+   },
+   {
+    "t": "How would you detect that a policy is not being followed?",
+    "x": 9.97,
+    "y": 4.73,
+    "w": 2.39,
+    "h": 0.85
+   },
+   {
+    "t": "YOUR OUTPUT   A short policy statement: the roles, the content guidelines, and how adherence is monitored.",
+    "x": 1.1,
+    "y": 5.95,
+    "w": 11.2,
+    "h": 0.62
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 75,
+  "texts": [
+   {
+    "t": "TOPIC 3",
+    "x": 1.25,
+    "y": 2.55,
+    "w": 11.0,
+    "h": 0.6
+   },
+   {
+    "t": "Manage Products on WooCommerce Store",
+    "x": 1.25,
+    "y": 3.0,
+    "w": 11.4,
+    "h": 1.6
+   },
+   {
+    "t": "Product types · Images & galleries · Variations · Categories, tags & attributes · Up-sells · CSV import",
+    "x": 1.27,
+    "y": 4.55,
+    "w": 11.0,
+    "h": 0.8
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 76,
+  "texts": [
+   {
+    "t": "TOPIC 03 · WHAT YOU'LL LEARN",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Key Concepts in This Topic",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Product types\nSimple, Grouped, Virtual, Downloadable, External/Affiliate and Variable each model a different kind of offer.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "The Product Data panel\nGeneral, Inventory, Shipping, Linked Products and Attributes — where the substance of a product is defined.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Images and galleries\nA featured image plus a gallery, with catalogue visibility controlling where the product appears.",
+    "x": 1.93,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Categories, tags, attributes\nCategories are hierarchical, tags are flat, and attributes drive filtering and product variations.",
+    "x": 7.89,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Up-sells and cross-sells\nUp-sells appear on the product page; cross-sells appear in the cart; related products are automatic.",
+    "x": 1.93,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "CSV import and export\nCreate or update hundreds of products in one pass, including variations, from a single CSV file.",
+    "x": 7.89,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 77,
+  "texts": [
+   {
+    "t": "TOPIC 03 · SIX CORE TYPES",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Product Types",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Simple\nThe majority of products — shipped, with no options. For example, a book.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Grouped\nA collection of related simple products bought individually, e.g. a set of six glasses.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Virtual\nNeeds no shipping — a service. Disables all shipping fields and the cart calculator.",
+    "x": 1.93,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Downloadable\nThe customer receives a file after purchase — an album, PDF or photo.",
+    "x": 7.89,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "External / Affiliate\nListed and described on your site, but sold elsewhere.",
+    "x": 1.93,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Variable\nVariations with their own SKU, price and stock — e.g. a t-shirt in sizes and colours.",
+    "x": 7.89,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 78,
+  "texts": [
+   {
+    "t": "TOPIC 03 · PRODUCTS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Adding a Simple Product",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Products > Add New — a familiar WordPress editing interface.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s078_1.png",
+    "x": 1.52,
+    "y": 1.9,
+    "w": 10.29,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 79,
+  "texts": [
+   {
+    "t": "TOPIC 03 · PRODUCTS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "The Product Data Panel",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "General, Inventory, Shipping, Linked Products, Attributes and Advanced.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s079_1.png",
+    "x": 0.85,
+    "y": 2.25,
+    "w": 11.63,
+    "h": 3.84
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 80,
+  "texts": [
+   {
+    "t": "TOPIC 03 · CONTENT",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Product Short Description",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "The excerpt beside the product image; the long description fills the Description tab.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s080_1.png",
+    "x": 2.96,
+    "y": 1.9,
+    "w": 7.41,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 81,
+  "texts": [
+   {
+    "t": "TOPIC 03 · TAXONOMIES",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Product Categories and Tags",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Assigned from the right-hand column, exactly like a WordPress post.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s081_1.png",
+    "x": 5.49,
+    "y": 1.9,
+    "w": 2.34,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 82,
+  "texts": [
+   {
+    "t": "TOPIC 03 · MEDIA",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Product Images and Galleries",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "A featured image plus a gallery — and catalogue visibility controls where it appears.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s082_1.png",
+    "x": 5.15,
+    "y": 1.9,
+    "w": 3.03,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 83,
+  "texts": [
+   {
+    "t": "TOPIC 03 · WHERE A PRODUCT APPEARS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Catalog Visibility Options",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Shop and search\nVisible everywhere — shop pages, category pages and search results.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Shop only\nVisible in shop and category pages, but not in search results.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Search only\nVisible in search results, but not in the shop or category pages.",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Hidden\nOnly reachable on its own product page — useful for unlisted or bundled items.",
+    "x": 7.89,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 84,
+  "texts": [
+   {
+    "t": "TOPIC 03 · HANDS-ON LAB",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Create and Curate a Simple Product",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "LAB 2",
+    "x": 0.85,
+    "y": 1.9,
+    "w": 1.75,
+    "h": 0.4
+   },
+   {
+    "t": "Edit and curate product web content on the WooCommerce CMS (A6, K2, K4).",
+    "x": 2.8,
+    "y": 1.87,
+    "w": 9.7,
+    "h": 0.55
+   },
+   {
+    "t": "Build your first catalogue entry. You add a simple product with a title, long and short description, price and SKU, upload a featured image and a gallery, then file it under a category and tag so customers can find it. This is the core content-curation task the CMS exists to support.",
+    "x": 0.85,
+    "y": 2.55,
+    "w": 11.7,
+    "h": 1.25
+   },
+   {
+    "t": "YOU'LL BUILD",
+    "x": 1.1,
+    "y": 4.17,
+    "w": 5.2,
+    "h": 0.35
+   },
+   {
+    "t": "A published simple product, complete with images, price, SKU, category and tag",
+    "x": 1.1,
+    "y": 4.55,
+    "w": 5.25,
+    "h": 1.05
+   },
+   {
+    "t": "WHY THE BUSINESS CARES",
+    "x": 7.05,
+    "y": 4.17,
+    "w": 5.2,
+    "h": 0.35
+   },
+   {
+    "t": "Product content is the storefront's sales copy. Consistent titles, descriptions and imagery are exactly the content guidelines a CMS policy governs — and the reason curation matters.",
+    "x": 7.05,
+    "y": 4.55,
+    "w": 5.25,
+    "h": 1.05
+   },
+   {
+    "t": "TOOLS   Products > Add New · Product Data panel · Product image & gallery · Categories · Tags",
+    "x": 1.1,
+    "y": 5.95,
+    "w": 11.2,
+    "h": 0.62
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 85,
+  "texts": [
+   {
+    "t": "TOPIC 03 · HANDS-ON LAB",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Create and Curate a Simple Product",
+    "x": 0.8,
+    "y": 0.58,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "LAB 2",
+    "x": 0.85,
+    "y": 1.24,
+    "w": 1.75,
+    "h": 0.4
+   },
+   {
+    "t": "Edit and curate product web content on the WooCommerce CMS (A6, K2, K4).",
+    "x": 2.8,
+    "y": 1.21,
+    "w": 9.7,
+    "h": 0.55
+   }
+  ],
+  "pics": [
+   {
+    "file": "s085_1.png",
+    "x": 5.88,
+    "y": 1.85,
+    "w": 7.23,
+    "h": 5.02
+   },
+   {
+    "file": "s085_2.png",
+    "x": 0.13,
+    "y": 3.33,
+    "w": 5.74,
+    "h": 0.73
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 86,
+  "texts": [
+   {
+    "t": "TOPIC 03 · GROUPED",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Adding a Grouped Product",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Select Grouped from the Product data dropdown — price fields disappear.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s086_1.png",
+    "x": 0.85,
+    "y": 2.73,
+    "w": 11.63,
+    "h": 2.9
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 87,
+  "texts": [
+   {
+    "t": "TOPIC 03 · GROUPED",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Populating a Grouped Product",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Add child products from Linked Products > Grouped products, then reorder by dragging.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s087_1.png",
+    "x": 0.85,
+    "y": 2.12,
+    "w": 11.63,
+    "h": 4.11
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 88,
+  "texts": [
+   {
+    "t": "TOPIC 03 · VIRTUAL",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Virtual and Downloadable Products",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Tick Virtual to remove shipping; tick Downloadable to add a file path and download limit.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s088_1.png",
+    "x": 1.26,
+    "y": 1.9,
+    "w": 10.81,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 89,
+  "texts": [
+   {
+    "t": "TOPIC 03 · VARIABLE PRODUCTS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Creating a Variable Product",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "ADD ATTRIBUTE\ne.g. Size, Colour",
+    "x": 1.01,
+    "y": 4.1,
+    "w": 1.73,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 2.86,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "ENTER VALUES\nSmall | Medium | Large",
+    "x": 3.4,
+    "y": 4.1,
+    "w": 1.73,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 5.26,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "USE FOR VARIATIONS\nTick the box, save",
+    "x": 5.8,
+    "y": 4.1,
+    "w": 1.73,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 7.65,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "GENERATE VARIATIONS\nAll combinations at once",
+    "x": 8.19,
+    "y": 4.1,
+    "w": 1.73,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 10.05,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "SET PRICE & STOCK\nPer variation",
+    "x": 10.59,
+    "y": 4.1,
+    "w": 1.73,
+    "h": 1.45
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 90,
+  "texts": [
+   {
+    "t": "TOPIC 03 · HANDS-ON LAB",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Create a Variable Product with Attributes and Variations",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "LAB 3",
+    "x": 0.85,
+    "y": 1.9,
+    "w": 1.75,
+    "h": 0.4
+   },
+   {
+    "t": "Maintain product web content that carries options, pricing and stock per variation (A4, K2, K4).",
+    "x": 2.8,
+    "y": 1.87,
+    "w": 9.7,
+    "h": 0.55
+   },
+   {
+    "t": "Most real products come in options. You define a custom attribute such as Size or Colour, generate the variations from it, then give each variation its own SKU, price, stock level and image — and verify the dropdowns work on the storefront.",
+    "x": 0.85,
+    "y": 2.55,
+    "w": 11.7,
+    "h": 1.25
+   },
+   {
+    "t": "YOU'LL BUILD",
+    "x": 1.1,
+    "y": 4.17,
+    "w": 5.2,
+    "h": 0.35
+   },
+   {
+    "t": "A published variable product whose variations each carry their own price, SKU and stock",
+    "x": 1.1,
+    "y": 4.55,
+    "w": 5.25,
+    "h": 1.05
+   },
+   {
+    "t": "WHY THE BUSINESS CARES",
+    "x": 7.05,
+    "y": 4.17,
+    "w": 5.2,
+    "h": 0.35
+   },
+   {
+    "t": "Variations keep one product page instead of five near-duplicates. That is cleaner content, better SEO, and far less maintenance when a price or description changes.",
+    "x": 7.05,
+    "y": 4.55,
+    "w": 5.25,
+    "h": 1.05
+   },
+   {
+    "t": "TOOLS   Product data > Variable product · Attributes tab · Variations tab · Used for variations",
+    "x": 1.1,
+    "y": 5.95,
+    "w": 11.2,
+    "h": 0.62
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 91,
+  "texts": [
+   {
+    "t": "TOPIC 03 · HANDS-ON LAB",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Create a Variable Product with Attributes and Variations",
+    "x": 0.85,
+    "y": 0.52,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "LAB 3",
+    "x": 0.8,
+    "y": 1.19,
+    "w": 1.75,
+    "h": 0.4
+   },
+   {
+    "t": "Maintain product web content that carries options, pricing and stock per variation (A4, K2, K4).",
+    "x": 2.75,
+    "y": 1.16,
+    "w": 9.7,
+    "h": 0.55
+   }
+  ],
+  "pics": [
+   {
+    "file": "s091_1.png",
+    "x": 5.95,
+    "y": 1.87,
+    "w": 6.05,
+    "h": 5.05
+   },
+   {
+    "file": "s091_2.png",
+    "x": 1.13,
+    "y": 1.87,
+    "w": 3.69,
+    "h": 4.56
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 92,
+  "texts": [
+   {
+    "t": "TOPIC 03 · ORGANISING THE CATALOGUE",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Categories, Tags and Attributes",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Product categories\nHierarchical — parents and subcategories, with a slug, description, display type and image.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Product tags\nFlat, with no hierarchy. Use them for cross-cutting themes such as 'cat print' or 'summer'.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Product attributes\nPer-product or global. Global attributes power layered navigation and variations.",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "The default category\nEvery product must have a category; unassigned products fall into 'Uncategorized'.",
+    "x": 7.89,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 93,
+  "texts": [
+   {
+    "t": "TOPIC 03 · CATEGORIES",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "The Default Category",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "'Uncategorized' cannot be deleted while it is the default — but it can be renamed or switched.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s093_1.png",
+    "x": 2.46,
+    "y": 1.9,
+    "w": 8.42,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 94,
+  "texts": [
+   {
+    "t": "TOPIC 03 · ATTRIBUTES",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Product Attributes",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Attributes drive the Filter by Attribute widget and are required for variations.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s094_1.png",
+    "x": 2.54,
+    "y": 1.9,
+    "w": 8.24,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 95,
+  "texts": [
+   {
+    "t": "TOPIC 03 · ATTRIBUTES",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Managing Global Attributes",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Products > Attributes — add a name, slug, archives option and default sort order.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s095_1.png",
+    "x": 0.85,
+    "y": 3.0,
+    "w": 11.63,
+    "h": 2.36
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 96,
+  "texts": [
+   {
+    "t": "TOPIC 03 · LINKED PRODUCTS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Linked Products",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Product data > Linked Products — search for the product you want to link.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s096_1.png",
+    "x": 0.85,
+    "y": 2.24,
+    "w": 11.63,
+    "h": 3.86
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 97,
+  "texts": [
+   {
+    "t": "TOPIC 03 · RAISING ORDER VALUE",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Up-Sells, Cross-Sells and Related Products",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Up-sells",
+    "x": 1.1,
+    "y": 2.2,
+    "w": 3.2,
+    "h": 0.6
+   },
+   {
+    "t": "•  Shown on the PRODUCT page\n•  Recommended INSTEAD of this item\n•  Typically higher value or quality\n•  You choose them",
+    "x": 1.1,
+    "y": 2.95,
+    "w": 3.2,
+    "h": 3.4
+   },
+   {
+    "t": "Cross-sells",
+    "x": 5.25,
+    "y": 2.2,
+    "w": 3.2,
+    "h": 0.6
+   },
+   {
+    "t": "•  Shown in the CART\n•  Complementary to what's being bought\n•  e.g. a case with a laptop\n•  You choose them",
+    "x": 5.25,
+    "y": 2.95,
+    "w": 3.2,
+    "h": 3.4
+   },
+   {
+    "t": "Related products",
+    "x": 9.4,
+    "y": 2.2,
+    "w": 3.2,
+    "h": 0.6
+   },
+   {
+    "t": "•  Shown on the PRODUCT page\n•  Chosen AUTOMATICALLY\n•  Shares categories or tags\n•  Influenced by how you categorise",
+    "x": 9.4,
+    "y": 2.95,
+    "w": 3.2,
+    "h": 3.4
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 98,
+  "texts": [
+   {
+    "t": "TOPIC 03 · UP-SELLS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Up-Sells on the Product Page",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Up-sells display beneath the product description.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s098_1.png",
+    "x": 4.19,
+    "y": 1.9,
+    "w": 4.95,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 99,
+  "texts": [
+   {
+    "t": "TOPIC 03 · CROSS-SELLS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Cross-Sells in the Cart",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Cross-sells are promoted on the cart page, based on what is already in it.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s099_1.png",
+    "x": 3.63,
+    "y": 1.9,
+    "w": 6.08,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 100,
+  "texts": [
+   {
+    "t": "TOPIC 03 · RELATED",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Related Products",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Automatic — pulled from products sharing the same categories or tags.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s100_1.png",
+    "x": 4.35,
+    "y": 1.9,
+    "w": 4.63,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 101,
+  "texts": [
+   {
+    "t": "TOPIC 03 · BULK MAINTENANCE",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Product CSV Importer and Exporter",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Built in\nIncluded since WooCommerce 3.1 — no plugin required.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Every product type\nSupports simple, grouped, external and variable products, including variations.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "For new stores\nExport a template, fill it in, and launch a whole catalogue in one pass.",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "For existing stores\nUpdate hundreds of products, run a sale, or sync multiple storefronts.",
+    "x": 7.89,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 102,
+  "texts": [
+   {
+    "t": "TOPIC 03 · CSV IMPORT",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Importing Products",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Products > Import > choose your CSV > Continue > map columns > Run the importer.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s102_1.png",
+    "x": 3.88,
+    "y": 1.9,
+    "w": 5.58,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 103,
+  "texts": [
+   {
+    "t": "TOPIC 03 · CSV IMPORT",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Mapping CSV Columns",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "WooCommerce proposes a column mapping — review it before running the importer.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s103_1.png",
+    "x": 3.9,
+    "y": 1.9,
+    "w": 5.52,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 104,
+  "texts": [
+   {
+    "t": "TOPIC 03 · CUSTOMIZER",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "The WooCommerce Customizer",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Appearance > Customize > WooCommerce — Store Notice, Product Catalog and Product Images.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s104_1.png",
+    "x": 5.29,
+    "y": 1.9,
+    "w": 2.75,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 105,
+  "texts": [
+   {
+    "t": "TOPIC 03 · CUSTOMIZER",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Product Catalog Options",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Appearance > Customize > WooCommerce > Product Catalog.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s105_1.png",
+    "x": 2.56,
+    "y": 1.9,
+    "w": 8.2,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 106,
+  "texts": [
+   {
+    "t": "TOPIC 03 · CUSTOMIZER",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "The Shop Page",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Display Products, Categories, or both — one choice gives the cleanest look.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s106_1.png",
+    "x": 3.72,
+    "y": 1.9,
+    "w": 5.89,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 107,
+  "texts": [
+   {
+    "t": "TOPIC 03 · BLOCKS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "WooCommerce Blocks",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Product blocks for any post or page — by tag, category, attribute, best selling, on sale and more.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s107_1.png",
+    "x": 4.9,
+    "y": 1.9,
+    "w": 3.52,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 108,
+  "texts": [
+   {
+    "t": "TOPIC 03 · HANDS-ON LAB",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Curate the Catalogue — Linked Products and CSV Import",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "LAB 4",
+    "x": 0.85,
+    "y": 1.9,
+    "w": 1.75,
+    "h": 0.4
+   },
+   {
+    "t": "Ensure smooth maintenance and consistent bulk updates of the product catalogue (A4, K2, K4).",
+    "x": 2.8,
+    "y": 1.87,
+    "w": 9.7,
+    "h": 0.55
+   },
+   {
+    "t": "Grow and maintain the catalogue efficiently. You organise categories and global attributes, link products together as up-sells and cross-sells to raise order value, then import a batch of products from a CSV file and export the catalogue for bulk editing.",
+    "x": 0.85,
+    "y": 2.55,
+    "w": 11.7,
+    "h": 1.25
+   },
+   {
+    "t": "YOU'LL BUILD",
+    "x": 1.1,
+    "y": 4.17,
+    "w": 5.2,
+    "h": 0.35
+   },
+   {
+    "t": "A curated catalogue with categories, attributes, up-sells, cross-sells and CSV-imported products",
+    "x": 1.1,
+    "y": 4.55,
+    "w": 5.25,
+    "h": 1.05
+   },
+   {
+    "t": "WHY THE BUSINESS CARES",
+    "x": 7.05,
+    "y": 4.17,
+    "w": 5.2,
+    "h": 0.35
+   },
+   {
+    "t": "Editing products one at a time does not scale. Bulk import and export is how a real store launches a catalogue, runs a seasonal price change, or syncs with a supplier feed.",
+    "x": 7.05,
+    "y": 4.55,
+    "w": 5.25,
+    "h": 1.05
+   },
+   {
+    "t": "TOOLS   Products > Categories · Products > Attributes · Linked Products tab · Product CSV Importer/Exporter",
+    "x": 1.1,
+    "y": 5.95,
+    "w": 11.2,
+    "h": 0.62
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 109,
+  "texts": [
+   {
+    "t": "TOPIC 03 · HANDS-ON LAB",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Curate the Catalogue — Linked Products and CSV Import",
+    "x": 0.85,
+    "y": 0.54,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "LAB 4",
+    "x": 0.85,
+    "y": 1.2,
+    "w": 1.75,
+    "h": 0.4
+   },
+   {
+    "t": "Ensure smooth maintenance and consistent bulk updates of the product catalogue (A4, K2, K4).",
+    "x": 2.8,
+    "y": 1.17,
+    "w": 9.7,
+    "h": 0.55
+   }
+  ],
+  "pics": [
+   {
+    "file": "s109_1.png",
+    "x": 0.28,
+    "y": 1.89,
+    "w": 4.39,
+    "h": 1.66
+   },
+   {
+    "file": "s109_2.png",
+    "x": 4.77,
+    "y": 3.25,
+    "w": 8.23,
+    "h": 3.78
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 110,
+  "texts": [
+   {
+    "t": "TOPIC 4",
+    "x": 1.25,
+    "y": 2.55,
+    "w": 11.0,
+    "h": 0.6
+   },
+   {
+    "t": "Manage Payments and Shipping",
+    "x": 1.25,
+    "y": 3.0,
+    "w": 11.4,
+    "h": 1.6
+   },
+   {
+    "t": "Online & offline payment methods · Gateways · Shipping zones · Flat rate, free shipping & local pickup",
+    "x": 1.27,
+    "y": 4.55,
+    "w": 11.0,
+    "h": 0.8
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 111,
+  "texts": [
+   {
+    "t": "TOPIC 04 · WHAT YOU'LL LEARN",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Key Concepts in This Topic",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Payment methods\nOnline gateways such as Stripe and PayPal, plus offline options like bank transfer, cheque and cash on delivery.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Choosing a gateway\nLocation, fees, supported currencies and whether the customer stays on your site all shape the decision.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Shipping zones\nA zone is a geographic region; each zone carries its own shipping methods and rates.",
+    "x": 1.93,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Flat rate shipping\nA standard cost per order, per item or per shipping class, defined inside a shipping zone.",
+    "x": 7.89,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Free shipping\nA powerful incentive — commonly gated behind a minimum order amount or a valid coupon.",
+    "x": 1.93,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Local pickup\nLets the customer collect the order themselves, with optional cost and tax status.",
+    "x": 7.89,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 112,
+  "texts": [
+   {
+    "t": "TOPIC 04 · PAYMENTS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Online Payment Methods",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Card and wallet gateways that take payment at checkout.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s112_1.png",
+    "x": 4.47,
+    "y": 1.9,
+    "w": 4.39,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 113,
+  "texts": [
+   {
+    "t": "TOPIC 04 · ONLINE GATEWAYS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Choosing a Payment Gateway",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Stripe\nSupports 25+ countries and recurring payments; the customer stays on your site.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "PayPal\nActive in 200+ countries, with PayPal Credit available for US stores.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Square\nSuits merchants who also sell in person, in a physical store.",
+    "x": 1.93,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "eWAY\nTakes card payments directly on your store without redirecting the customer.",
+    "x": 7.89,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Klarna\nBuy-now-pay-later across Europe, the UK and the US.",
+    "x": 1.93,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Payfast\nA popular South African gateway for card and EFT, with no monthly cost.",
+    "x": 7.89,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 114,
+  "texts": [
+   {
+    "t": "TOPIC 04 · PAYMENTS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Offline Payment Methods",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Direct bank transfer, cheque and cash on delivery — the order is held until you confirm payment.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s114_1.png",
+    "x": 3.14,
+    "y": 1.9,
+    "w": 7.05,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 115,
+  "texts": [
+   {
+    "t": "TOPIC 04 · PAYMENTS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Additional Payment Gateways",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "https://woocommerce.com/product-category/woocommerce-extensions/payment-gateways",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s115_1.png",
+    "x": 2.24,
+    "y": 1.9,
+    "w": 8.84,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 116,
+  "texts": [
+   {
+    "t": "TOPIC 04 · SHIPPING",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Shipping Options",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Set the unit of measurement for weight and dimensions before configuring rates.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s116_1.png",
+    "x": 2.77,
+    "y": 1.9,
+    "w": 7.79,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 117,
+  "texts": [
+   {
+    "t": "TOPIC 04 · SHIPPING ZONES",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "How Shipping Is Structured",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "SHIPPING ZONE\nA geographic region",
+    "x": 1.01,
+    "y": 4.1,
+    "w": 1.73,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 2.86,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "SHIPPING METHOD\nFlat rate, free, pickup",
+    "x": 3.4,
+    "y": 4.1,
+    "w": 1.73,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 5.26,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "METHOD SETTINGS\nTitle, tax status, cost",
+    "x": 5.8,
+    "y": 4.1,
+    "w": 1.73,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 7.65,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "SHIPPING CLASS\nOptional per-product rate",
+    "x": 8.19,
+    "y": 4.1,
+    "w": 1.73,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 10.05,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "CHECKOUT\nCustomer picks an option",
+    "x": 10.59,
+    "y": 4.1,
+    "w": 1.73,
+    "h": 1.45
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 118,
+  "texts": [
+   {
+    "t": "TOPIC 04 · WHAT'S BUILT IN",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Core Shipping Options",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Flat rate\nA standard cost per order, per item or per shipping class.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Free shipping\nOptionally gated behind a minimum order amount or a valid coupon.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Local pickup\nThe customer collects the order themselves, with optional cost.",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Shipping classes\nGroup products that cost more to ship — bulky, fragile or heavy items.",
+    "x": 7.89,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 119,
+  "texts": [
+   {
+    "t": "TOPIC 04 · SHIPPING",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Flat Rate Shipping",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Added to a shipping zone, with a title, tax status and cost applied to the cart.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s119_1.png",
+    "x": 1.29,
+    "y": 1.9,
+    "w": 10.76,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 120,
+  "texts": [
+   {
+    "t": "TOPIC 04 · SHIPPING",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Free Shipping",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "'Free shipping requires…' — commonly a minimum order amount, to lift average order value.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s120_1.png",
+    "x": 2.82,
+    "y": 1.9,
+    "w": 7.69,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 121,
+  "texts": [
+   {
+    "t": "TOPIC 04 · SHIPPING",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Local Pickup",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Let customers collect the order — some stores retitle this 'Collect in store'.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s121_1.png",
+    "x": 0.85,
+    "y": 2.03,
+    "w": 11.63,
+    "h": 4.3
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 122,
+  "texts": [
+   {
+    "t": "TOPIC 04 · HANDS-ON LAB",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Configure Payment Methods and Shipping Zones",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "LAB 5",
+    "x": 0.85,
+    "y": 1.9,
+    "w": 1.75,
+    "h": 0.4
+   },
+   {
+    "t": "Recommend and configure payment and shipping methods that improve customer experience (A3, K3).",
+    "x": 2.8,
+    "y": 1.87,
+    "w": 9.7,
+    "h": 0.55
+   },
+   {
+    "t": "Make the store able to take money and deliver goods. You enable offline and online payment methods, then build a shipping zone for your country and add flat rate, free shipping and local pickup to it — finishing with a test checkout that proves the whole path works.",
+    "x": 0.85,
+    "y": 2.55,
+    "w": 11.7,
+    "h": 1.25
+   },
+   {
+    "t": "YOU'LL BUILD",
+    "x": 1.1,
+    "y": 4.17,
+    "w": 5.2,
+    "h": 0.35
+   },
+   {
+    "t": "A store that accepts payment and offers three shipping options, verified by a test checkout",
+    "x": 1.1,
+    "y": 4.55,
+    "w": 5.25,
+    "h": 1.05
+   },
+   {
+    "t": "WHY THE BUSINESS CARES",
+    "x": 7.05,
+    "y": 4.17,
+    "w": 5.2,
+    "h": 0.35
+   },
+   {
+    "t": "Payment and shipping are where carts are abandoned. Every method you offer, and every rate you set, is a direct customer-experience decision with a measurable effect on conversion.",
+    "x": 7.05,
+    "y": 4.55,
+    "w": 5.25,
+    "h": 1.05
+   },
+   {
+    "t": "TOOLS   WooCommerce > Settings > Payments · Settings > Shipping · Shipping zones · Shipping classes",
+    "x": 1.1,
+    "y": 5.95,
+    "w": 11.2,
+    "h": 0.62
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 123,
+  "texts": [
+   {
+    "t": "TOPIC 04 · HANDS-ON LAB",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Configure Payment Methods and Shipping Zones",
+    "x": 0.8,
+    "y": 0.54,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "LAB 5",
+    "x": 0.8,
+    "y": 1.2,
+    "w": 1.75,
+    "h": 0.4
+   },
+   {
+    "t": "Recommend and configure payment and shipping methods that improve customer experience (A3, K3).",
+    "x": 2.75,
+    "y": 1.17,
+    "w": 9.7,
+    "h": 0.55
+   }
+  ],
+  "pics": [
+   {
+    "file": "s123_1.png",
+    "x": 7.37,
+    "y": 3.57,
+    "w": 5.74,
+    "h": 1.95
+   },
+   {
+    "file": "s123_2.png",
+    "x": 0.31,
+    "y": 2.57,
+    "w": 6.74,
+    "h": 2.36
+   },
+   {
+    "file": "s123_3.png",
+    "x": 0.4,
+    "y": 5.62,
+    "w": 6.74,
+    "h": 0.81
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 124,
+  "texts": [
+   {
+    "t": "TOPIC 04 · DISCUSSION",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Discussion — Recommend Payment and Shipping for Customer Experience",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "DISCUSSION · 15 MIN",
+    "x": 0.85,
+    "y": 1.9,
+    "w": 2.5,
+    "h": 0.4
+   },
+   {
+    "t": "Working from the store you have built, recommend the payment and shipping mix that would give your customers the best experience — and justify the trade-offs.",
+    "x": 0.85,
+    "y": 2.6,
+    "w": 11.7,
+    "h": 0.95
+   },
+   {
+    "t": "Which payment methods do your customers expect, and what does each one cost you?",
+    "x": 1.01,
+    "y": 4.73,
+    "w": 2.39,
+    "h": 0.85
+   },
+   {
+    "t": "Does the customer stay on your site, or get redirected? Why does that matter for conversion?",
+    "x": 4.0,
+    "y": 4.73,
+    "w": 2.39,
+    "h": 0.85
+   },
+   {
+    "t": "Would free shipping above a threshold raise your average order value or erode your margin?",
+    "x": 6.99,
+    "y": 4.73,
+    "w": 2.39,
+    "h": 0.85
+   },
+   {
+    "t": "Which shipping zones do you actually serve, and what happens to orders outside them?",
+    "x": 9.97,
+    "y": 4.73,
+    "w": 2.39,
+    "h": 0.85
+   },
+   {
+    "t": "YOUR OUTPUT   A recommended payment and shipping configuration with the customer-experience reason for each choice.",
+    "x": 1.1,
+    "y": 5.95,
+    "w": 11.2,
+    "h": 0.62
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 125,
+  "texts": [
+   {
+    "t": "TOPIC 5",
+    "x": 1.25,
+    "y": 2.55,
+    "w": 11.0,
+    "h": 0.6
+   },
+   {
+    "t": "Manage Sales on WooCommerce Store",
+    "x": 1.25,
+    "y": 3.0,
+    "w": 11.4,
+    "h": 1.6
+   },
+   {
+    "t": "Orders & order statuses · Editing single orders · Refunds & restocking · Coupons and promotions",
+    "x": 1.27,
+    "y": 4.55,
+    "w": 11.0,
+    "h": 0.8
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 126,
+  "texts": [
+   {
+    "t": "TOPIC 05 · WHAT YOU'LL LEARN",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Key Concepts in This Topic",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Orders and statuses\nPending, Processing, Completed, On-Hold, Cancelled, Refunded and Failed track an order's life.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Managing orders\nView, filter and edit orders; change status, edit line items, add fees and apply coupons.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Adding orders manually\nPhone and offline sales can be entered by hand and emailed to the customer for payment.",
+    "x": 1.93,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Refunds\nRefund manually or through the gateway, with the option to restock the returned items.",
+    "x": 7.89,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Stock issues\nStock management, low-stock thresholds and out-of-stock handling prevent overselling.",
+    "x": 1.93,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Coupons and promotions\nPercentage, fixed cart and fixed product discounts, with usage limits and expiry dates.",
+    "x": 7.89,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 127,
+  "texts": [
+   {
+    "t": "TOPIC 05 · ORDERS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Managing Orders",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "An order is created at checkout, gets a unique ID, and carries a status through its life.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s127_1.png",
+    "x": 0.85,
+    "y": 2.58,
+    "w": 11.63,
+    "h": 3.2
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 128,
+  "texts": [
+   {
+    "t": "TOPIC 05 · THE LIFE OF AN ORDER",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Order Statuses",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Pending payment\nOrder received, no payment initiated — unpaid.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Processing\nPayment received and stock reduced; awaiting fulfilment.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Completed\nOrder fulfilled — no further action required.",
+    "x": 1.93,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "On hold\nStock is reduced, but you must confirm payment yourself.",
+    "x": 7.89,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Cancelled\nCancelled by admin or customer — stock is increased back.",
+    "x": 1.93,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Refunded / Failed\nRefunded by an admin, or payment declined or requiring authentication.",
+    "x": 7.89,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 129,
+  "texts": [
+   {
+    "t": "TOPIC 05 · ORDERS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Viewing Orders",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "WooCommerce > Orders — number, customer, date, status, address and total.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s129_1.png",
+    "x": 2.46,
+    "y": 1.9,
+    "w": 8.41,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 130,
+  "texts": [
+   {
+    "t": "TOPIC 05 · ORDERS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Screen Options and Filtering",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Choose columns and rows, filter by date, search customers, and preview with the 'eye'.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s130_1.png",
+    "x": 0.85,
+    "y": 2.35,
+    "w": 11.63,
+    "h": 3.65
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 131,
+  "texts": [
+   {
+    "t": "TOPIC 05 · ORDERS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "The Single Order Page",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "View and edit everything — status, line items, taxes, coupons, fees and notes.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s131_1.png",
+    "x": 2.49,
+    "y": 1.9,
+    "w": 8.34,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 132,
+  "texts": [
+   {
+    "t": "TOPIC 05 · ORDERS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Order Data Panel",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Modify the status, the customer note, and which user the order is assigned to.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s132_1.png",
+    "x": 3.58,
+    "y": 1.9,
+    "w": 6.18,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 133,
+  "texts": [
+   {
+    "t": "TOPIC 05 · WHAT YOU CAN CHANGE",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Editing a Single Order",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Change status\nMove the order through its lifecycle and trigger the customer emails.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Edit order items\nModify products, quantities, prices and taxes on an unpaid order.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Stock\nReduce or restore stock for the order directly from Order actions.",
+    "x": 1.93,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Apply coupons\nEnter a known coupon code — the order must be unpaid for it to take effect.",
+    "x": 7.89,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Add a fee\nEnter an amount or a percentage; negative fees apportion tax across items.",
+    "x": 1.93,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Order actions\nEmail order details to the customer, or regenerate download permissions.",
+    "x": 7.89,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 134,
+  "texts": [
+   {
+    "t": "TOPIC 05 · ORDERS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Adding an Order Manually",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "WooCommerce > Orders > Add order — for phone and offline sales.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s134_1.png",
+    "x": 1.62,
+    "y": 1.9,
+    "w": 10.1,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 135,
+  "texts": [
+   {
+    "t": "TOPIC 05 · REFUNDS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Refunding an Order",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Open the order, click Refund, enter the amount and a reason, then Refund manually.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s135_1.png",
+    "x": 3.08,
+    "y": 1.9,
+    "w": 7.17,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 136,
+  "texts": [
+   {
+    "t": "TOPIC 05 · REFUNDS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Restocking Refunded Items",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Tick 'Restock refunded items' so returned stock goes back into inventory.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s136_1.png",
+    "x": 2.17,
+    "y": 1.9,
+    "w": 8.99,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 137,
+  "texts": [
+   {
+    "t": "TOPIC 05 · COUPONS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Adding a Coupon",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Marketing > Coupons > Add coupon — enter or generate a unique code.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s137_1.png",
+    "x": 0.98,
+    "y": 1.9,
+    "w": 11.36,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 138,
+  "texts": [
+   {
+    "t": "TOPIC 05 · COUPONS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Coupon Discount Settings",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Discount type and amount, free shipping, and an expiry date.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s138_1.png",
+    "x": 1.53,
+    "y": 1.9,
+    "w": 10.26,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 139,
+  "texts": [
+   {
+    "t": "TOPIC 05 · GET THE ARITHMETIC RIGHT",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "The Three Discount Types",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Percentage discount\nA share off the qualifying items. 3 shirts at $20 = $60; 10% off gives $6.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Fixed cart discount\nA flat sum off the whole cart. 3 shirts at $20 = $60; $10 off gives $10.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Fixed product discount\nA set amount off EACH qualifying item. 3 shirts, $10 off each, gives $30.",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Restrictions & limits\nMinimum spend, product and category limits, usage limit per coupon and per user.",
+    "x": 7.89,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 140,
+  "texts": [
+   {
+    "t": "TOPIC 05 · HANDS-ON LAB",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Process Orders, Refunds and Coupons",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "LAB 6",
+    "x": 0.85,
+    "y": 1.9,
+    "w": 1.75,
+    "h": 0.4
+   },
+   {
+    "t": "Highlight and resolve issues related to sales, stock, refunds and promotions (A5, K5).",
+    "x": 2.8,
+    "y": 1.87,
+    "w": 9.7,
+    "h": 0.55
+   },
+   {
+    "t": "Run the store as a shop manager. You walk an order through its statuses, edit and manually create orders, issue a refund that restocks the item, then build a coupon and prove it applies at checkout — the day-to-day issue resolution the CMS is used for.",
+    "x": 0.85,
+    "y": 2.55,
+    "w": 11.7,
+    "h": 1.25
+   },
+   {
+    "t": "YOU'LL BUILD",
+    "x": 1.1,
+    "y": 4.17,
+    "w": 5.2,
+    "h": 0.35
+   },
+   {
+    "t": "A processed order, a completed refund with restocking, and a working discount coupon",
+    "x": 1.1,
+    "y": 4.55,
+    "w": 5.25,
+    "h": 1.05
+   },
+   {
+    "t": "WHY THE BUSINESS CARES",
+    "x": 7.05,
+    "y": 4.17,
+    "w": 5.2,
+    "h": 0.35
+   },
+   {
+    "t": "Orders, refunds and promotions are where customer problems surface. Resolving them quickly and correctly — with stock and revenue staying accurate — is the operational heart of the store.",
+    "x": 7.05,
+    "y": 4.55,
+    "w": 5.25,
+    "h": 1.05
+   },
+   {
+    "t": "TOOLS   WooCommerce > Orders · Order statuses · Refund · WooCommerce > Coupons · Checkout",
+    "x": 1.1,
+    "y": 5.95,
+    "w": 11.2,
+    "h": 0.62
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 141,
+  "texts": [
+   {
+    "t": "TOPIC 05 · HANDS-ON LAB",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Process Orders, Refunds and Coupons",
+    "x": 0.85,
+    "y": 0.53,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "LAB 6",
+    "x": 0.9,
+    "y": 1.2,
+    "w": 1.75,
+    "h": 0.4
+   },
+   {
+    "t": "Highlight and resolve issues related to sales, stock, refunds and promotions (A5, K5).",
+    "x": 2.85,
+    "y": 1.17,
+    "w": 5.62,
+    "h": 0.55
+   }
+  ],
+  "pics": [
+   {
+    "file": "s141_1.png",
+    "x": 9.13,
+    "y": 0.18,
+    "w": 4.07,
+    "h": 7.2
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 142,
+  "texts": [
+   {
+    "t": "TOPIC 6",
+    "x": 1.25,
+    "y": 2.55,
+    "w": 11.0,
+    "h": 0.6
+   },
+   {
+    "t": "Manage WooCommerce Performance",
+    "x": 1.25,
+    "y": 3.0,
+    "w": 11.4,
+    "h": 1.6
+   },
+   {
+    "t": "Sales reports · Customer & stock reports · Dashboard widgets · eCommerce metrics · Google Analytics",
+    "x": 1.27,
+    "y": 4.55,
+    "w": 11.0,
+    "h": 0.8
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 143,
+  "texts": [
+   {
+    "t": "TOPIC 06 · WHAT YOU'LL LEARN",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Key Concepts in This Topic",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "WooCommerce Reports\nOrders, Customers, Stock and Taxes — the built-in view of how the store is performing.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Sales reports\nGross and net sales by date, product and category, plus top sellers, top earners and coupon usage.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Customer and stock reports\nCustomers versus guests, and low-stock, out-of-stock and on-backorder items.",
+    "x": 1.93,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Dashboard widgets\nAt-a-glance store status on the WordPress dashboard, configurable through Screen Options.",
+    "x": 7.89,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "eCommerce metrics\nConversion rate, traffic, revenue by source, retention, repeat purchase and refund rate.",
+    "x": 1.93,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Google Analytics\nIntegrating analytics attributes revenue to channels and shows where customers drop off.",
+    "x": 7.89,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 144,
+  "texts": [
+   {
+    "t": "TOPIC 06 · REPORTS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "WooCommerce Reports",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "WooCommerce > Reports — Orders, Customers, Stock and Taxes.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s144_1.png",
+    "x": 3.27,
+    "y": 1.9,
+    "w": 6.79,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 145,
+  "texts": [
+   {
+    "t": "TOPIC 06 · REPORTS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Order Reports",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Sales by date, by product, by category, coupons by date and customer downloads.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s145_1.png",
+    "x": 3.32,
+    "y": 1.9,
+    "w": 6.68,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 146,
+  "texts": [
+   {
+    "t": "TOPIC 06 · REPORTS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Customer Reports",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Customers vs. Guests, and the customer list — sortable across time periods.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s146_1.png",
+    "x": 3.17,
+    "y": 1.9,
+    "w": 6.98,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 147,
+  "texts": [
+   {
+    "t": "TOPIC 06 · REPORTS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Stock Reports",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Low in stock, out of stock, and most stocked — lost revenue you can prevent.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s147_1.png",
+    "x": 0.85,
+    "y": 2.82,
+    "w": 11.63,
+    "h": 2.71
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 148,
+  "texts": [
+   {
+    "t": "TOPIC 06 · DASHBOARD",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Dashboard Widgets",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "WooCommerce adds status widgets to the WordPress dashboard; tune them via Screen Options.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s148_1.png",
+    "x": 0.85,
+    "y": 3.46,
+    "w": 11.63,
+    "h": 1.42
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 149,
+  "texts": [
+   {
+    "t": "TOPIC 06 · WHAT TO MEASURE  ·  K6, K7",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Metrics for a Successful Store",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Sales & revenue\nGross and net sales, revenue by traffic source, and average order value.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Conversion\nSales conversion rate — the share of visitors who actually buy.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Traffic\nWebsite traffic and organic acquisition traffic.",
+    "x": 1.93,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Engagement\nEmail click-through rate, email subscription rate and social media engagement.",
+    "x": 7.89,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Loyalty\nCustomer retention rate and repeat customer rate.",
+    "x": 1.93,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Problems\nRefund and return rate, and customer enquiries.",
+    "x": 7.89,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 150,
+  "texts": [
+   {
+    "t": "TOPIC 06 · CHOOSING WHAT TO TRACK  ·  K7",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Criteria for Evaluating a Metric",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Actionable\nDoes a change in this number tell somebody to do something differently?",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Comparable\nCan you track it consistently over time and against a target?",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Attributable\nCan you tell which channel, campaign or product caused the movement?",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Owned\nIs there a person responsible for it, and a threshold that triggers a response?",
+    "x": 7.89,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 151,
+  "texts": [
+   {
+    "t": "TOPIC 06 · EXTENDING",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "WooCommerce Extensions",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "https://woocommerce.com/product-category/woocommerce-extensions/",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s151_1.png",
+    "x": 1.07,
+    "y": 1.9,
+    "w": 11.19,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 152,
+  "texts": [
+   {
+    "t": "TOPIC 06 · EXTENDING",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Recommended Free Plugins",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "WooCommerce Admin, Mailchimp for WooCommerce, Facebook for WooCommerce and Automated Taxes.",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s152_1.png",
+    "x": 4.55,
+    "y": 1.9,
+    "w": 4.23,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 153,
+  "texts": [
+   {
+    "t": "TOPIC 06 · ANALYTICS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Google Analytics Integration",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "https://wordpress.org/plugins/woocommerce-google-analytics-integration/",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s153_1.png",
+    "x": 1.84,
+    "y": 1.9,
+    "w": 9.66,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 154,
+  "texts": [
+   {
+    "t": "TOPIC 06 · EXTENDING",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Subscriptions",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Recurring revenue — https://woocommerce.com/products/woocommerce-subscriptions/",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s154_1.png",
+    "x": 1.79,
+    "y": 1.9,
+    "w": 9.75,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 155,
+  "texts": [
+   {
+    "t": "TOPIC 06 · EXTENDING",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Bookings",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Sell time and appointments — https://woocommerce.com/products/woocommerce-bookings/",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s155_1.png",
+    "x": 1.68,
+    "y": 1.9,
+    "w": 9.97,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 156,
+  "texts": [
+   {
+    "t": "TOPIC 06 · EXTENDING",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Memberships",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Gate content and offers — https://woocommerce.com/products/woocommerce-memberships/",
+    "x": 0.85,
+    "y": 6.55,
+    "w": 11.63,
+    "h": 0.45
+   }
+  ],
+  "pics": [
+   {
+    "file": "s156_1.png",
+    "x": 1.83,
+    "y": 1.9,
+    "w": 9.67,
+    "h": 4.55
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 157,
+  "texts": [
+   {
+    "t": "TOPIC 06 · HANDS-ON LAB",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Measure Store Performance with Reports and Analytics",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "LAB 7",
+    "x": 0.85,
+    "y": 1.9,
+    "w": 1.75,
+    "h": 0.4
+   },
+   {
+    "t": "Develop and review metrics to measure the performance of the store (A2, K6, K7).",
+    "x": 2.8,
+    "y": 1.87,
+    "w": 9.7,
+    "h": 0.55
+   },
+   {
+    "t": "Turn the store's activity into evidence. You read the Orders, Customers, Stock and Taxes reports, arrange the dashboard widgets a manager would want, install the Google Analytics integration, and select the handful of metrics you would actually use to judge whether the store is succeeding.",
+    "x": 0.85,
+    "y": 2.55,
+    "w": 11.7,
+    "h": 1.25
+   },
+   {
+    "t": "YOU'LL BUILD",
+    "x": 1.1,
+    "y": 4.17,
+    "w": 5.2,
+    "h": 0.35
+   },
+   {
+    "t": "A reviewed set of store reports, a configured dashboard, and a defined list of performance metrics",
+    "x": 1.1,
+    "y": 4.55,
+    "w": 5.25,
+    "h": 1.05
+   },
+   {
+    "t": "WHY THE BUSINESS CARES",
+    "x": 7.05,
+    "y": 4.17,
+    "w": 5.2,
+    "h": 0.35
+   },
+   {
+    "t": "Metrics are only useful if they change a decision. Choosing which few to track — and knowing what each one would tell you — is what separates a measured store from a busy one.",
+    "x": 7.05,
+    "y": 4.55,
+    "w": 5.25,
+    "h": 1.05
+   },
+   {
+    "t": "TOOLS   WooCommerce > Reports · Analytics · Dashboard widgets · Screen Options · Google Analytics plugin",
+    "x": 1.1,
+    "y": 5.95,
+    "w": 11.2,
+    "h": 0.62
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 158,
+  "texts": [
+   {
+    "t": "TOPIC 06 · HANDS-ON LAB",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Measure Store Performance with Reports and Analytics",
+    "x": 0.85,
+    "y": 0.68,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "LAB 7",
+    "x": 0.85,
+    "y": 1.39,
+    "w": 1.75,
+    "h": 0.4
+   },
+   {
+    "t": "Develop and review metrics to measure the performance of the store (A2, K6, K7).",
+    "x": 2.8,
+    "y": 1.36,
+    "w": 9.7,
+    "h": 0.55
+   }
+  ],
+  "pics": [
+   {
+    "file": "s158_1.png",
+    "x": 2.71,
+    "y": 2.03,
+    "w": 7.89,
+    "h": 5.34
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 159,
+  "texts": [
+   {
+    "t": "TOPIC 06 · DISCUSSION",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Discussion — Metrics to Measure Store Performance",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "DISCUSSION · 15 MIN",
+    "x": 0.85,
+    "y": 1.9,
+    "w": 2.5,
+    "h": 0.4
+   },
+   {
+    "t": "Decide which metrics you would use to judge whether the store is succeeding, and what criteria make a metric worth tracking at all.",
+    "x": 0.85,
+    "y": 2.6,
+    "w": 11.7,
+    "h": 0.95
+   },
+   {
+    "t": "Which three metrics would you put in front of the business owner every week?",
+    "x": 1.01,
+    "y": 4.73,
+    "w": 2.39,
+    "h": 0.85
+   },
+   {
+    "t": "What makes a metric useful — is it actionable, comparable, and tied to a decision?",
+    "x": 4.0,
+    "y": 4.73,
+    "w": 2.39,
+    "h": 0.85
+   },
+   {
+    "t": "What does a rising refund rate or a falling repeat-customer rate actually tell you?",
+    "x": 6.99,
+    "y": 4.73,
+    "w": 2.39,
+    "h": 0.85
+   },
+   {
+    "t": "Which report or tool produces each metric — WooCommerce Reports or Google Analytics?",
+    "x": 9.97,
+    "y": 4.73,
+    "w": 2.39,
+    "h": 0.85
+   },
+   {
+    "t": "YOUR OUTPUT   A shortlist of performance metrics with the criteria used to select them and their data source.",
+    "x": 1.1,
+    "y": 5.95,
+    "w": 11.2,
+    "h": 0.62
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 160,
+  "texts": [
+   {
+    "t": "SECTION 3",
+    "x": 1.25,
+    "y": 2.55,
+    "w": 11.0,
+    "h": 0.6
+   },
+   {
+    "t": "Search Engine Optimization (SEO)",
+    "x": 1.25,
+    "y": 3.0,
+    "w": 11.4,
+    "h": 1.0
+   },
+   {
+    "t": "Topic 7  ·  SEO in the Age of AI Search",
+    "x": 1.27,
+    "y": 4.1,
+    "w": 11.0,
+    "h": 0.8
+   },
+   {
+    "t": "SEO",
+    "x": 10.0,
+    "y": 0.7,
+    "w": 2.8,
+    "h": 1.6
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 161,
+  "texts": [
+   {
+    "t": "TOPIC 7",
+    "x": 1.25,
+    "y": 2.55,
+    "w": 11.0,
+    "h": 0.6
+   },
+   {
+    "t": "SEO in the Age of AI Search",
+    "x": 1.25,
+    "y": 3.0,
+    "w": 11.4,
+    "h": 1.0
+   },
+   {
+    "t": "How search works · SEO, AEO & GEO · E-E-A-T · AI for SEO · On-page SEO",
+    "x": 1.27,
+    "y": 4.1,
+    "w": 11.0,
+    "h": 0.8
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 162,
+  "texts": [
+   {
+    "t": "TOPIC 07 · WHAT YOU'LL LEARN",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Key Concepts in This Topic",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "How search works\nCrawl, index, rank and serve — and what a modern results page looks like.",
+    "x": 1.93,
+    "y": 2.05,
+    "w": 4.42,
+    "h": 1.22
+   },
+   {
+    "t": "SEO, AEO and GEO\nRich snippets, featured snippets and AI Overviews, and how the three disciplines connect.",
+    "x": 7.9,
+    "y": 2.05,
+    "w": 4.42,
+    "h": 1.22
+   },
+   {
+    "t": "E-E-A-T\nExperience, Expertise, Authoritativeness and Trustworthiness.",
+    "x": 1.93,
+    "y": 3.73,
+    "w": 4.42,
+    "h": 1.22
+   },
+   {
+    "t": "AI tools for SEO\nWrite prompts around objective, keywords, intent, structure and on-page needs.",
+    "x": 7.9,
+    "y": 3.73,
+    "w": 4.42,
+    "h": 1.22
+   },
+   {
+    "t": "Titles, descriptions and URLs\nThe on-page elements that shape how a page appears in search.",
+    "x": 1.93,
+    "y": 5.41,
+    "w": 4.42,
+    "h": 1.22
+   },
+   {
+    "t": "Sitemaps and images\nHelp crawlers find your pages, and optimise images with alt text.",
+    "x": 7.9,
+    "y": 5.41,
+    "w": 4.42,
+    "h": 1.22
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 163,
+  "texts": [
+   {
+    "t": "TOPIC 07 · SEARCH LANDSCAPE",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "How a Search Engine Works",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Crawling\nDiscovering and scanning websites",
+    "x": 9.58,
+    "y": 2.05,
+    "w": 2.75,
+    "h": 0.85
+   },
+   {
+    "t": "Indexing\nAnalysing and storing information",
+    "x": 9.58,
+    "y": 3.28,
+    "w": 2.75,
+    "h": 0.85
+   },
+   {
+    "t": "Ranking\nEvaluating and ranking content",
+    "x": 9.58,
+    "y": 4.51,
+    "w": 2.75,
+    "h": 0.85
+   },
+   {
+    "t": "Serving\nDelivering results to users",
+    "x": 9.58,
+    "y": 5.74,
+    "w": 2.75,
+    "h": 0.85
+   }
+  ],
+  "pics": [
+   {
+    "file": "s163_1.png",
+    "x": 0.85,
+    "y": 1.95,
+    "w": 7.27,
+    "h": 4.85
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 164,
+  "texts": [
+   {
+    "t": "TOPIC 07 · SEARCH LANDSCAPE",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Modern Search Engine Results Page",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   }
+  ],
+  "pics": [
+   {
+    "file": "s164_1.png",
+    "x": 1.91,
+    "y": 1.9,
+    "w": 3.07,
+    "h": 4.95
+   },
+   {
+    "file": "s164_2.png",
+    "x": 5.84,
+    "y": 1.9,
+    "w": 5.72,
+    "h": 4.95
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 165,
+  "texts": [
+   {
+    "t": "TOPIC 07 · SEARCH LANDSCAPE",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "AI Overview, AI Mode and Position Zero",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "AI Overview",
+    "x": 1.15,
+    "y": 3.2,
+    "w": 3.2,
+    "h": 0.5
+   },
+   {
+    "t": "An AI-composed answer at the top of results, citing only a handful of selected sources.",
+    "x": 1.15,
+    "y": 3.85,
+    "w": 3.2,
+    "h": 2.2
+   },
+   {
+    "t": "AI Mode",
+    "x": 5.1,
+    "y": 3.2,
+    "w": 3.2,
+    "h": 0.5
+   },
+   {
+    "t": "A fully conversational search experience that replaces the results list entirely.",
+    "x": 5.1,
+    "y": 3.85,
+    "w": 3.2,
+    "h": 2.2
+   },
+   {
+    "t": "Position Zero",
+    "x": 9.05,
+    "y": 3.2,
+    "w": 3.2,
+    "h": 0.5
+   },
+   {
+    "t": "Winning a citation inside AI Overviews is the new position zero. This is the highest-value placement on the page.",
+    "x": 9.05,
+    "y": 3.85,
+    "w": 3.2,
+    "h": 2.2
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 166,
+  "texts": [
+   {
+    "t": "TOPIC 07 · SEARCH LANDSCAPE",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "What is Search Engine Optimization?",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Rank higher\nSEO uses technical and creative strategies to get your site to rank higher in search engines.",
+    "x": 1.93,
+    "y": 1.95,
+    "w": 10.4,
+    "h": 1.0
+   },
+   {
+    "t": "Be well indexed\nFollowing SEO best practice keeps your website well indexed and high in the rankings.",
+    "x": 1.93,
+    "y": 3.15,
+    "w": 10.4,
+    "h": 1.0
+   },
+   {
+    "t": "Target the right words\nBy targeting certain words through search marketing techniques, site owners improve their chances of showing for a particular search.",
+    "x": 1.93,
+    "y": 4.35,
+    "w": 10.4,
+    "h": 1.0
+   },
+   {
+    "t": "Use white-hat tactics\nWhen people look for information on a keyword, a variety of white-hat tactics help your site get returned in the results.",
+    "x": 1.93,
+    "y": 5.55,
+    "w": 10.4,
+    "h": 1.0
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 167,
+  "texts": [
+   {
+    "t": "TOPIC 07 · SEARCH LANDSCAPE",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "How SEO, AEO and GEO Interact",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "The foundation discipline: it starts with SEO, and everything else builds on it.",
+    "x": 0.85,
+    "y": 1.9,
+    "w": 11.63,
+    "h": 0.5
+   },
+   {
+    "t": "SEO",
+    "x": 1.15,
+    "y": 4.15,
+    "w": 3.1,
+    "h": 0.45
+   },
+   {
+    "t": "Earns crawlability, indexation and authority: the raw material AI systems draw from.",
+    "x": 1.15,
+    "y": 4.65,
+    "w": 3.15,
+    "h": 1.45
+   },
+   {
+    "t": "AEO",
+    "x": 5.1,
+    "y": 4.15,
+    "w": 3.1,
+    "h": 0.45
+   },
+   {
+    "t": "Structures content so machines can efficiently extract and display direct answers.",
+    "x": 5.1,
+    "y": 4.65,
+    "w": 3.15,
+    "h": 1.45
+   },
+   {
+    "t": "GEO",
+    "x": 9.05,
+    "y": 4.15,
+    "w": 3.1,
+    "h": 0.45
+   },
+   {
+    "t": "Builds the reputation signals that make AI recommend you by name.",
+    "x": 9.05,
+    "y": 4.65,
+    "w": 3.15,
+    "h": 1.45
+   },
+   {
+    "t": "One integrated effort. Three visibility outcomes.",
+    "x": 0.85,
+    "y": 6.3,
+    "w": 11.63,
+    "h": 0.5
+   }
+  ],
+  "pics": [
+   {
+    "file": "s167_1.jpg",
+    "x": 1.62,
+    "y": 2.7,
+    "w": 2.18,
+    "h": 1.35
+   },
+   {
+    "file": "s167_2.jpg",
+    "x": 5.57,
+    "y": 2.7,
+    "w": 2.18,
+    "h": 1.35
+   },
+   {
+    "file": "s167_3.jpg",
+    "x": 9.52,
+    "y": 2.7,
+    "w": 2.18,
+    "h": 1.35
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 168,
+  "texts": [
+   {
+    "t": "TOPIC 07 · SEARCH LANDSCAPE",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Beyond the Results Page — Rich Snippets",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Some results look different and are more eye-catching than just the blue line\nThese rich snippets take up more space but give extra helpful information\nAlthough not listed as #1, Google “values” such information, which can lead to higher click rates\nGoogle builds them from special codes called structured data (“invisible” labels on the page)\nThe common language is schema.org; adding it is called schema markup\nThis does NOT guarantee display — it is up to Google",
+    "x": 0.85,
+    "y": 1.95,
+    "w": 6.7,
+    "h": 4.8
+   },
+   {
+    "t": "A result with extra links, address and opening hours",
+    "x": 7.85,
+    "y": 3.1,
+    "w": 4.65,
+    "h": 0.35
+   }
+  ],
+  "pics": [
+   {
+    "file": "s168_1.png",
+    "x": 7.85,
+    "y": 2.0,
+    "w": 4.65,
+    "h": 0.87
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 169,
+  "texts": [
+   {
+    "t": "TOPIC 07 · SEARCH LANDSCAPE",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "AEO — Answer Engine Optimization",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "New searches tend to “seek answers to problems” — How to …? Google offers a “special box” even above the #1 listing: the featured snippet (Position #0).",
+    "x": 0.85,
+    "y": 1.9,
+    "w": 11.63,
+    "h": 0.7
+   },
+   {
+    "t": "BENEFITS\nMassive visibility, more brand awareness, and positions you as an authority on the subject.",
+    "x": 1.1,
+    "y": 3.0,
+    "w": 5.2,
+    "h": 1.3
+   },
+   {
+    "t": "DISADVANTAGE\nThe question is answered directly, so there is no longer a need to click the blue link and CTR goes down.",
+    "x": 7.07,
+    "y": 3.0,
+    "w": 5.2,
+    "h": 1.3
+   },
+   {
+    "t": "To optimise for a featured snippet: answer the particular question clearly, in a structured format (e.g. bullets) under clear headings, on content that already ranks highly organically.",
+    "x": 0.85,
+    "y": 4.65,
+    "w": 11.63,
+    "h": 1.0
+   },
+   {
+    "t": "This strategy is called AEO — Answer Engine Optimization",
+    "x": 1.1,
+    "y": 5.75,
+    "w": 11.2,
+    "h": 0.8
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 170,
+  "texts": [
+   {
+    "t": "TOPIC 07 · SEARCH LANDSCAPE",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "GEO — Generative Engine Optimization",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "AI Overview — summaries generated by Google’s AI that synthesise multiple web sources into a conversational answer, directly at the top of the results\nImpact: queries are answered DIRECTLY (like featured snippets), so CTR drops even lower as visitors no longer click through to individual sites\nWhere does Google look for information to synthesise the answer?\nHigh-quality, trustworthy and authoritative content\nContent that shows E-E-A-T (Experience, Expertise, Authoritativeness, Trustworthiness)",
+    "x": 0.85,
+    "y": 1.95,
+    "w": 6.2,
+    "h": 4.8
+   },
+   {
+    "t": "An AI Overview shown at the top of the results",
+    "x": 7.35,
+    "y": 4.6,
+    "w": 5.15,
+    "h": 0.35
+   }
+  ],
+  "pics": [
+   {
+    "file": "s170_1.png",
+    "x": 7.35,
+    "y": 2.1,
+    "w": 5.15,
+    "h": 1.53
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 171,
+  "texts": [
+   {
+    "t": "TOPIC 07 · SEARCH LANDSCAPE",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "AI Overview vs AI Mode",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "AI Overview",
+    "x": 1.1,
+    "y": 2.15,
+    "w": 5.2,
+    "h": 0.4
+   },
+   {
+    "t": "AI Mode",
+    "x": 7.07,
+    "y": 2.15,
+    "w": 5.2,
+    "h": 0.4
+   }
+  ],
+  "pics": [
+   {
+    "file": "s171_1.png",
+    "x": 1.1,
+    "y": 2.75,
+    "w": 5.2,
+    "h": 2.27
+   },
+   {
+    "file": "s171_2.png",
+    "x": 8.7,
+    "y": 2.65,
+    "w": 1.95,
+    "h": 4.0
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 172,
+  "texts": [
+   {
+    "t": "TOPIC 07 · SEARCH LANDSCAPE",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "GEO — Adapting to AI Search",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Adapting to this new strategy means doubling down on core SEO fundamentals",
+    "x": 0.85,
+    "y": 1.95,
+    "w": 6.5,
+    "h": 0.8
+   },
+   {
+    "t": "→  Create in-depth and helpful content",
+    "x": 1.2,
+    "y": 2.75,
+    "w": 5.8,
+    "h": 0.82
+   },
+   {
+    "t": "→  Focus on complex queries and topics that need unique perspectives or first-hand experience",
+    "x": 1.2,
+    "y": 3.75,
+    "w": 5.8,
+    "h": 0.82
+   },
+   {
+    "t": "→  Demonstrate strong E-E-A-T",
+    "x": 1.2,
+    "y": 4.75,
+    "w": 5.8,
+    "h": 0.82
+   },
+   {
+    "t": "This strategy is called Generative Engine Optimization (GEO)",
+    "x": 1.1,
+    "y": 5.85,
+    "w": 5.9,
+    "h": 0.8
+   }
+  ],
+  "pics": [
+   {
+    "file": "s172_1.png",
+    "x": 7.6,
+    "y": 1.95,
+    "w": 4.9,
+    "h": 4.33
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 173,
+  "texts": [
+   {
+    "t": "TOPIC 07 · E-E-A-T",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Experience, Expertise, Authoritativeness, Trustworthiness",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "E-E-A-T is the framework Google’s human Search Quality Raters use to evaluate the overall quality and credibility of a website and its content. It is a key principle behind Google’s drive to surface helpful and trustworthy information.",
+    "x": 0.85,
+    "y": 1.9,
+    "w": 6.4,
+    "h": 1.3
+   },
+   {
+    "t": "Feature real people\nEvery piece of advice-driven content (like blog posts) should have a visible author byline with a photo and a brief bio highlighting their specific qualifications.",
+    "x": 1.93,
+    "y": 3.4,
+    "w": 5.15,
+    "h": 1.42
+   },
+   {
+    "t": "Show first-hand experience\nInclude original, non-stock images or videos. Share case studies or testimonials that detail a specific journey. Avoid generic content and create the most comprehensive, detailed and accurate guides possible for your niche topics.",
+    "x": 1.93,
+    "y": 5.2,
+    "w": 5.15,
+    "h": 1.42
+   }
+  ],
+  "pics": [
+   {
+    "file": "s173_1.png",
+    "x": 7.6,
+    "y": 1.95,
+    "w": 4.9,
+    "h": 4.33
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 174,
+  "texts": [
+   {
+    "t": "TOPIC 07 · E-E-A-T",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Building Authoritativeness and Trustworthiness",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Authoritativeness",
+    "x": 1.15,
+    "y": 2.2,
+    "w": 5.1,
+    "h": 0.5
+   },
+   {
+    "t": "Earn quality backlinks: create unique, high-value content that other reputable sites will naturally want to link to.\nHighlight mentions: add an “As Seen On” or “Featured In” section showcasing the logos of publications.\nPublic profiles: keep consistent, professional profiles on LinkedIn, Google Business Profile and industry directories.",
+    "x": 1.15,
+    "y": 2.9,
+    "w": 5.1,
+    "h": 3.6
+   },
+   {
+    "t": "Trustworthiness",
+    "x": 7.12,
+    "y": 2.2,
+    "w": 5.1,
+    "h": 0.5
+   },
+   {
+    "t": "Ensure security: secure your website with HTTPS.\nTransparency pages: make About Us, Contact Us and Policies easy to find and clear.\nReviews: embed or link to strong Google reviews and other testimonials prominently to build social proof.",
+    "x": 7.12,
+    "y": 2.9,
+    "w": 5.1,
+    "h": 3.6
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 175,
+  "texts": [
+   {
+    "t": "TOPIC 07 · AI FOR SEO",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Using AI Tools for SEO — Part 1",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "When writing an AI prompt for SEO, guide the model to produce output that aligns with search intent, ranking factors and your business goals.",
+    "x": 0.85,
+    "y": 1.85,
+    "w": 11.63,
+    "h": 0.6
+   },
+   {
+    "t": "Define the OBJECTIVE",
+    "x": 1.7,
+    "y": 2.65,
+    "w": 2.8,
+    "h": 0.75
+   },
+   {
+    "t": "Informational (blog or informative posts)\nTransactional (pages — products and services)\nNavigational (branding or location)",
+    "x": 1.1,
+    "y": 3.5,
+    "w": 3.3,
+    "h": 1.5
+   },
+   {
+    "t": "EXAMPLE\nGenerate a landing page for Hatha Yoga to rank for XYZ Yoga Studio in Singapore",
+    "x": 1.15,
+    "y": 5.15,
+    "w": 3.15,
+    "h": 1.25
+   },
+   {
+    "t": "Specify TARGET KEYWORDS & TYPES",
+    "x": 5.65,
+    "y": 2.65,
+    "w": 2.8,
+    "h": 0.75
+   },
+   {
+    "t": "Short-tail buying keywords\nHigh search volume\nHigh relevance, low competition",
+    "x": 5.05,
+    "y": 3.5,
+    "w": 3.3,
+    "h": 1.5
+   },
+   {
+    "t": "EXAMPLE\n… Include short-tail buying keywords factoring high search volume, high relevance and low competition …",
+    "x": 5.1,
+    "y": 5.15,
+    "w": 3.15,
+    "h": 1.25
+   },
+   {
+    "t": "Identify search INTENT and AUDIENCE",
+    "x": 9.6,
+    "y": 2.65,
+    "w": 2.8,
+    "h": 0.75
+   },
+   {
+    "t": "Audience (consumers, B2B, SMEs)\nIntent (solve problems — what are they facing?)",
+    "x": 9.0,
+    "y": 3.5,
+    "w": 3.3,
+    "h": 1.5
+   },
+   {
+    "t": "EXAMPLE\nTarget audience — busy office workers with limited time who want to stay healthy",
+    "x": 9.05,
+    "y": 5.15,
+    "w": 3.15,
+    "h": 1.25
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 176,
+  "texts": [
+   {
+    "t": "TOPIC 07 · AI FOR SEO",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Using AI Tools for SEO — Part 2",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Define CONTENT TYPE and STRUCTURE",
+    "x": 1.7,
+    "y": 2.1,
+    "w": 2.8,
+    "h": 0.75
+   },
+   {
+    "t": "Search engines favour well-structured content",
+    "x": 1.1,
+    "y": 2.95,
+    "w": 3.3,
+    "h": 1.5
+   },
+   {
+    "t": "EXAMPLE\nThe page to be 1,000 words with relevant H1, H2 and H3 headings. Where relevant, include an FAQ section",
+    "x": 1.15,
+    "y": 5.15,
+    "w": 3.15,
+    "h": 1.25
+   },
+   {
+    "t": "Optimise for ON-PAGE requirements",
+    "x": 5.65,
+    "y": 2.1,
+    "w": 2.8,
+    "h": 0.75
+   },
+   {
+    "t": "Meta data — titles and descriptions\nImage alt text\nURL and internal linking\n(covered later in this topic)",
+    "x": 5.05,
+    "y": 2.95,
+    "w": 3.3,
+    "h": 1.5
+   },
+   {
+    "t": "EXAMPLE\n… with SEO meta title, description and suggest internal links",
+    "x": 5.1,
+    "y": 5.15,
+    "w": 3.15,
+    "h": 1.25
+   },
+   {
+    "t": "Include E-E-A-T factors",
+    "x": 9.6,
+    "y": 2.1,
+    "w": 2.8,
+    "h": 0.75
+   },
+   {
+    "t": "Improves content credibility and ranking potential\n(covered earlier in this topic)",
+    "x": 9.0,
+    "y": 2.95,
+    "w": 3.3,
+    "h": 1.5
+   },
+   {
+    "t": "EXAMPLE\n… to include E-E-A-T factors",
+    "x": 9.05,
+    "y": 5.15,
+    "w": 3.15,
+    "h": 1.25
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 177,
+  "texts": [
+   {
+    "t": "TOPIC 07 · AI FOR SEO",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Using Gemini to Find Keywords",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "EXAMPLE PROMPT\nI am optimizing a yoga studio in Singapore. Give me a list of 8 buying keywords related to yoga studio that have a high informational search intent, low competition and high relevance. Format the output as a bulleted list.",
+    "x": 1.15,
+    "y": 1.9,
+    "w": 11.2,
+    "h": 1.15
+   },
+   {
+    "t": "RESULT",
+    "x": 0.85,
+    "y": 3.15,
+    "w": 11.63,
+    "h": 0.35
+   },
+   {
+    "t": "Best beginner yoga classes Singapore reviews\nHigh intent to join, seeking validation / social proof",
+    "x": 1.05,
+    "y": 3.5,
+    "w": 5.4,
+    "h": 0.7
+   },
+   {
+    "t": "Compare yoga studio membership prices Singapore\nActively comparing options and close to purchasing",
+    "x": 7.02,
+    "y": 3.5,
+    "w": 5.4,
+    "h": 0.7
+   },
+   {
+    "t": "What to look for in a hot yoga studio Singapore\nSeeking detailed information to make a final decision",
+    "x": 1.05,
+    "y": 4.3,
+    "w": 5.4,
+    "h": 0.7
+   },
+   {
+    "t": "Trial class package [Your Neighbourhood] yoga\nVery high intent, location-specific, low competition",
+    "x": 7.02,
+    "y": 4.3,
+    "w": 5.4,
+    "h": 0.7
+   },
+   {
+    "t": "Prenatal yoga classes Singapore cost and schedule\nSpecific need, looking for practical buying details",
+    "x": 1.05,
+    "y": 5.1,
+    "w": 5.4,
+    "h": 0.7
+   },
+   {
+    "t": "Which yoga style is best for stress relief Singapore\nInformational research leading to class enrolment",
+    "x": 7.02,
+    "y": 5.1,
+    "w": 5.4,
+    "h": 0.7
+   },
+   {
+    "t": "Affordable private yoga lessons Singapore rates\nA specific, high-value service with a cost query",
+    "x": 1.05,
+    "y": 5.9,
+    "w": 5.4,
+    "h": 0.7
+   },
+   {
+    "t": "How to choose a yoga studio for back pain Singapore\nProblem-solving intent, looking for a specialised service",
+    "x": 7.02,
+    "y": 5.9,
+    "w": 5.4,
+    "h": 0.7
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 178,
+  "texts": [
+   {
+    "t": "TOPIC 07 · ON-PAGE SEO",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Page Title / Meta Title",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "A <title> tag tells both users and search engines what the topic of a page is\nIt sits within the <head> element of the HTML document\nCreate a unique title for each page on your site\nIt is the most important meta tag for SEO and appears on the search results page\nIt is your tagline for the page\nIt should be roughly 50–60 characters",
+    "x": 0.85,
+    "y": 1.95,
+    "w": 7.2,
+    "h": 4.8
+   }
+  ],
+  "pics": [
+   {
+    "file": "s178_1.png",
+    "x": 8.5,
+    "y": 1.95,
+    "w": 2.88,
+    "h": 2.3
+   },
+   {
+    "file": "s178_2.png",
+    "x": 8.5,
+    "y": 4.4,
+    "w": 2.84,
+    "h": 2.3
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 179,
+  "texts": [
+   {
+    "t": "TOPIC 07 · ON-PAGE SEO",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Meta Titles: Your First Impression Everywhere",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "WHY IT MATTERS",
+    "x": 1.15,
+    "y": 2.2,
+    "w": 3.2,
+    "h": 0.4
+   },
+   {
+    "t": "The clickable headline in search results is also the first label AI systems read when evaluating a page. It signals relevance immediately.",
+    "x": 1.15,
+    "y": 2.8,
+    "w": 3.15,
+    "h": 3.7
+   },
+   {
+    "t": "EXAMPLE",
+    "x": 5.1,
+    "y": 2.2,
+    "w": 3.2,
+    "h": 0.4
+   },
+   {
+    "t": "Hatha Yoga Singapore | Island Yoga\nKeyword first. Brand second. Under 60 characters. Distinct from every other page on the site.",
+    "x": 5.1,
+    "y": 2.8,
+    "w": 3.15,
+    "h": 3.7
+   },
+   {
+    "t": "THE RULES",
+    "x": 9.05,
+    "y": 2.2,
+    "w": 3.2,
+    "h": 0.4
+   },
+   {
+    "t": "Lead with the primary keyword\nKeep to roughly 60 characters\nEvery page gets a unique title",
+    "x": 9.05,
+    "y": 2.8,
+    "w": 3.15,
+    "h": 3.7
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 180,
+  "texts": [
+   {
+    "t": "TOPIC 07 · ON-PAGE SEO",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Example: Asking AI for a Page Title",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "PROMPT   Please provide a keyworded SEO title for a Hatha yoga class and justify the result",
+    "x": 1.15,
+    "y": 1.9,
+    "w": 11.2,
+    "h": 0.75
+   },
+   {
+    "t": "RESULT",
+    "x": 0.85,
+    "y": 2.8,
+    "w": 3.0,
+    "h": 0.3
+   },
+   {
+    "t": "JUSTIFICATION",
+    "x": 0.85,
+    "y": 4.45,
+    "w": 11.63,
+    "h": 0.3
+   },
+   {
+    "t": "Primary keyword inclusion\nHatha Yoga Classes is the core service and style searched; Singapore is essential for local SEO.",
+    "x": 1.05,
+    "y": 4.95,
+    "w": 3.35,
+    "h": 1.6
+   },
+   {
+    "t": "User intent and appeal\n“Beginner Friendly & All Levels” answers the common query “Is Hatha yoga good for beginners?”",
+    "x": 5.0,
+    "y": 4.95,
+    "w": 3.35,
+    "h": 1.6
+   },
+   {
+    "t": "Conciseness and length\nThe title is kept close to the 60-character limit.",
+    "x": 8.95,
+    "y": 4.95,
+    "w": 3.35,
+    "h": 1.6
+   }
+  ],
+  "pics": [
+   {
+    "file": "s180_1.png",
+    "x": 0.85,
+    "y": 3.1,
+    "w": 7.9,
+    "h": 1.2
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 181,
+  "texts": [
+   {
+    "t": "TOPIC 07 · ON-PAGE SEO",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Example: Page Title in All in One SEO",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Using the WordPress All-in-One SEO plugin",
+    "x": 0.85,
+    "y": 1.9,
+    "w": 11.63,
+    "h": 0.4
+   },
+   {
+    "t": "✓",
+    "x": 1.13,
+    "y": 5.4,
+    "w": 0.7,
+    "h": 0.7
+   },
+   {
+    "t": "Check the character counter\nThe AI-written title fills the guide exactly: “60 out of 60 max recommended characters”. Keep titles at roughly 50–60 characters.",
+    "x": 1.93,
+    "y": 5.05,
+    "w": 10.38,
+    "h": 1.4
+   }
+  ],
+  "pics": [
+   {
+    "file": "s181_1.png",
+    "x": 0.85,
+    "y": 2.5,
+    "w": 11.63,
+    "h": 2.12
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 182,
+  "texts": [
+   {
+    "t": "TOPIC 07 · ON-PAGE SEO",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Meta Description",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "The description meta tag gives Google and other search engines a summary of what the page is about\nA page’s title may be a few words, whereas its description might be a sentence or two, or a short paragraph\nLike the <title> tag, it sits within the <head> element of your HTML document\nIt matters because Google might use it as the snippet for your page\nIt should be roughly 160 characters",
+    "x": 0.85,
+    "y": 1.95,
+    "w": 7.2,
+    "h": 4.8
+   }
+  ],
+  "pics": [
+   {
+    "file": "s182_1.png",
+    "x": 8.5,
+    "y": 1.95,
+    "w": 2.76,
+    "h": 2.3
+   },
+   {
+    "file": "s182_2.png",
+    "x": 8.5,
+    "y": 4.4,
+    "w": 2.84,
+    "h": 2.3
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 183,
+  "texts": [
+   {
+    "t": "TOPIC 07 · ON-PAGE SEO",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Meta Descriptions: The Pitch Below the Title",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "The Format",
+    "x": 1.15,
+    "y": 3.2,
+    "w": 3.2,
+    "h": 0.8
+   },
+   {
+    "t": "Roughly 155 characters. State the value clearly, include the keyword naturally and end with a reason to visit or act.",
+    "x": 1.15,
+    "y": 4.0,
+    "w": 3.15,
+    "h": 2.1
+   },
+   {
+    "t": "Click-Through, Not Ranking",
+    "x": 5.1,
+    "y": 3.2,
+    "w": 3.2,
+    "h": 0.8
+   },
+   {
+    "t": "Not a direct ranking factor, but a direct click-through factor. A compelling description earns the click even from a lower position.",
+    "x": 5.1,
+    "y": 4.0,
+    "w": 3.15,
+    "h": 2.1
+   },
+   {
+    "t": "AI Reads It Too",
+    "x": 9.05,
+    "y": 3.2,
+    "w": 3.2,
+    "h": 0.8
+   },
+   {
+    "t": "AI systems read descriptions when summarising what a page offers. Write for the machine as well as the human.",
+    "x": 9.05,
+    "y": 4.0,
+    "w": 3.15,
+    "h": 2.1
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 184,
+  "texts": [
+   {
+    "t": "TOPIC 07 · ON-PAGE SEO",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Example: Meta Description in All in One SEO",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Using the WordPress All-in-One SEO plugin",
+    "x": 0.85,
+    "y": 1.9,
+    "w": 11.63,
+    "h": 0.4
+   }
+  ],
+  "pics": [
+   {
+    "file": "s184_1.png",
+    "x": 0.85,
+    "y": 2.4,
+    "w": 11.63,
+    "h": 2.5
+   },
+   {
+    "file": "s184_2.png",
+    "x": 0.85,
+    "y": 5.1,
+    "w": 10.22,
+    "h": 1.7
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 185,
+  "texts": [
+   {
+    "t": "TOPIC 07 · ON-PAGE SEO",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Page URL",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Search engines need a unique URL for each piece of content to crawl and index it and to refer users to it\nDifferent content (e.g. different products in a shop) and modified content (e.g. translations or regional variations) need separate URLs to be shown in search appropriately\nThe URL is usually displayed in the search result below the document title\nGoogle recommends that all websites use https:// when possible",
+    "x": 0.85,
+    "y": 1.95,
+    "w": 7.2,
+    "h": 4.8
+   },
+   {
+    "t": "The URL appears below the page title",
+    "x": 8.5,
+    "y": 4.4,
+    "w": 4.0,
+    "h": 0.35
+   }
+  ],
+  "pics": [
+   {
+    "file": "s185_1.png",
+    "x": 8.5,
+    "y": 2.3,
+    "w": 4.0,
+    "h": 1.68
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 186,
+  "texts": [
+   {
+    "t": "TOPIC 07 · ON-PAGE SEO",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Sitemap",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "What it is\nA sitemap is a file listing the web pages of your site, telling Google and other search engines about the organisation of your site content.",
+    "x": 1.93,
+    "y": 2.2,
+    "w": 10.38,
+    "h": 1.7
+   },
+   {
+    "t": "Why it helps\nSearch engine web crawlers like Googlebot read this file to crawl your site more intelligently.",
+    "x": 1.93,
+    "y": 4.4,
+    "w": 10.38,
+    "h": 1.7
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 187,
+  "texts": [
+   {
+    "t": "TOPIC 07 · ON-PAGE SEO",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "AI and XML Sitemap",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "AI cannot crawl your site to generate a complete sitemap",
+    "x": 0.85,
+    "y": 3.8,
+    "w": 6.4,
+    "h": 0.35
+   },
+   {
+    "t": "WHY AI FALLS SHORT\nBuilding a sitemap needs direct access to, and scraping of, your site\nUse an online generator or your SEO plugin instead",
+    "x": 7.7,
+    "y": 1.95,
+    "w": 4.8,
+    "h": 2.2
+   },
+   {
+    "t": "Upload the file to the root folder, then add it in Search Console",
+    "x": 7.7,
+    "y": 6.3,
+    "w": 4.8,
+    "h": 0.35
+   }
+  ],
+  "pics": [
+   {
+    "file": "s187_1.png",
+    "x": 0.85,
+    "y": 1.95,
+    "w": 6.4,
+    "h": 1.65
+   },
+   {
+    "file": "s187_2.png",
+    "x": 0.85,
+    "y": 4.25,
+    "w": 6.4,
+    "h": 2.48
+   },
+   {
+    "file": "s187_3.png",
+    "x": 7.7,
+    "y": 4.25,
+    "w": 4.8,
+    "h": 1.96
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 188,
+  "texts": [
+   {
+    "t": "TOPIC 07 · ON-PAGE SEO",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Optimize Your Images",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Use HTML image elements",
+    "x": 1.15,
+    "y": 3.2,
+    "w": 3.2,
+    "h": 0.8
+   },
+   {
+    "t": "Use the <img> or <picture> elements. Semantic markup helps crawlers find and process images. Avoid using CSS to display images that you want indexed.",
+    "x": 1.15,
+    "y": 4.0,
+    "w": 3.15,
+    "h": 2.1
+   },
+   {
+    "t": "Use the alt attribute",
+    "x": 5.1,
+    "y": 3.2,
+    "w": 3.2,
+    "h": 0.8
+   },
+   {
+    "t": "Provide a descriptive filename and alt text. The alt attribute gives alternative text for the image if it cannot be displayed.",
+    "x": 5.1,
+    "y": 4.0,
+    "w": 3.15,
+    "h": 2.1
+   },
+   {
+    "t": "Use supported file types",
+    "x": 9.05,
+    "y": 3.2,
+    "w": 3.2,
+    "h": 0.8
+   },
+   {
+    "t": "Most browsers support JPEG, GIF, PNG, BMP and WebP image formats.",
+    "x": 9.05,
+    "y": 4.0,
+    "w": 3.15,
+    "h": 2.1
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 189,
+  "texts": [
+   {
+    "t": "TOPIC 07 · ON-PAGE SEO",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Optimize Your Images — Alt Text in WordPress",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   }
+  ],
+  "pics": [
+   {
+    "file": "s189_1.png",
+    "x": 0.85,
+    "y": 1.95,
+    "w": 11.62,
+    "h": 4.85
+   }
+  ],
+  "tables": []
+ },
+ {
+  "n": 190,
+  "texts": [
+   {
+    "t": "WRAP-UP",
+    "x": 1.25,
+    "y": 2.55,
+    "w": 11.0,
+    "h": 0.6
+   },
+   {
+    "t": "Course Summary & Next Steps",
+    "x": 1.25,
+    "y": 3.0,
+    "w": 11.4,
+    "h": 1.6
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 191,
+  "texts": [
+   {
+    "t": "LEARNING OUTCOMES",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "What You Achieved",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "LO1 · Setup and monitor\nInstalled WooCommerce, applied a theme, and set currency, tax and permissions.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 10.31,
+    "h": 0.38
+   },
+   {
+    "t": "LO2 · Edit and curate\nCreated products with descriptions, images, galleries, categories and tags.",
+    "x": 1.93,
+    "y": 2.93,
+    "w": 10.31,
+    "h": 0.38
+   },
+   {
+    "t": "LO3 · Maintain content\nBuilt variable products and bulk-updated the catalogue by CSV.",
+    "x": 1.93,
+    "y": 3.77,
+    "w": 10.31,
+    "h": 0.38
+   },
+   {
+    "t": "LO4 · Payments & shipping\nConfigured gateways and a shipping zone with three delivery options.",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 10.31,
+    "h": 0.38
+   },
+   {
+    "t": "LO5 · Manage issues\nProcessed orders, issued a refund with restocking, and ran a coupon promotion.",
+    "x": 1.93,
+    "y": 5.45,
+    "w": 10.31,
+    "h": 0.38
+   },
+   {
+    "t": "LO6 · Manage performance\nRead the sales, customer and stock reports and defined a metric set.",
+    "x": 1.93,
+    "y": 6.29,
+    "w": 10.31,
+    "h": 0.38
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 192,
+  "texts": [
+   {
+    "t": "AFTER TODAY",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Your Next Steps",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Keep building your store\nYour WooCommerce site and catalogue stay yours after the course.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Launch with a real product\nPick one product, price it properly, and take a real order.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Revisit the Learner Guide\nEvery lab's step-by-step instructions are there for you to repeat.",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Explore the documentation\nOfficial guides at https://woocommerce.com/documentation/",
+    "x": 7.89,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 193,
+  "texts": [
+   {
+    "t": "CONTINUE YOUR LEARNING",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Recommended Courses",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Search Engine Optimization (SEO)\nEnhance brand awareness and drive organic traffic to your new store.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Email Campaigns with Mailchimp\nTurn your customer list into repeat revenue with high-converting campaigns.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Professional Websites with WordPress\nDeepen the CMS skills underneath WooCommerce.",
+    "x": 1.93,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "SEO for Small and Medium Enterprises\nPractical search optimisation scoped to an SME budget.",
+    "x": 7.89,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Business Innovation with Blockchain\nExplore emerging technology for commerce and payments.",
+    "x": 1.93,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Full catalogue\nBrowse everything at www.tertiarycourses.com.sg",
+    "x": 7.89,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 194,
+  "texts": [
+   {
+    "t": "SUMMARY",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Summary & Q&A",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "The platform\nWooCommerce turns WordPress into a complete, fully customisable online store.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "The content\nProducts, categories, attributes and variations are what you curate and maintain.",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "The commerce\nPayments and shipping are customer-experience decisions that shape conversion.",
+    "x": 1.93,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "The operations\nOrders, refunds and coupons are the day-to-day issues a store manager resolves.",
+    "x": 7.89,
+    "y": 3.77,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "The evidence\nReports and analytics tell you whether any of it is actually working.",
+    "x": 1.93,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   },
+   {
+    "t": "Over to you\nAny questions before the assessment?",
+    "x": 7.89,
+    "y": 5.45,
+    "w": 4.34,
+    "h": 1.22
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 195,
+  "texts": [
+   {
+    "t": "WE'RE HERE TO HELP — DURING AND AFTER THE CLASS",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Support",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Email\nenquiry@tertiaryinfotech.com",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Telephone\n+65 6100 0613",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Website\nwww.tertiarycourses.com.sg",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "LMS / TMS portal\nhttps://lms-tms.tertiaryinfotech.com",
+    "x": 7.89,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 196,
+  "texts": [
+   {
+    "t": "ASSESSMENT · 90 MINUTES TOTAL",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Final Assessment",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Practical Performance — 75 min",
+    "x": 1.1,
+    "y": 2.2,
+    "w": 3.2,
+    "h": 0.6
+   },
+   {
+    "t": "•  Build and manage a WooCommerce store\n•  Assesses abilities A1–A6\n•  Open book, done individually",
+    "x": 1.1,
+    "y": 2.95,
+    "w": 3.2,
+    "h": 3.4
+   },
+   {
+    "t": "Oral Questioning — 15 min",
+    "x": 5.25,
+    "y": 2.2,
+    "w": 3.2,
+    "h": 0.6
+   },
+   {
+    "t": "•  Open-ended questions, 1:1\n•  Assesses knowledge K1–K7\n•  Open book",
+    "x": 5.25,
+    "y": 2.95,
+    "w": 3.2,
+    "h": 3.4
+   },
+   {
+    "t": "Before you begin",
+    "x": 9.4,
+    "y": 2.2,
+    "w": 3.2,
+    "h": 0.6
+   },
+   {
+    "t": "•  Take the Assessment digital attendance\n•  Complete the TRAQOM survey\n•  Slides + Learner Guide allowed\n•  Submit as directed by your assessor",
+    "x": 9.4,
+    "y": 2.95,
+    "w": 3.2,
+    "h": 3.4
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 197,
+  "texts": [
+   {
+    "t": "ON ASSESSMENT DAY",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Assessment Flow",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "TRAQOM survey — scan the QR code on the LMS",
+    "x": 1.01,
+    "y": 4.1,
+    "w": 1.33,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 2.46,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "Assessment digital attendance — scan the SSG QR",
+    "x": 3.0,
+    "y": 4.1,
+    "w": 1.33,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 4.46,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "Complete the Practical Performance — 75 min",
+    "x": 5.0,
+    "y": 4.1,
+    "w": 1.33,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 6.46,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "Answer the Oral Questioning — 15 min, 1:1",
+    "x": 7.0,
+    "y": 4.1,
+    "w": 1.33,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 8.45,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "Submit your work as directed",
+    "x": 8.99,
+    "y": 4.1,
+    "w": 1.33,
+    "h": 1.45
+   },
+   {
+    "t": "▶",
+    "x": 10.45,
+    "y": 3.83,
+    "w": 0.42,
+    "h": 0.6
+   },
+   {
+    "t": "Sign the Assessment Summary Record",
+    "x": 10.98,
+    "y": 4.1,
+    "w": 1.33,
+    "h": 1.45
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 198,
+  "texts": [
+   {
+    "t": "TRAQOM · SSG DIGITAL ATTENDANCE",
+    "x": 0.85,
+    "y": 0.5,
+    "w": 11.6,
+    "h": 0.4
+   },
+   {
+    "t": "Digital Attendance & TRAQOM Survey (Mandatory)",
+    "x": 0.85,
+    "y": 0.9,
+    "w": 11.9,
+    "h": 0.9
+   },
+   {
+    "t": "Assessment attendance\nTake the Assessment digital attendance before you begin — scan the SSG QR code.",
+    "x": 1.93,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Cert & TRAQOM survey\nComplete the mandatory survey at https://lms-tms.tertiaryinfotech.com/",
+    "x": 7.89,
+    "y": 2.09,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "Your certificate\nYour certificate is issued through the LMS once you are assessed Competent.",
+    "x": 1.93,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   },
+   {
+    "t": "75% minimum\nAt least 75% attendance is required to be eligible for assessment and funding.",
+    "x": 7.89,
+    "y": 4.61,
+    "w": 4.34,
+    "h": 2.06
+   }
+  ],
+  "pics": [],
+  "tables": []
+ },
+ {
+  "n": 199,
+  "texts": [
+   {
+    "t": "SEE YOU AT THE NEXT COURSE",
+    "x": 1.1,
+    "y": 2.2,
+    "w": 11.0,
+    "h": 0.5
+   },
+   {
+    "t": "Thank You!",
+    "x": 1.1,
+    "y": 2.8,
+    "w": 11.3,
+    "h": 2.4
+   },
+   {
+    "t": "You can now build, run and measure a complete eCommerce store with WooCommerce.",
+    "x": 1.12,
+    "y": 4.9,
+    "w": 11.0,
+    "h": 1.2
+   }
+  ],
+  "pics": [],
+  "tables": []
+ }
+]

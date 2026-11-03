@@ -1,0 +1,21 @@
+LAB 3 — Let AI Build the New-Season Catalogue
+AI for eCommerce (TGS-2026064474) · paste each prompt into ChatGPT
+========================================================================
+
+Before the first prompt: attach data/brand-brief.txt (paperclip icon in ChatGPT).
+
+[PROMPT 1] Step 1 — Turn the supplier notes into a CSV
+------------------------------------------------------------------------
+ROLE: You are an eCommerce catalogue manager who prepares WooCommerce imports.
+CONTEXT: The attached supplier notes list four new Harbour & Co products. The brand brief sets the voice.
+TASK: Produce a CSV for the WooCommerce product importer, one row per product.
+CONSTRAINTS: Use exactly these headers in this order: Type,SKU,Name,Published,Short description,Regular price,Sale price,Categories,Tags,In stock?,Stock,Weight (kg)
+Type = simple. Published = 1. In stock? = 1. Categories use ' > ' for hierarchy, e.g. Apparel > Bottoms. Weight in kg (250g = 0.25). Prices are numbers with no S$ sign. Leave Sale price empty when there is no promo. Short description ≤ 25 words in the brand voice, built only from the notes. Wrap any field containing a comma in double quotes. Tag every linen or resort item with 'resort'.
+FORMAT: One CSV code block only, then a table listing each SKU with its price and stock so I can check them.
+
+[PROMPT 2] Step 9 — Ask AI for a catalogue audit
+------------------------------------------------------------------------
+ROLE: You are a catalogue QA analyst.
+CONTEXT: The attached file is Harbour & Co's full product export.
+TASK: Find maintenance problems: missing images, missing short descriptions, duplicate or malformed SKUs, products with no category or still in 'Uncategorized', sale prices higher than regular prices, stock of 0.
+FORMAT: A table: SKU · problem · fix. Then the three fixes that matter most for customers.

@@ -1,0 +1,29 @@
+"""Document Version Control Record rows shared by the Lesson Plan and the Learner Guide."""
+import course_data as C
+
+PRIOR = [
+ ("14.0", "20 February 2023", "Previous release of 'Building a Successful eCommerce Store with WooCommerce' (under the superseded "
+  "course accreditation), one training day with five topics and four in-class activities.", C.TRAINER),
+ ("15.0", "10 August 2026", "Major revision under the current course accreditation. Content carried forward from the approved v14 "
+  "Master Trainer Slides and re-authored to the current house standard; the four legacy activities expanded into seven structured "
+  "hands-on labs; Skills Framework mapping, lab troubleshooting and a WooCommerce glossary added. Assessment stated as Practical "
+  "Performance 75 min plus Oral Questioning 15 min.", C.TRAINER),
+ ("15.1", "11 August 2026", "Adds the classroom demo lab environment — five demo WordPress training sites (wp1–wp5.tertiarytraining.com), "
+  "one per learner, reset before each class — and the Harbour & Co demo-store storyline with named mock products and a sample product CSV.", C.TRAINER),
+ ("15.2", "28 September 2026", "Course retitled from 'Building a Successful eCommerce Store with WooCommerce' to 'AI for eCommerce' to "
+  "match the current course listing. Topics, labs, schedule and assessment unchanged.", C.TRAINER),
+]
+V16 = (C.VERSION.lstrip("v"), C.VERSION_DATE,
+       "Major revision from the trainer-merged v16 master deck. Seven topics: Topic 1 AI for WordPress and WooCommerce (choosing ChatGPT, "
+       "Gemini or Claude, model tiers, prompt structure, WordPress 7 AI Connectors and AI features) and Topic 7 SEO in the Age of AI Search "
+       "(SEO, AEO, GEO, E-E-A-T, AI for SEO, on-page SEO) join the five WooCommerce topics. The seven labs are rebuilt as one Generative-AI "
+       "storyline for Harbour & Co, a Singapore fashion label — set up the store with GenAI (Labs 1–5: AI-designed homepage, AI product photos "
+       "and copy, AI-built CSV catalogue, AI-drafted policies with payments and shipping, orders and refunds with AI replies), get found with "
+       "SEO (Lab 6) and get customers with digital marketing (Lab 7: social posts, MailPoet newsletter, UTM-tracked RESORT15 campaign). Each lab "
+       "has its own folder with an instructions PDF and a Step → Prompt Playbook page, copy-ready prompts, mock data, product images and copy, "
+       "WordPress/WooCommerce templates and the Harbour & Co Toolkit plugin; the Markdown lab files are retired. Install-WooCommerce steps and "
+       "the new training logins (trainingN@tertiaryinfotech.com) added. Every lab was tested end to end on WordPress 7.1.4 + WooCommerce 11.2.1 "
+       "in a docker sandbox (docker/). Deck redesigned in the 'Agentic AI Applications with Claude Code' house design. Schedule re-timed to the "
+       "Course Proposal (each LU 60 min classroom + 18 min hands-on). Practical Performance updated to v16.1: eight screenshot tasks, one per lab "
+       "outcome; Oral Questioning unchanged.", C.TRAINER)
+ROWS = PRIOR + [V16]

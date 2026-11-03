@@ -1,52 +1,26 @@
 #!/usr/bin/env bash
-# Build every artifact for "AI for eCommerce"
-# (TGS-2026064474) from the
-# single source of truth (course_data.py + data_domain1..5.py).
+# Build every artifact for "AI for eCommerce" (TGS-2026064474) from the single source
+# (course_data.py + data_labs.py + mock_data.py + lab_kit.py; teaching slides from master_map.json).
 #
-#   PPT + PDF   ->  courseware/
-#   LP  + PDF   ->  courseware/   (Word TOC field injected with real page numbers)
-#   LG  + PDF   ->  courseware/   (+ the Markdown mirror at the repo root)
-#   labs/*.md   ->  labs/
-#   assessment  ->  assessment/   (WA + PP, question paper + answer key)
+#   labs/lab-NN-*/  + labs/prompts/   build_labs.py   (instructions PDFs, prompts, data, assets, templates, plugin)
+#   PPT + PDF  ->  courseware/        build_slides.py (Claude Code course design, ccdeck.py)
+#   LP  + PDF  ->  courseware/        build_lesson_plan.py
+#   LG  + PDF  ->  courseware/        build_learner_guide.py (+ LG-*.md at the repo root)
 #
-# The TOC pass needs page numbers, so each DOCX is rendered to PDF once, the TOC
-# is injected from that render, and the DOCX is rendered again.
+# The master deck (build/source/) is only needed to refresh master_map.json: python3 extract_master.py
+# Assessment papers, FG and AP are built separately and never committed (see .gitignore).
 set -euo pipefail
-
-HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-REPO="$(cd "$HERE/.." && pwd)"
-OUT="$REPO/courseware"
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; REPO="$(cd "$HERE/.." && pwd)"; OUT="$REPO/courseware"
 SOFFICE="${SOFFICE:-soffice}"
-
 cd "$HERE"
-
-echo "==> Slides"
-python3 build_slides.py
-
-echo "==> Lesson Plan"
-python3 build_lesson_plan.py
-
-echo "==> Learner Guide"
-python3 build_learner_guide.py
-
-echo "==> Labs"
-python3 build_labs.py
-
-echo "==> Assessment"
-REPO="$REPO" python3 build_assessment.py
-
+echo "==> Labs";          python3 build_labs.py
+echo "==> Slides";        python3 build_slides.py
+echo "==> Lesson Plan";   python3 build_lesson_plan.py
+echo "==> Learner Guide"; python3 build_learner_guide.py
 echo "==> PDFs (pass 1)"
-"$SOFFICE" --headless --convert-to pdf --outdir "$OUT" "$OUT"/*.pptx "$OUT"/*.docx >/dev/null 2>&1
-
-echo "==> Injecting Word TOC fields with real page numbers"
-for doc in "$OUT"/LP-*.docx "$OUT"/LG-*.docx; do
-  pdf="${doc%.docx}.pdf"
-  [ -f "$pdf" ] && python3 inject_toc.py "$doc" "$pdf"
-done
-
-echo "==> PDFs (pass 2 — with the injected TOC)"
+"$SOFFICE" --headless --convert-to pdf --outdir "$OUT" "$OUT"/*.pptx "$OUT"/LP-*.docx "$OUT"/LG-*.docx >/dev/null 2>&1
+echo "==> Page-numbered TOC"
+for doc in "$OUT"/LP-*.docx "$OUT"/LG-*.docx; do pdf="${doc%.docx}.pdf"; [ -f "$pdf" ] && python3 inject_toc.py "$doc" "$pdf"; done
+echo "==> PDFs (pass 2)"
 "$SOFFICE" --headless --convert-to pdf --outdir "$OUT" "$OUT"/LP-*.docx "$OUT"/LG-*.docx >/dev/null 2>&1
-
-echo
-echo "Done. Artifacts in $OUT and $REPO/{labs,assessment}"
 ls -1 "$OUT"

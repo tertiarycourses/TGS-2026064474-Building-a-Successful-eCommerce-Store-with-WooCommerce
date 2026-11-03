@@ -1,6 +1,6 @@
 # AI for eCommerce — Learner Guide
 
-**WSQ Course Code:** TGS-2026064474  |  **Conducted by:** Tertiary Infotech Academy Pte Ltd (UEN 201200696W)  |  **Version v15.2 · 28 September 2026**
+**WSQ Course Code:** TGS-2026064474  |  **Conducted by:** Tertiary Infotech Academy Pte Ltd (UEN 201200696W)  |  **Version v16.0 · 4 November 2026**
 
 ## Contents
 
@@ -9,23 +9,32 @@
 - [How This Course Is Assessed](#how-this-course-is-assessed)
 - [Skills Framework Mapping](#skills-framework-mapping)
 - [Before You Start — Setting Up for the Hands-On Labs](#before-you-start--setting-up-for-the-hands-on-labs)
-- [Topic 01 — Overview of WooCommerce CMS  (LO1 · A1, K1 · Day 1 AM)](#topic-01--overview-of-woocommerce-cms--lo1--a1-k1--day-1-am)
+- [Topic 01 — AI for WordPress and WooCommerce  (LU1 · LO1 · A1, K1 · AI toolkit used in every lab)](#topic-01--ai-for-wordpress-and-woocommerce--lu1--lo1--a1-k1--ai-toolkit-used-in-every-lab)
+- [Topic 02 — Overview of WooCommerce CMS  (LU1 · LO1 · A1, K1)](#topic-02--overview-of-woocommerce-cms--lu1--lo1--a1-k1)
   - [Activity — Discussion — Content Management Policies for Your Store  (15 minutes)](#activity--discussion--content-management-policies-for-your-store--15-minutes)
-  - [Lab 1 — Set Up Your WooCommerce Store](#lab-1--set-up-your-woocommerce-store)
-- [Topic 02 — Manage Products on WooCommerce Store  (LO2, LO3 · A4, A6, K2, K4 · Day 1 AM/PM)](#topic-02--manage-products-on-woocommerce-store--lo2-lo3--a4-a6-k2-k4--day-1-ampm)
-  - [Lab 2 — Create and Curate a Simple Product](#lab-2--create-and-curate-a-simple-product)
-  - [Lab 3 — Create a Variable Product with Attributes and Variations](#lab-3--create-a-variable-product-with-attributes-and-variations)
-  - [Lab 4 — Curate the Catalogue — Linked Products and CSV Import](#lab-4--curate-the-catalogue--linked-products-and-csv-import)
-- [Topic 03 — Manage Payments and Shipping  (LO4 · A3, K3 · Day 1 PM)](#topic-03--manage-payments-and-shipping--lo4--a3-k3--day-1-pm)
+  - [Key Concepts for Lab 1](#key-concepts-for-lab-1)
+  - [Lab 1 — Launch Harbour & Co — WooCommerce Plus an AI-Designed Homepage](#lab-1--launch-harbour--co--woocommerce-plus-an-ai-designed-homepage)
+- [Topic 03 — Manage Products on WooCommerce Store  (LU2 · LO2, LO3 · A4, A6, K2, K4)](#topic-03--manage-products-on-woocommerce-store--lu2--lo2-lo3--a4-a6-k2-k4)
+  - [Key Concepts for Lab 2](#key-concepts-for-lab-2)
+  - [Lab 2 — Shoot and Write a Product with AI](#lab-2--shoot-and-write-a-product-with-ai)
+  - [Key Concepts for Lab 3](#key-concepts-for-lab-3)
+  - [Lab 3 — Let AI Build the New-Season Catalogue](#lab-3--let-ai-build-the-new-season-catalogue)
+- [Topic 04 — Manage Payments and Shipping  (LU3 · LO4 · A3, K3)](#topic-04--manage-payments-and-shipping--lu3--lo4--a3-k3)
   - [Activity — Discussion — Recommend Payment and Shipping for Customer Experience  (15 minutes)](#activity--discussion--recommend-payment-and-shipping-for-customer-experience--15-minutes)
-  - [Lab 5 — Configure Payment Methods and Shipping Zones](#lab-5--configure-payment-methods-and-shipping-zones)
-- [Topic 04 — Manage Sales on WooCommerce Store  (LO5 · A5, K5 · Day 1 PM)](#topic-04--manage-sales-on-woocommerce-store--lo5--a5-k5--day-1-pm)
-  - [Lab 6 — Process Orders, Refunds and Coupons](#lab-6--process-orders-refunds-and-coupons)
-- [Topic 05 — Manage WooCommerce Performance  (LO6 · A2, K6, K7 · Day 1 PM)](#topic-05--manage-woocommerce-performance--lo6--a2-k6-k7--day-1-pm)
+  - [Key Concepts for Lab 4](#key-concepts-for-lab-4)
+  - [Lab 4 — AI Drafts the Policies, You Switch On Payments and Shipping](#lab-4--ai-drafts-the-policies-you-switch-on-payments-and-shipping)
+- [Topic 05 — Manage Sales on WooCommerce Store  (LU4 · LO5 · A5, K5)](#topic-05--manage-sales-on-woocommerce-store--lu4--lo5--a5-k5)
+  - [Key Concepts for Lab 5](#key-concepts-for-lab-5)
+  - [Lab 5 — Run a Day of Orders — Refund, Restock, Reply with AI](#lab-5--run-a-day-of-orders--refund-restock-reply-with-ai)
+- [Topic 06 — Manage WooCommerce Performance  (LU5 · LO6 · A2, K6, K7)](#topic-06--manage-woocommerce-performance--lu5--lo6--a2-k6-k7)
   - [Activity — Discussion — Metrics to Measure Store Performance  (15 minutes)](#activity--discussion--metrics-to-measure-store-performance--15-minutes)
-  - [Lab 7 — Measure Store Performance with Reports and Analytics](#lab-7--measure-store-performance-with-reports-and-analytics)
-- [Putting It Together — Running a Store End to End](#putting-it-together--running-a-store-end-to-end)
-- [Troubleshooting the Labs](#troubleshooting-the-labs)
+- [Topic 07 — SEO in the Age of AI Search  (LU5 · LO6 · A2, K6, K7 (with A4, A6 for on-page content))](#topic-07--seo-in-the-age-of-ai-search--lu5--lo6--a2-k6-k7-with-a4-a6-for-on-page-content)
+  - [Key Concepts for Lab 6](#key-concepts-for-lab-6)
+  - [Lab 6 — Get Found — AI Writes the SEO, You Approve It](#lab-6--get-found--ai-writes-the-seo-you-approve-it)
+  - [Key Concepts for Lab 7](#key-concepts-for-lab-7)
+  - [Lab 7 — Launch the Resort Linen Drop — Social, Newsletter, Results](#lab-7--launch-the-resort-linen-drop--social-newsletter-results)
+- [Putting It Together — One Store, End to End](#putting-it-together--one-store-end-to-end)
+- [Rebuild the Store at Home](#rebuild-the-store-at-home)
 - [Glossary](#glossary)
 
 
@@ -33,9 +42,9 @@
 
 This Learner Guide accompanies the WSQ course AI for eCommerce (TGS-2026064474), conducted by Tertiary Infotech Academy Pte Ltd. It is a one-day (8-hour) course mapped to the Skills Framework TSC Content Management System Utilisation (RET-CIE-4002-1.1, Level 4).
 
-The course is deliberately practical. Topic 1 sets up the store and its policies; Topic 2 builds and curates the product catalogue; Topic 3 configures how customers pay and receive their goods; Topic 4 runs the store day to day through orders, refunds and promotions; and Topic 5 measures whether any of it is working. Every lab runs on WooCommerce (https://woocommerce.com), the open-source eCommerce platform for WordPress (https://wordpress.org/plugins/woocommerce/).
+You will build one online store from an empty WordPress site, with Generative AI as your co-worker: set the store up (Labs 1–5), get it found in search (Lab 6), and market its launch (Lab 7). AI drafts the homepage, product photos and copy, the catalogue CSV, the policies, the SEO and the campaign; you check every fact and approve anything public.
 
-This guide contains the full step-by-step instructions for every lab. The slide deck deliberately shows only each lab's purpose and outcome, so follow the numbered steps here while the trainer demonstrates. Keep this guide with you during the assessment — it is open book.
+This guide holds the full step-by-step instructions and every prompt. Each lab also has its own folder (labs/lab-NN-…/) with an instructions PDF, COPY-PROMPTS.txt, data, product assets and templates. Keep this guide for the assessment — it is open book.
 
 
 ## Course Learning Outcomes
@@ -52,15 +61,24 @@ On completion of this course, you will be able to:
 
 ## How This Course Is Assessed
 
-The assessment has two instruments, both open book, conducted at the end of the training day:
-
-- Oral Questioning (OQ) — 15 minutes, open book, 1:1. Covers K1–K7.
-- Practical Performance (PP) — 75 minutes, open book, individually completed. Covers A1–A6.
-- Open book means you may refer to the course slides, this Learner Guide and any approved materials.
+- Practical Performance (PP) — 75 minutes, open book, individual. Eight screenshot tasks drawn from Labs 1–7. Covers A1–A6.
+- Oral Questioning (OQ) — 15 minutes, open book, conducted 1:1. Covers K1–K7.
+- Open book: you may refer to the course slides, this Learner Guide and approved materials.
 - A minimum of 75% attendance is required to be eligible for assessment and funding.
 - An appeal process is available if you disagree with the assessment outcome.
 
-The Oral Questioning covers the seven knowledge statements (K1–K7) and the Practical Performance covers the six abilities (A1–A6). Each topic in this guide is labelled with the ability and knowledge it develops, so you can see exactly what each session is preparing you for.
+The Practical Performance asks for eight screenshots of work you complete in the labs — keep your demo site as it is after Lab 7:
+
+| PP task | From | Your screenshot shows |
+|---|---|---|
+| Task 1 — Launch the storefront | Lab 1 | ONE screenshot of your store's front page in the browser, showing the AI-designed homepage, the site address of your demo site, and at least one product price in S$. |
+| Task 2 — Publish an AI-created product | Lab 2 | ONE screenshot of the live product page showing the AI product photo, the short description, the price and the category. |
+| Task 3 — Maintain the catalogue in bulk | Lab 3 | ONE screenshot of Products > All Products showing the variable product (with its price range) and the CSV-imported products in parent > child categories. |
+| Task 4 — Make checkout keep the store's promises | Lab 4 | ONE screenshot of the checkout page showing the shipping options, the payment methods and the privacy / terms link at checkout. |
+| Task 5 — Resolve a sales issue | Lab 5 | ONE screenshot of the order's edit page (WooCommerce > Orders) showing the coupon, the refund and the order notes. |
+| Task 6 — Optimise a product for search | Lab 6 | ONE screenshot of the product's AIOSEO Settings > Appearance tab showing the SERP Preview, the Product Title and the Meta Description with their counters. |
+| Task 7 — Create the campaign social post | Lab 7 | ONE screenshot of your social media post (published, scheduled, or in templates/social-post-mockup.html). |
+| Task 8 — Measure the campaign | Lab 7 | ONE screenshot of Analytics > Coupons (or Analytics > Orders) for the current period showing your campaign coupon and its order. |
 
 
 ## Skills Framework Mapping
@@ -74,7 +92,7 @@ The Oral Questioning covers the seven knowledge statements (K1–K7) and the Pra
 - A5 — Highlight and resolve issues related to content management systems
 - A6 — Edit and curate web content
 
-**Knowledge — assessed by the Oral Questioning**
+**Knowledge — assessed by Oral Questioning**
 
 - K1 — Content management policies, guidelines and permissions on content management
 - K2 — Web content for deployment
@@ -87,42 +105,109 @@ The Oral Questioning covers the seven knowledge statements (K1–K7) and the Pra
 
 ## Before You Start — Setting Up for the Hands-On Labs
 
-**What you need**
-
-- Your assigned demo WordPress training site — one of the five sites wp1.tertiarytraining.com – wp5.tertiarytraining.com, assigned by the trainer at the start of class. You have full administrator access to your site for the day.
-- The demo hosting already meets the WooCommerce requirements: PHP 7.2 or greater, MySQL 5.6+ (or MariaDB 10.0+), a WordPress memory limit of 128 MB or greater, and HTTPS support.
-- The WooCommerce plugin — installed from Plugins > Add New during Lab 1. It is free (https://woocommerce.com).
-- The Storefront theme, the official WooCommerce theme, also installed during Lab 1.
-- A laptop with a modern web browser. A second private/incognito window is useful for viewing the storefront as a customer while you edit as the administrator.
-- Two or three product images (any photographs will do) and the sample product CSV file (labs/data/harbour-co-products.csv) for the catalogue labs.
-
 **Log in to your demo training site**
 
-Before Lab 1 the trainer assigns each learner one demo WordPress site: wp1.tertiarytraining.com – wp5.tertiarytraining.com. Open your site's login page at /wp-admin and sign in with the classroom credentials below. Everything else in this course happens inside that dashboard. The sites are reset before every class, so treat your site as yours for the day and experiment freely.
+The trainer assigns each learner one demo WordPress site. Open its /wp-admin page and sign in. The sites are reset before every class, so experiment freely — never use them for a real shop.
 
-```bash
-Open https://wp1.tertiarytraining.com/wp-admin   (use YOUR assigned site: wp1 ... wp5)
-Username: admin     Password: admin12345
+| Site | Login page | Username | Password |
+|---|---|---|---|
+| wp1 | https://wp1.tertiarytraining.com/wp-admin | training1@tertiaryinfotech.com | Tertiary@888 |
+| wp2 | https://wp2.tertiarytraining.com/wp-admin | training2@tertiaryinfotech.com | Tertiary@888 |
+| wp3 | https://wp3.tertiarytraining.com/wp-admin | training3@tertiaryinfotech.com | Tertiary@888 |
+| wp4 | https://wp4.tertiarytraining.com/wp-admin | training4@tertiaryinfotech.com | Tertiary@888 |
+| wp5 | https://wp5.tertiarytraining.com/wp-admin | training5@tertiaryinfotech.com | Tertiary@888 |
+
+**What else you need**
+
+- A ChatGPT account (https://chatgpt.com). The free tier works; image generation may be slower.
+- A laptop with a modern browser, plus a private/incognito window to view the store as a customer.
+- The labs/ folder from the LMS or the course repository — one folder per lab.
+- The demo hosting meets WooCommerce's requirements (PHP 7.2+, MySQL 5.6+ / MariaDB 10.0+, 128 MB memory, HTTPS). The labs were tested on WordPress 7.1.4, WooCommerce 11.2.1 and Storefront 4.6.2.
+
+**WordPress plugins and themes used in the labs**
+
+| Plugin / theme | Lab | Where to get it |
+|---|---|---|
+| WooCommerce | 1 | Plugins > Add Plugin > 'WooCommerce' by Automattic |
+| Storefront theme | 1 | Appearance > Themes > Add New Theme |
+| Harbour & Co Toolkit | 1 | Plugins > Add Plugin > Upload Plugin > labs/lab-01-…/plugin/harbour-co-toolkit.zip |
+| All in One SEO | 6 | Plugins > Add Plugin > 'All in One SEO' |
+| MailPoet | 7 | Plugins > Add Plugin > 'MailPoet' |
+
+**The store you will build — Harbour & Co**
+
+Harbour & Co is a Singapore fashion label selling breathable city wear — linen shirts, polos, tees, skirts, trousers and accessories — from a studio shop at 71 Ayer Rajah Crescent. The founder, Rachel Lim, wants to sell online before the Resort Linen season launches. You are her eCommerce lead for the day: set the store up with Generative AI, get it found in search, then market the launch.
+
+- Phase 1 · Set up the store with GenAI (Labs 1–5) — WooCommerce, an AI-designed homepage, AI product photos and copy, an AI-built catalogue, AI-drafted policies, and the orders that follow.
+
+- Phase 2 · Get found — SEO with GenAI (Lab 6) — Keyword research, meta titles, meta descriptions and alt text, written by AI and applied in All in One SEO.
+
+- Phase 3 · Get customers — digital marketing with GenAI (Lab 7) — Social posts, a MailPoet newsletter and a tracked campaign coupon — then the numbers that prove it worked.
+
+**The brand brief — attach it to every ChatGPT chat**
+
+```text
+HARBOUR & CO — BRAND BRIEF (paste or attach this in every ChatGPT chat)
+=====================================================================
+Who we are   Harbour & Co is a Singapore fashion label founded in 2019 by Rachel Lim.
+             We make breathable city wear for the tropics: clothes that survive a hot
+             commute and a cold office on the same day.
+Studio shop  71 Ayer Rajah Crescent, #02-18, Singapore 139951 · open Tue–Sun, 11am–7pm
+Online store WooCommerce on WordPress (the store you build today)
+Email        hello@harbourandco.example
+
+Customers    Singapore professionals aged 25–40. They walk between MRT, office and
+             hawker centre in 32°C heat, then sit in 20°C air-conditioning. They buy
+             fewer, better pieces and care how a fabric is made.
+
+Collections  The Everyday Edit — cotton tees, polos and caps (all year)
+             Resort Linen      — linen shirts, trousers, rattan bag (new season, Nov launch)
+             Layers            — denim jacket and merino scarf for cold offices and travel
+             Accessories       — tote, belt, cap, crossbody bag
+
+Voice        Warm, crisp, confident. Short sentences. Concrete facts over adjectives
+             (fabric weight, fibre, fit, care). No hype words: no "game-changer",
+             "elevate", "must-have", "luxurious". British spelling. Prices in S$,
+             inclusive of 9% GST.
+
+Look         Harbour Navy #1B2A41 · Sea Glass #5FA8A0 · Sand #EFE6D8 · Coral #E4774F
+             Typeface Lato. Photography: soft daylight, sand or linen backgrounds,
+             garments flat-laid or on a relaxed model, no harsh studio flash.
+
+Promises     Free delivery above S$100 · flat S$5 islandwide · free pickup at the studio
+             14-day returns on unworn items with tags · PayNow, bank transfer, card
+Must never   Claim "100% sustainable", "eco-friendly" or medical/cooling benefits we
+             cannot prove · name competitors · invent reviews or awards.
+
 ```
-
-**The demo store you will build**
-
-Across the seven labs you build one coherent store — Harbour & Co, a small Singapore apparel and accessories retailer going online, at 71 Ayer Rajah Crescent, #02-18, Singapore 139951. Lab 1 sets the store up; Labs 2–4 build its catalogue (the Classic Cotton T-Shirt, the Premium Polo Shirt in six size/colour variations, and five more products imported from CSV); Lab 5 makes it purchasable with payment methods and Singapore shipping zones; Lab 6 runs its orders, refunds and the WELCOME10 coupon; and Lab 7 measures the result. The Practical Performance assessment uses the same retailer, so the labs are a direct rehearsal for it.
 
 **Conventions used in every lab**
 
-- Menu paths are written the way they appear in the WordPress admin sidebar, for example WooCommerce > Settings > General.
-- Values in the shaded boxes are the Harbour & Co demo data — product names, SKUs, prices, the mock customer and the coupon code. Use them as given so your store matches the trainer's demo, or substitute your own; the steps matter more than the specific values.
-- Placeholders in CAPITALS or angle brackets are replaced with your own values.
-- After changing any setting, click Save changes. WooCommerce does not save automatically, and an unsaved settings screen is the most common reason a step appears not to work.
-- Keep a second browser window open on the storefront so you can see each change as a customer sees it.
+- Menu paths are written as they appear in the WordPress sidebar, e.g. WooCommerce > Settings > General.
+- Shaded boxes hold the exact values to enter. Dark boxes are prompts — paste them into ChatGPT.
+- Click Save changes after every settings screen; WooCommerce never saves automatically.
+- AI drafts, you approve: check every fact against the brief or spec before it goes on the store.
 
-> **Note:** Work only on your assigned demo training site, never on a live shop. Several labs create test orders, refunds and coupons, and a refund issued against a real order moves real money. The demo sites exist precisely so you can experiment without consequences.
+> **Note:** Every AI answer is a draft. Policies, prices and claims on a real store are your responsibility — the owner signs them off.
 
 
-## Topic 01 — Overview of WooCommerce CMS  (LO1 · A1, K1 · Day 1 AM)
+## Topic 01 — AI for WordPress and WooCommerce  (LU1 · LO1 · A1, K1 · AI toolkit used in every lab)
 
-What WooCommerce is · Setup wizard · Themes · Widgets & shortcodes · Settings, currency & tax
+AI tools · Effective prompts · WordPress AI connectors · AI features in the editor
+
+**Key concepts**
+
+- Choosing an AI tool — ChatGPT, Gemini and Claude compared on strengths, ease of use and price.
+- Model tiers — From fast and budget to heavy-duty models, for each provider.
+- Effective prompts — Role, context, task, constraints, format and examples.
+- Prompting in practice — Generate a replacement About Us page in line with E-E-A-T.
+- WordPress AI Connectors — Connect Google, Anthropic or OpenAI from Settings > Connectors (WordPress 7.0+).
+- AI in the editor — Enable AI features, and know the WooCommerce Classic Editor limits.
+
+
+## Topic 02 — Overview of WooCommerce CMS  (LU1 · LO1 · A1, K1)
+
+What WooCommerce is · Installing it · Setup wizard · Themes · Widgets & shortcodes · Settings, currency & tax
 
 **Key concepts**
 
@@ -143,106 +228,231 @@ In pairs, consider a store you would run. Decide what content management policie
 - Who should be able to publish a product, and who should only be able to draft one?
 - Which WordPress/WooCommerce roles map to those responsibilities?
 - What product-content guidelines would you set — image size, description length, mandatory fields?
-- How would you detect that a policy is not being followed?
+- Who checks AI-written copy before it goes live, and against which brand rules?
 
 **What to produce**
 
 A short policy statement: the roles, the content guidelines, and how adherence is monitored.
 
-> **Note:** Write your answer down as you go. The same reasoning is what the Oral Questioning asks you to demonstrate for K1.
+> **Note:** Write your answer down. The same reasoning is what the Oral Questioning asks you to show for K1.
 
 
-### Lab 1 — Set Up Your WooCommerce Store
+### Key Concepts for Lab 1
 
-Objective: Set up and monitor a WooCommerce CMS so it adheres to store guidelines and policies (A1, K1).
-
-Goal: Install the WooCommerce plugin on a WordPress site, work through the setup wizard to define the store's location, currency and industry, then apply the Storefront theme and confirm the shop, cart, checkout and My Account pages have been created. You finish by setting the currency and tax options that every price in the store will follow.
-
-**What you'll build**
-
-A working WooCommerce store with its currency, tax and core pages configured   (Tools: Plugins > Add New · WooCommerce Setup Wizard · Appearance > Themes · WooCommerce > Settings.)
-
-![WooCommerce — Lab 1: Set Up Your WooCommerce Store](courseware/assets/woo-setup-wizard.png)
-
-*WooCommerce — Lab 1: Set Up Your WooCommerce Store*
-
-**Why the business cares**
-
-The setup wizard is where store-wide policy is set. Currency, tax treatment and page structure decide how every product is priced and presented — getting them right first avoids re-pricing an entire catalogue later.
-
-**Step-by-step**
-
-1. Log in to your assigned demo WordPress site as an administrator. Each learner is assigned one of the five demo training sites wp1.tertiarytraining.com to wp5.tertiarytraining.com — open your site's /wp-admin login page and sign in with the classroom credentials. The demo hosting already meets the WooCommerce requirements: PHP 7.2 or greater, MySQL 5.6+ (or MariaDB 10.0+), a WordPress memory limit of 128 MB or greater, and HTTPS support.
-
-   ```bash
-   https://wp1.tertiarytraining.com/wp-admin   ·   Username: admin   ·   Password: admin12345
-   ```
-
-2. Go to Plugins > Add New and search for 'WooCommerce'. Check that the author is Automattic, then click Install Now followed by Activate.
-
-   ```bash
-   Plugins > Add New > search: WooCommerce
-   ```
-
-3. The WooCommerce Setup Wizard opens automatically on first activation. Click Let's go! to begin. (Choosing 'Not right now' lets you configure the store manually from WooCommerce > Settings instead.)
-4. On the Store Details step enter the store's address, city, country/region and postcode, then choose the currency the store will price in and the type of product you plan to sell (physical, downloadable, or both). Throughout today's labs you are building the demo store 'Harbour & Co', a small Singapore apparel and accessories retailer going online.
-
-   ```bash
-   Store: Harbour & Co   ·   Address: 71 Ayer Rajah Crescent, #02-18, Singapore 139951
-Country: Singapore   ·   Currency: Singapore dollar (S$)   ·   Products: physical
-   ```
-
-5. Indicate whether you also sell goods and services in person — this determines which payment gateways the wizard offers you.
-6. Complete the remaining wizard steps and finish. WooCommerce creates the Shop, Cart, Checkout and My Account pages, and adds its product post types and taxonomies to WordPress.
-7. Verify the pages exist: go to Pages and confirm Shop, Cart, Checkout and My Account are listed. These pages hold the WooCommerce shortcodes, for example [woocommerce_cart] and [woocommerce_checkout].
-
-   ```bash
-   Pages > Shop · Cart · Checkout · My Account
-   ```
-
-8. Apply a WooCommerce-compatible theme. Go to Appearance > Themes > Add New, search for 'Storefront', then Install and Activate it. Storefront is the official WooCommerce theme and is built to work with every core feature.
-
-   ```bash
-   Appearance > Themes > Add New > Storefront
-   ```
-
-9. Confirm the store currency. Go to WooCommerce > Settings > General > Currency options and set the Currency, Currency position, Thousand separator, Decimal separator and Number of decimals.
-
-   ```bash
-   Currency position: Left ($99.99)   ·   Decimals: 2
-   ```
-
-10. Enable taxes. Still on WooCommerce > Settings > General, tick 'Enable taxes and tax calculations' and save changes. A Tax tab now appears in the settings.
-
-   ```bash
-   WooCommerce > Settings > General > Enable taxes
-   ```
-
-11. Open WooCommerce > Settings > Tax and set 'Prices entered with tax'. Choosing inclusive means catalogue prices already contain the base tax rate; exclusive means tax is added at checkout. This decision governs how you enter every product price from now on.
-
-   ```bash
-   Prices entered with tax:  Yes, I will enter prices inclusive of tax
-   ```
-
-12. Review the user roles that WooCommerce added — Customer and Shop Manager — under Users > All Users. Note which role may publish products and which may only manage orders; this is the permissions basis for your store's content management policy.
-
-   ```bash
-   Users > All Users > Role: Shop manager
-   ```
+- WooCommerce turns WordPress into a store: install the plugin, run the setup wizard, then set currency, tax and roles in WooCommerce > Settings.
+- Prices are entered inclusive of 9% GST; set Default customer location to the shop base so every visitor sees GST-inclusive prices.
+- AI output becomes a WordPress page three ways: a Custom HTML block, block patterns, or pasted Markdown.
+- Roles are the permissions policy: an Administrator changes settings; a Shop manager runs products, orders and coupons.
 
 
-**Test it**
+### Lab 1 — Launch Harbour & Co — WooCommerce Plus an AI-Designed Homepage
 
-Your WordPress site has WooCommerce active, the Storefront theme applied, the four WooCommerce pages created, and the store currency and tax options saved. Visiting /shop shows an empty but working storefront.
+Phase 1 · 18 minutes · LO1 · A1, K1 (with A6) · folder labs/lab-01-launch-harbour-and-co/
 
-> **Note:** A standalone copy of this lab is in labs/lab-01-*.md so you can repeat it after the course. Your WooCommerce project stays available to you.
+Install WooCommerce, run the wizard, then let ChatGPT design the homepage you publish.
 
----
+Objective: Set up and monitor a WooCommerce CMS so it follows the store's guidelines, policies and permissions (A1, K1).
+
+**The business scenario**
+
+Rachel Lim has a WordPress site and a studio shop, but no online store. Today you install WooCommerce, set Singapore dollars and 9% GST the way her accountant wants, give her shop manager the right role, and publish a homepage that ChatGPT designs from the Harbour & Co brand brief.
+
+**You will deliver**
+
+- WooCommerce installed and the setup wizard completed for Harbour & Co
+- Store address, S$ currency and 9% GST (prices inclusive) saved
+- Storefront theme and the Harbour & Co Toolkit plugin active
+- An AI-designed homepage published and set as the front page
+- A Shop manager user for Daniel Koh — the permissions policy in action
+
+**Who does what**
+
+- AI does — ChatGPT writes the homepage copy and the page layout as WordPress-ready HTML.
+- You decide — You choose the layout, check every claim against the brand brief, and decide who may publish.
+
+**Plugins and themes**
+
+- WooCommerce — Plugins > Add Plugin > search 'WooCommerce' (by Automattic)
+- Storefront theme — Appearance > Themes > Add New Theme > search 'Storefront'
+- Harbour & Co Toolkit — Plugins > Add Plugin > Upload Plugin > plugin/harbour-co-toolkit.zip
+
+**Lab files**
+
+| File | What it is |
+|---|---|
+| data/brand-brief.txt | The Harbour & Co brand brief — attach it to every ChatGPT chat |
+| data/store-setup-sheet.txt | Every value you enter in the wizard and Settings |
+| plugin/harbour-co-toolkit.zip | WordPress plugin: brand styles, Harbour & Co block patterns, block editor for products |
+| plugin/harbour-co-toolkit/ | The plugin's source code (read it — it is one PHP file and one CSS file) |
+| templates/harbour-home.html | Reference homepage (what a good AI answer looks like) — paste into a Custom HTML block |
+| templates/harbour-about.html | Reference About Us page |
+| assets/images/harbour-co-logo-light.png | Logo for the navy header (Appearance > Customize > Site Identity) |
+| assets/images/harbour-co-logo.png | Logo for light backgrounds (emails, documents) |
+| assets/images/hero-resort-linen.jpg | Homepage hero image |
+
+**Step by step**
+
+1. Log in to your demo site — Browser
+
+Open your assigned site's /wp-admin page and sign in. Your username is trainingN@tertiaryinfotech.com, where N is your site number. The demo hosting already meets the WooCommerce requirements (PHP 7.2+, MySQL 5.6+ or MariaDB 10.0+, 128 MB memory, HTTPS).
+
+```text
+https://wp1.tertiarytraining.com/wp-admin   →   training1@tertiaryinfotech.com   ·   Tertiary@888
+(use YOUR site number: wp2 → training2@…, wp3 → training3@…)
+```
+
+2. Install and activate WooCommerce — Plugins > Add Plugin
+
+Search for WooCommerce. Check the author is Automattic, click Install Now, then Activate.
+
+```text
+Plugins > Add Plugin > search: WooCommerce > Install Now > Activate
+```
+
+✓ Expected: The 'Welcome to Woo!' setup wizard opens.
+
+3. Run the setup wizard for Harbour & Co — WooCommerce setup wizard
+
+Click Set up my store. Answer 'Which one of these best describes you?' with I'm already selling, then fill in 'Tell us a bit about your store'. On 'Get a boost with our free features' click Skip this step — we add our own plugins.
+
+```text
+Store name: Harbour & Co   ·   Industry: Clothing and accessories   ·   Location: Singapore
+```
+
+✓ Expected: You land on WooCommerce > Home with a setup task list.
+
+4. Set the address, selling location and currency — WooCommerce > Settings > General
+
+Enter the studio address, sell to Singapore only, set the default customer location to the shop base (otherwise visitors whose location is unknown see prices without GST), tick Enable taxes, and set the currency options. Save changes.
+
+```text
+71 Ayer Rajah Crescent · #02-18 · Singapore · 139951
+Selling location(s): Sell to specific countries → Singapore
+Default customer location: Shop country/region · Enable taxes ✓
+Currency: Singapore dollar ($) — SGD · Position: Left · Thousand separator , · Decimal separator . · Decimals: 2
+```
+
+✓ Expected: A Tax tab appears beside General.
+
+5. Enter prices inclusive of 9% GST — WooCommerce > Settings > Tax
+
+Choose 'Yes, I will enter prices inclusive of tax' and save. Open Standard rates, click Insert row and add the Singapore GST rate. Every price you type from now on already contains GST.
+
+```text
+Country code: SG · Rate %: 9.0000 · Tax name: GST · Priority: 1 · Shipping: ticked
+```
+
+6. Apply the Storefront theme — Appearance > Themes > Add New Theme
+
+Search for Storefront, Install, then Activate. Storefront is the official WooCommerce theme.
+
+7. Upload the Harbour & Co Toolkit plugin — Plugins > Add Plugin > Upload Plugin
+
+Choose plugin/harbour-co-toolkit.zip from this lab folder, click Install Now, then Activate Plugin. It adds the brand colours and Lato font, a 'Harbour & Co' block-pattern category, shows SGD prices as S$ (WooCommerce's default symbol is a plain $), and offers an optional block editor for products (Settings > Harbour & Co) so the WordPress AI tools work on product pages.
+
+✓ Expected: Plugins lists 'Harbour & Co Toolkit' as active; prices now read S$.
+
+8. Ask ChatGPT to design the homepage — ChatGPT (chatgpt.com) — a new chat
+
+Attach data/brand-brief.txt (paperclip icon) and paste the prompt. Read the answer before you use it.
+
+```text
+ROLE: You are a senior eCommerce web designer who builds WooCommerce storefronts.
+CONTEXT: The attached brand brief describes Harbour & Co, a Singapore fashion label. The site runs WordPress with the Storefront theme. The page will go inside ONE WordPress 'Custom HTML' block.
+TASK: Write the homepage as a single self-contained HTML snippet with these sections in order:
+1. Hero — headline, one-line pitch, two buttons: 'Shop Resort Linen' (/product-category/apparel/) and 'Our story' (/about-us/)
+2. Three collection cards — The Everyday Edit, Resort Linen, Layers — one sentence each
+3. A trust bar — free delivery above S$100, 14-day returns, PayNow and card, studio pickup
+4. A short founder note from Rachel Lim (3 sentences)
+CONSTRAINTS: Use only inline CSS in a <style> block scoped to a .hc-home wrapper. Colours #1B2A41, #5FA8A0, #EFE6D8, #E4774F; font Lato. No JavaScript, no external images, no <html>/<head>/<body> tags. Mobile-friendly (stack cards under 700px). Use British spelling. Prices in S$ including 9% GST. Do not invent facts, reviews, awards or sustainability claims.
+FORMAT: One HTML code block, then a 3-bullet list of any claim I should double-check.
+```
+
+✓ Expected: One HTML code block plus a short list of claims to verify. Compare yours with templates/harbour-home.html.
+
+9. Publish the homepage — Pages > Add Page
+
+Title the page Home. Click + (block inserter), add a Custom HTML block and paste the HTML. Then click + again > Patterns > Harbour & Co and insert 'New arrivals grid' below it — it lists your newest products automatically. In the Page sidebar set Template: Full width. Publish.
+
+```text
+Block: Custom HTML (paste AI answer)  +  Pattern: Harbour & Co > New arrivals grid  ·  Template: Full width
+```
+
+10. Make it the front page — Settings > Reading
+
+Under 'Your homepage displays' choose A static page and pick Home. Save changes, then view the site.
+
+```text
+Your homepage displays: A static page · Homepage: Home · Posts page: — Select —
+```
+
+11. Add the logo and the main menu — Appearance > Customize > Site Identity · Appearance > Menus
+
+Upload assets/images/harbour-co-logo-light.png as the Logo (the header is navy) and Publish. Then create a menu called Main menu with Home, Shop and About Us, tick Display location: Primary Menu, and Save Menu — otherwise Storefront lists every page, including Cart and Sample Page.
+
+```text
+Main menu → Home · Shop · About Us   ·   Display location: Primary Menu
+```
+
+12. Give the shop manager the right role — Users > Add User
+
+Add Daniel Koh with the Shop manager role. A Shop manager can run products, orders and coupons but cannot install plugins or change users — that is your permissions policy (K1).
+
+```text
+Username: daniel.koh · Email: daniel.koh@harbourandco.example · Role: Shop manager
+```
+
+✓ Expected: Users lists two people: you (Administrator) and Daniel Koh (Shop manager).
+
+**Prompt Playbook — step → prompt → step → prompt**
+
+- Step 1 · YOU · Log in to your demo site
+- Step 2 · YOU · Install and activate WooCommerce
+- Step 3 · YOU · Run the setup wizard for Harbour & Co
+- Step 4 · YOU · Set the address, selling location and currency
+- Step 5 · YOU · Enter prices inclusive of 9% GST
+- Step 6 · YOU · Apply the Storefront theme
+- Step 7 · YOU · Upload the Harbour & Co Toolkit plugin
+- Step 8 · AI PROMPT · Ask ChatGPT to design the homepage
+- Step 9 · YOU · Publish the homepage
+- Step 10 · YOU · Make it the front page
+- Step 11 · YOU · Add the logo and the main menu
+- Step 12 · YOU · Give the shop manager the right role
+
+![The Harbour & Co homepage after Lab 1 (docker test store).](assets/screenshots/harbour-home.png)
+
+*The Harbour & Co homepage after Lab 1 (docker test store).*
+
+**Checkpoint**
+
+Your site's front page shows the Harbour & Co homepage, prices display in S$, and Users lists Daniel Koh as Shop manager.
+
+- ☐ WooCommerce > Settings > General shows the Ayer Rajah address, Singapore dollar and shop-base customer location
+- ☐ Tax > Standard rates has SG · 9% · GST, and prices are entered inclusive of tax
+- ☐ Storefront and Harbour & Co Toolkit are active
+- ☐ The front page is the AI-designed Home page with the New arrivals grid
+- ☐ Daniel Koh is a Shop manager, not an Administrator
+
+**Troubleshooting**
+
+| Symptom | Fix |
+|---|---|
+| The wizard did not open | Go to WooCommerce > Home; the task list carries the same steps. Or open WooCommerce > Settings directly. |
+| Prices show without GST (e.g. $42.11 instead of $45.90) | Set WooCommerce > Settings > General > Default customer location to 'Shop country/region'. |
+| Upload Plugin says 'The link you followed has expired' | The zip is larger than the upload limit — ask the trainer, or upload via the Activities folder link on the LMS. |
+| The HTML shows as text on the page | You pasted into a Paragraph block. Delete it and paste into a Custom HTML block. |
+| 'This block contains unexpected or invalid content' | Click Attempt recovery, or insert the pattern again from + > Patterns > Harbour & Co. |
+
+**Stretch challenge**
+
+Ask ChatGPT for an About Us page that meets E-E-A-T (founder byline, first-hand story, real address) and publish it at /about-us/.
+
+> **Note:** PP Task 1: ONE screenshot of your store's front page in the browser, showing the AI-designed homepage, the site address of your demo site, and at least one product price in S$.
 
 
-## Topic 02 — Manage Products on WooCommerce Store  (LO2, LO3 · A4, A6, K2, K4 · Day 1 AM/PM)
+## Topic 03 — Manage Products on WooCommerce Store  (LU2 · LO2, LO3 · A4, A6, K2, K4)
 
-Product types · Images & galleries · Variations · Categories, tags & attributes · Up-sells · CSV import
+Product types · AI product photos & copy · Variations · Categories, tags & attributes · Up-sells · CSV import
 
 **Key concepts**
 
@@ -254,277 +464,350 @@ Product types · Images & galleries · Variations · Categories, tags & attribut
 - CSV import and export — Create or update hundreds of products in one pass, including variations, from a single CSV file.
 
 
-### Lab 2 — Create and Curate a Simple Product
+### Key Concepts for Lab 2
+
+- A simple product carries the title, long and short descriptions, price, SKU, stock, category, tags and images.
+- Prompt the photo with composition, background, light and what to leave out (text, logos, people).
+- AI copy is a draft: keep only facts the spec sheet proves; delete banned or unprovable claims.
+- Alt text describes the image for screen readers and image search.
+
+
+### Lab 2 — Shoot and Write a Product with AI
+
+Phase 1 · 9 minutes · LO2 · A6, K2, K4 · folder labs/lab-02-ai-product-photos-and-copy/
+
+ChatGPT makes the product photo and writes the copy. You publish the Classic Cotton T-Shirt.
 
 Objective: Edit and curate product web content on the WooCommerce CMS (A6, K2, K4).
 
-Goal: Build your first catalogue entry. You add a simple product with a title, long and short description, price and SKU, upload a featured image and a gallery, then file it under a category and tag so customers can find it. This is the core content-curation task the CMS exists to support.
+**The business scenario**
 
-**What you'll build**
+Harbour & Co's best-seller, the Classic Cotton T-Shirt, has no photo and no copy. A photo shoot costs S$800 and takes a week. You have nine minutes and ChatGPT. Generate an on-brand product photo, write the description from the spec sheet, and publish the product.
 
-A published simple product, complete with images, price, SKU, category and tag   (Tools: Products > Add New · Product Data panel · Product image & gallery · Categories · Tags.)
+**You will deliver**
 
-![WooCommerce — Lab 2: Create and Curate a Simple Product](courseware/assets/woo-add-simple-product.png)
+- An AI-generated product photo that follows the brand photography rules
+- A short description (under 30 words) and a long description written by AI, checked by you
+- The Classic Cotton T-Shirt published: S$29.90, sale S$24.90, SKU, stock 50, category, tags, image, alt text
 
-*WooCommerce — Lab 2: Create and Curate a Simple Product*
+**Who does what**
 
-**Why the business cares**
+- AI does — ChatGPT generates the product photo and drafts the short and long descriptions.
+- You decide — You reject any photo or sentence that breaks the brand brief, and you enter the facts (price, SKU, stock) yourself.
 
-Product content is the storefront's sales copy. Consistent titles, descriptions and imagery are exactly the content guidelines a CMS policy governs — and the reason curation matters.
+**Plugins and themes**
 
-**Step-by-step**
+- WooCommerce (from Lab 1) — Already active
 
-1. Go to Products > Add New. Enter a clear, descriptive product Title — this becomes the product page's heading and its URL slug.
+**Lab files**
 
-   ```bash
-   Title:  Classic Cotton T-Shirt
-   ```
+| File | What it is |
+|---|---|
+| data/brand-brief.txt | Brand voice and photography rules |
+| data/product-spec-TSHIRT-CLASSIC-001.txt | The facts AI must use — fabric, fit, care, price |
+| templates/product-description-template.html | The long-description structure (hook · fabric & fit · size guide · care) |
+| assets/images/TSHIRT-CLASSIC-001.jpg | Starter image — use it if image generation is slow |
+| assets/images/CAP-COTTON-001.jpg | Starter image for the stretch challenge |
+| assets/descriptions/TSHIRT-CLASSIC-001.txt | Reference copy — compare after you write yours |
 
-2. Write the long Description in the main editor. This appears in the Product Description tab on the product page. Cover what the product is, what it is made of, and who it is for.
+**Step by step**
 
-   ```bash
-   A relaxed-fit everyday tee in 100% combed cotton (180 gsm). Pre-shrunk,
-breathable and machine-washable — Harbour & Co's best-selling basic for
-work, weekends and everything in between.
-   ```
+1. Generate the product photo — ChatGPT (chatgpt.com) — a new chat
 
-3. Scroll to the Product data panel and leave the type as 'Simple product'. Tick Virtual only if the product needs no shipping, or Downloadable if the customer receives a file.
+Attach data/brand-brief.txt and data/product-spec-TSHIRT-CLASSIC-001.txt, then paste the prompt. Download the image you like.
 
-   ```bash
-   Product data:  Simple product
-   ```
+```text
+ROLE: You are a fashion product photographer.
+CONTEXT: Harbour & Co (brand brief attached) sells the Classic Cotton T-Shirt (spec attached): a white, relaxed-fit 180 gsm combed-cotton tee.
+TASK: Create ONE square (1:1) product photo for the online store.
+CONSTRAINTS: Flat lay, viewed from directly above, on a warm sand (#EFE6D8) linen background. Soft daylight from the left, gentle shadow, no harsh flash. The tee is neatly folded at the sleeves. No people, no text, no logos, no props except one small sprig of green leaves in a corner.
+FORMAT: Generate the image.
+```
 
-4. On the General tab enter the Regular price. Optionally set a Sale price and schedule its start and end dates.
+✓ Expected: A square, on-brand flat-lay photo. If it takes too long, use assets/images/TSHIRT-CLASSIC-001.jpg.
 
-   ```bash
-   Regular price:  29.90     Sale price:  24.90
-   ```
+2. Write the descriptions from the facts — Same ChatGPT chat
 
-5. Open the Inventory tab and enter a unique SKU. Tick 'Manage stock?' to track quantity, then set the Stock quantity and choose what happens when it runs out (Allow backorders or not).
+```text
+ROLE: You are Harbour & Co's copywriter.
+CONTEXT: Use ONLY the facts in the attached product spec and the voice rules in the brand brief.
+TASK: Write (a) a product SHORT description of at most 30 words, and (b) a LONG description that follows this structure: a 2-sentence hook; 'Fabric & fit'; 'Size guide' as a small table S–XL with chest width in cm from the spec; 'Care'.
+CONSTRAINTS: Use British spelling. Prices in S$ including 9% GST. Do not invent facts, reviews, awards or sustainability claims. No claims about cooling, sweat or sustainability.
+FORMAT: Two headed sections: SHORT DESCRIPTION and LONG DESCRIPTION (Markdown).
+```
 
-   ```bash
-   SKU:  TSHIRT-CLASSIC-001     Stock quantity:  50
-   ```
+✓ Expected: Copy that only uses spec facts. Compare with assets/descriptions/TSHIRT-CLASSIC-001.txt.
 
-6. Open the Shipping tab and enter the Weight and Dimensions. These feed weight-based and dimension-based shipping rates later.
+3. Fact-check before you paste — You
 
-   ```bash
-   Weight: 0.2 kg   ·   Dimensions: 30 x 20 x 2 cm
-   ```
+Read every sentence against the spec. Delete adjectives the brief bans and any fact you cannot find in the spec. This check is the content guideline a CMS policy enforces.
 
-7. Fill in the Product short description box below the editor. This excerpt appears beside the product image at the top of the page and is the first copy a customer reads — keep it to two or three lines.
+```text
+✓ fabric 180 gsm combed cotton   ✓ relaxed unisex fit   ✓ pre-shrunk   ✗ 'cooling'   ✗ 'eco-friendly'
+```
 
-   ```bash
-   Short description:  Soft 100% combed cotton tee in a relaxed unisex fit.
-Pre-shrunk and machine-washable. Made for everyday Singapore weather.
-   ```
+4. Create the product — Products > Add new product
 
-8. In the right-hand column, set the Product categories. Click '+ Add new category' if the category does not exist yet. Every product must belong to at least one category, otherwise it falls into the default 'Uncategorized'.
+Enter the title, paste the LONG description into the editor and the SHORT description into 'Product short description'.
 
-   ```bash
-   Category:  Apparel
-   ```
+```text
+Title: Classic Cotton T-Shirt
+```
 
-9. Add Product tags in the box below. Tags are flat, not hierarchical — use them for cross-cutting themes a customer might browse by.
+5. Price, SKU and stock — Product data > General / Inventory / Shipping
 
-   ```bash
-   Tags:  cotton, unisex, casual
-   ```
+Leave the type as Simple product. Enter the prices, then the SKU; tick the stock-tracking box and set the quantity. Add weight.
 
-10. Set the Product image (the featured image) from the right-hand column. Then click 'Add product gallery images' and upload two or three additional views.
-11. Set the Catalog visibility in the Publish box. 'Shop and search' shows the product everywhere; 'Search only', 'Shop only' and 'Hidden' restrict where it appears. Tick 'This is a featured product' to mark it for featured-product widgets and blocks.
+```text
+Regular price 29.90 · Sale price 24.90
+SKU TSHIRT-CLASSIC-001 · Track stock quantity ✓ · Quantity 50
+Weight 0.2 kg · Dimensions 30 × 20 × 2 cm
+```
 
-   ```bash
-   Catalog visibility:  Shop and search
-   ```
+6. Category and tags — Product categories / Product tags (right sidebar)
 
-12. Click Publish, then click 'View product' to see the live product page. Check the title, price, short description, image gallery, category and tag all render as intended.
+Add the category Apparel, then a child category Shirts under it, and tick Shirts. Add three tags.
 
-**Test it**
+```text
+Category: Apparel > Shirts   ·   Tags: cotton, unisex, casual
+```
 
-Your product appears on the /shop page and its own product page shows the featured image, gallery, price, short description, full description tab, category and tags.
+7. Product image and alt text — Product image > Set product image
 
-> **Note:** A standalone copy of this lab is in labs/lab-02-*.md so you can repeat it after the course. Your WooCommerce project stays available to you.
+Upload your AI photo. In the Media panel fill Alternative Text with a plain description a screen reader can read — this also feeds image search in Lab 6.
 
----
+```text
+Alt text: White Harbour & Co classic cotton t-shirt laid flat on a sand background
+```
 
+8. Publish and view it as a customer — Publish > View product
 
-### Lab 3 — Create a Variable Product with Attributes and Variations
+Publish, then open the product in a private window. Check photo, price, short description, tabs, category and tags.
 
-Objective: Maintain product web content that carries options, pricing and stock per variation (A4, K2, K4).
+✓ Expected: S$29.90 struck through, S$24.90 sale price, your photo and copy, Apparel > Shirts in the breadcrumb.
 
-Goal: Most real products come in options. You define a custom attribute such as Size or Colour, generate the variations from it, then give each variation its own SKU, price, stock level and image — and verify the dropdowns work on the storefront.
+**Prompt Playbook — step → prompt → step → prompt**
 
-**What you'll build**
+- Step 1 · AI PROMPT · Generate the product photo
+- Step 2 · AI PROMPT · Write the descriptions from the facts
+- Step 3 · YOU · Fact-check before you paste
+- Step 4 · YOU · Create the product
+- Step 5 · YOU · Price, SKU and stock
+- Step 6 · YOU · Category and tags
+- Step 7 · YOU · Product image and alt text
+- Step 8 · YOU · Publish and view it as a customer
 
-A published variable product whose variations each carry their own price, SKU and stock   (Tools: Product data > Variable product · Attributes tab · Variations tab · Used for variations.)
+![A finished product page after Lab 2.](assets/screenshots/harbour-product.png)
 
-![WooCommerce — Lab 3: Create a Variable Product with Attributes and Variations](courseware/assets/woo-virtual-product.png)
+*A finished product page after Lab 2.*
 
-*WooCommerce — Lab 3: Create a Variable Product with Attributes and Variations*
+**Checkpoint**
 
-**Why the business cares**
+The product page shows your AI photo, the short description beside it, S$24.90 sale price and the Apparel > Shirts category.
 
-Variations keep one product page instead of five near-duplicates. That is cleaner content, better SEO, and far less maintenance when a price or description changes.
+- ☐ The product photo is AI-generated (or the starter image) and follows the brand photo rules
+- ☐ Short description ≤ 30 words; long description uses only spec facts
+- ☐ Regular S$29.90, sale S$24.90, SKU TSHIRT-CLASSIC-001, stock 50
+- ☐ Category Apparel > Shirts and tags cotton, unisex, casual
+- ☐ Alt text filled on the product image
 
-**Step-by-step**
+**Troubleshooting**
 
-1. Go to Products > Add New and enter a Title and Description as you did for the simple product.
+| Symptom | Fix |
+|---|---|
+| ChatGPT refuses or is slow to make images | Use the starter image in assets/images/ and continue — the copy step does not depend on it. |
+| The image has text or a logo on it | Reply: 'Regenerate with no text, no logos, nothing printed on the shirt.' |
+| The sale price does not show | Check the sale price is lower than the regular price and that no sale schedule dates are set in the future. |
 
-   ```bash
-   Title:  Premium Polo Shirt
-   ```
+**Stretch challenge**
 
-2. In the Product data panel, change the dropdown from 'Simple product' to 'Variable product'. The price fields disappear — price now belongs to each variation, not the parent.
+Repeat for the Cotton Cap (CAP-COTTON-001, S$19.90, Accessories) and ask ChatGPT for three photo variations — pick the one that best matches the brief.
 
-   ```bash
-   Product data:  Variable product
-   ```
+> **Note:** PP Task 2: ONE screenshot of the live product page showing the AI product photo, the short description, the price and the category.
 
-3. Open the Attributes tab and click 'Add new'. Name the attribute and enter its values separated by a vertical bar. Tick 'Visible on the product page' and, critically, tick 'Used for variations'. Click Save attributes.
 
-   ```bash
-   Name: Size    Value(s):  Small | Medium | Large
-   ```
+### Key Concepts for Lab 3
 
-4. Add a second attribute the same way so you can see how combinations multiply. Remember to tick 'Used for variations' for this one too, then Save attributes.
+- Variable products carry attributes used for variations; every variation needs its own price.
+- Categories are hierarchical (Apparel > Shirts); tags are flat; up-sells show on the product page, cross-sells in the cart.
+- The CSV importer needs exact headers; for a first import leave 'Update existing products' unticked — it skips new SKUs.
+- AI can turn messy notes into a CSV, but you check every SKU, price and stock figure before importing.
 
-   ```bash
-   Name: Colour   Value(s):  Black | White
-   ```
 
-5. Open the Variations tab. From the dropdown choose 'Generate variations' to create every combination automatically, and confirm the prompt. With 3 sizes and 2 colours you get 6 variations.
+### Lab 3 — Let AI Build the New-Season Catalogue
 
-   ```bash
-   Generate variations  →  6 variations created
-   ```
+Phase 1 · 9 minutes · LO3 · A4, K2, K4 · folder labs/lab-03-ai-builds-the-catalogue/
 
-6. Expand the first variation and enter its own SKU and Regular price. Repeat for every variation — a variation with no price cannot be purchased and will not appear in the dropdown.
-
-   ```bash
-   POLO-S-BLK 39.90 · POLO-M-BLK 39.90 · POLO-L-BLK 41.90
-POLO-S-WHT 39.90 · POLO-M-WHT 39.90 · POLO-L-WHT 41.90
-   ```
-
-7. Within each variation tick 'Manage stock?' and set a Stock quantity, so each size/colour combination tracks its own inventory.
-
-   ```bash
-   Stock quantity:  25
-   ```
-
-8. Upload a variation image for at least one variation by clicking the image placeholder inside the expanded variation. The product image swaps when the customer selects that option.
-9. Set the Default form values at the top of the Variations tab if you want a combination pre-selected when the page loads. Click Save changes.
-
-   ```bash
-   Default:  Size = Medium, Colour = Black
-   ```
-
-10. Assign the product to a category and tag, set the Product image and gallery, then click Publish.
-
-   ```bash
-   Category:  Apparel
-   ```
-
-11. Test on the front end: open the product page, choose a size and colour, and confirm the price, SKU, image and stock message update. Set one variation's stock to 0 and confirm it shows as out of stock.
-
-**Test it**
-
-Selecting each combination on the live product page updates the price and SKU, the variation image swaps where you set one, and a zero-stock variation is reported as unavailable.
-
-> **Note:** A standalone copy of this lab is in labs/lab-03-*.md so you can repeat it after the course. Your WooCommerce project stays available to you.
-
----
-
-
-### Lab 4 — Curate the Catalogue — Linked Products and CSV Import
+Rachel's WhatsApp notes become a WooCommerce CSV. Import it, add the polo's six variations, link the up-sells.
 
 Objective: Ensure smooth maintenance and consistent bulk updates of the product catalogue (A4, K2, K4).
 
-Goal: Grow and maintain the catalogue efficiently. You organise categories and global attributes, link products together as up-sells and cross-sells to raise order value, then import a batch of products from a CSV file and export the catalogue for bulk editing.
+**The business scenario**
 
-**What you'll build**
+The Resort Linen pieces arrive next week. Rachel's product details are scattered WhatsApp messages. Typing four products by hand invites typos in SKUs and prices. ChatGPT turns her notes into an import-ready CSV; you import it with the core range, build the Premium Polo's size and colour variations, and link up-sells so customers see the next-best item.
 
-A curated catalogue with categories, attributes, up-sells, cross-sells and CSV-imported products   (Tools: Products > Categories · Products > Attributes · Linked Products tab · Product CSV Importer/Exporter.)
+**You will deliver**
 
-![WooCommerce — Lab 4: Curate the Catalogue — Linked Products and CSV Import](courseware/assets/woo-linked-products.png)
+- harbour-co-new-season.csv generated by AI from the supplier notes and checked by you
+- Nine products imported by CSV into Apparel > Shirts, Apparel > Bottoms, Apparel > Outerwear and Accessories
+- The Premium Polo Shirt as a variable product: 3 sizes × 2 colours = 6 priced, stocked variations
+- Up-sell and cross-sell links on the Classic Cotton T-Shirt
 
-*WooCommerce — Lab 4: Curate the Catalogue — Linked Products and CSV Import*
+**Who does what**
 
-**Why the business cares**
+- AI does — ChatGPT converts messy notes into a CSV with WooCommerce's exact column headers.
+- You decide — You check SKUs, prices and stock against the notes before importing — the importer will not.
 
-Editing products one at a time does not scale. Bulk import and export is how a real store launches a catalogue, runs a seasonal price change, or syncs with a supplier feed.
+**Plugins and themes**
 
-**Step-by-step**
+- WooCommerce product CSV importer — Built in — Products > All Products > Import
 
-1. Go to Products > Categories. Add a category with a Name, an optional URL-friendly Slug, a Parent if it is a subcategory, a Description, a Display type and an Image.
+**Lab files**
 
-   ```bash
-   Name: Apparel   ·   Display type: Products
-   ```
+| File | What it is |
+|---|---|
+| data/brand-brief.txt | Brand brief |
+| data/supplier-notes.txt | Rachel's WhatsApp notes for the four new-season products |
+| data/harbour-co-products.csv | Core range — five products, ready to import |
+| data/harbour-co-new-season-reference.csv | Reference answer — import this if your AI CSV fails |
+| data/polo-variations.csv | The six polo variations: size, colour, SKU, price |
+| assets/images/ | Starter images for every catalogue product |
+| assets/descriptions/ | Reference copy for every catalogue product |
 
-2. Add a child category by setting its Parent to the category you just created, to see how a hierarchy forms. Drag and drop the rows to reorder them — this order is used on the storefront.
+**Step by step**
 
-   ```bash
-   Name: Shirts   ·   Parent: Apparel
-   ```
+1. Turn the supplier notes into a CSV — ChatGPT (chatgpt.com) — a new chat
 
-3. Go to Products > Attributes and create a global attribute that any product can reuse. Add a Name and Slug, enable Archives if you want a browsable page per term, choose a default sort order, and click Add attribute.
+Attach data/supplier-notes.txt and data/brand-brief.txt, then paste the prompt.
 
-   ```bash
-   Name: Material   ·   Sort order: Name
-   ```
+```text
+ROLE: You are an eCommerce catalogue manager who prepares WooCommerce imports.
+CONTEXT: The attached supplier notes list four new Harbour & Co products. The brand brief sets the voice.
+TASK: Produce a CSV for the WooCommerce product importer, one row per product.
+CONSTRAINTS: Use exactly these headers in this order: Type,SKU,Name,Published,Short description,Regular price,Sale price,Categories,Tags,In stock?,Stock,Weight (kg)
+Type = simple. Published = 1. In stock? = 1. Categories use ' > ' for hierarchy, e.g. Apparel > Bottoms. Weight in kg (250g = 0.25). Prices are numbers with no S$ sign. Leave Sale price empty when there is no promo. Short description ≤ 25 words in the brand voice, built only from the notes. Wrap any field containing a comma in double quotes. Tag every linen or resort item with 'resort'.
+FORMAT: One CSV code block only, then a table listing each SKU with its price and stock so I can check them.
+```
 
-4. Click 'Configure terms' beside your new attribute and add its values. Global attributes are what the 'Filter Products by Attribute' widget uses for layered navigation.
+✓ Expected: Four rows. Save the code block as harbour-co-new-season.csv (UTF-8).
 
-   ```bash
-   Terms:  Cotton, Polyester, Linen
-   ```
+2. Check the CSV against the notes — You (a spreadsheet or text editor)
 
-5. Open one of your products and go to Product data > Linked Products. In the Upsells field, search for and add a more premium product. Up-sells display on the product page as a recommendation instead of the current item.
+Compare each SKU, price, sale price, stock and category with the notes. Fix mistakes in the file, not in ChatGPT.
 
-   ```bash
-   Upsells:  Premium Polo Shirt
-   ```
+```text
+RESORT-SHIRT-001 59.90 · 30
+TROUSER-LINEN-001 69.90 · 30 · Apparel > Bottoms
+SKIRT-MIDI-001 54.90 / sale 46.90 · 25
+BAG-RATTAN-001 45.90 · 20 · Accessories
+```
 
-6. In the same panel add a complementary product to the Cross-sells field. Cross-sells are promoted in the cart, based on what the customer is already buying. Click Update.
+3. Import the core range — Products > All Products > Import
 
-   ```bash
-   Cross-sells:  Cotton Cap
-   ```
+Choose data/harbour-co-products.csv, click Continue, review the column mapping, then Run the importer.
 
-7. Understand related products: these are chosen automatically by WooCommerce from products sharing the same categories or tags. You influence them by how you categorise and tag, not by naming them directly.
-8. Export your catalogue as a template: go to Products and click Export. Choose the columns and product types to include, then click 'Generate CSV' and open the downloaded file.
+✓ Expected: 'Import complete! 5 products imported.'
 
-   ```bash
-   Products > Export > Generate CSV
-   ```
+4. Import your AI-generated CSV — Products > All Products > Import
 
-9. Open the sample product CSV supplied for this lab (labs/data/harbour-co-products.csv) in a spreadsheet. It contains five new Harbour & Co products — Linen Summer Shirt (LINEN-SHIRT-001, 49.90), Classic Denim Jacket (JACKET-DENIM-001, 89.90 on sale at 79.90), Canvas Tote Bag (TOTE-CANVAS-001, 24.90), Merino Wool Scarf (SCARF-MERINO-001, 34.90) and Leather Belt (BELT-LEATHER-001, 32.90) — each with a name, SKU, prices, categories, tags, stock and weight. Review the columns, then save it unchanged as CSV.
+Repeat with harbour-co-new-season.csv. If the importer rejects it, import data/harbour-co-new-season-reference.csv instead and compare the two files to see why.
 
-   ```bash
-   Columns:  Name, SKU, Regular price, Sale price, Categories, Tags, Stock, Published
-   ```
+✓ Expected: 4 products imported; Apparel > Bottoms is created automatically.
 
-10. Go to Products and click Import. Choose harbour-co-products.csv, click Continue, review the column mapping WooCommerce proposes, then click 'Run the importer'. Do not refresh the browser while it runs.
+5. Create the variable polo — Products > Add new product
 
-   ```bash
-   Products > Import > harbour-co-products.csv > Run the importer
-   ```
+Title Premium Polo Shirt. In Product data change Simple product to Variable product.
 
-11. Confirm the imported products appear in Products > All Products, then re-import the same file with 'Update existing products' ticked in the importer's advanced options to see how a bulk price change is applied.
+```text
+Title: Premium Polo Shirt   ·   Product data: Variable product   ·   Category: Apparel > Shirts
+```
 
-**Test it**
+6. Add Size and Colour attributes — Product data > Attributes
 
-Your store has a category hierarchy and a global attribute, one product shows an up-sell on its page and a cross-sell in the cart, and the CSV-imported products appear in the catalogue.
+Add a custom attribute Size, then Colour. Tick 'Used for variations' on both and Save attributes.
 
-> **Note:** A standalone copy of this lab is in labs/lab-04-*.md so you can repeat it after the course. Your WooCommerce project stays available to you.
+```text
+Size:  S | M | L
+Colour:  Black | White
+```
 
----
+7. Generate and price the six variations — Product data > Variations
+
+Click Generate variations. Expand each one and enter its SKU, price and stock (see data/polo-variations.csv). Set the default form values to M / Black. Publish.
+
+```text
+POLO-S-BLK 39.90 · POLO-M-BLK 39.90 · POLO-L-BLK 41.90
+POLO-S-WHT 39.90 · POLO-M-WHT 39.90 · POLO-L-WHT 41.90   ·   Stock 25 each
+```
+
+✓ Expected: The product page shows S$39.90 – S$41.90 and Size / Colour dropdowns.
+
+8. Link up-sells and cross-sells — Classic Cotton T-Shirt > Product data > Linked Products
+
+Up-sell the more premium polo on the product page; cross-sell the cap and tote in the cart. Update.
+
+```text
+Upsells: Premium Polo Shirt   ·   Cross-sells: Cotton Cap, Canvas Tote Bag
+```
+
+9. Ask AI for a catalogue audit — Same ChatGPT chat
+
+Export the catalogue (Products > All Products > Export > Generate CSV), attach the file and paste the prompt.
+
+```text
+ROLE: You are a catalogue QA analyst.
+CONTEXT: The attached file is Harbour & Co's full product export.
+TASK: Find maintenance problems: missing images, missing short descriptions, duplicate or malformed SKUs, products with no category or still in 'Uncategorized', sale prices higher than regular prices, stock of 0.
+FORMAT: A table: SKU · problem · fix. Then the three fixes that matter most for customers.
+```
+
+✓ Expected: A short fix list — most rows will say 'no image' until you add the starter images.
+
+**Prompt Playbook — step → prompt → step → prompt**
+
+- Step 1 · AI PROMPT · Turn the supplier notes into a CSV
+- Step 2 · YOU · Check the CSV against the notes
+- Step 3 · YOU · Import the core range
+- Step 4 · YOU · Import your AI-generated CSV
+- Step 5 · YOU · Create the variable polo
+- Step 6 · YOU · Add Size and Colour attributes
+- Step 7 · YOU · Generate and price the six variations
+- Step 8 · YOU · Link up-sells and cross-sells
+- Step 9 · AI PROMPT · Ask AI for a catalogue audit
+
+![Products > All Products after Lab 3: imported products, the polo's price range, the category hierarchy.](assets/screenshots/harbour-products-admin.png)
+
+*Products > All Products after Lab 3: imported products, the polo's price range, the category hierarchy.*
+
+**Checkpoint**
+
+All Products lists 11 products, the polo shows S$39.90 – S$41.90, and Apparel has Shirts, Bottoms and Outerwear under it.
+
+- ☐ Nine CSV-imported products plus the T-shirt and polo appear in All Products
+- ☐ Categories: Apparel > Shirts, Apparel > Bottoms, Apparel > Outerwear and Accessories
+- ☐ The polo has six variations, each with SKU, price and stock
+- ☐ The T-shirt up-sells the polo and cross-sells the cap and tote
+
+**Troubleshooting**
+
+| Symptom | Fix |
+|---|---|
+| Importer: 'Invalid file type' | Save as .csv (UTF-8). In Excel use 'CSV UTF-8 (Comma delimited)'. |
+| Columns land in the wrong fields | On the mapping screen choose the right WooCommerce field for each column, or fix the header spelling. |
+| 'Import complete' but 0 products imported | You ticked 'Update existing products'. That option only updates SKUs already in the store and skips new ones — untick it for a first import. |
+| A variation is missing from the dropdown | Every variation needs its own price. Expand it and enter the Regular price. |
+| Cotton Cap is not in the cross-sell search | Create it first (Lab 2 challenge) or pick another accessory. |
+
+**Stretch challenge**
+
+Add the starter images to the nine imported products and ask ChatGPT to write a 2-line category description for Apparel > Bottoms.
+
+> **Note:** PP Task 3: ONE screenshot of Products > All Products showing the variable product (with its price range) and the CSV-imported products in parent > child categories.
 
 
-## Topic 03 — Manage Payments and Shipping  (LO4 · A3, K3 · Day 1 PM)
+## Topic 04 — Manage Payments and Shipping  (LU3 · LO4 · A3, K3)
 
-Online & offline payment methods · Gateways · Shipping zones · Flat rate, free shipping & local pickup
+Store policies · Online & offline payment methods · Gateways · Shipping zones · Flat rate, free shipping & local pickup
 
 **Key concepts**
 
@@ -533,7 +816,7 @@ Online & offline payment methods · Gateways · Shipping zones · Flat rate, fre
 - Shipping zones — A zone is a geographic region; each zone carries its own shipping methods and rates.
 - Flat rate shipping — A standard cost per order, per item or per shipping class, defined inside a shipping zone.
 - Free shipping — A powerful incentive — commonly gated behind a minimum order amount or a valid coupon.
-- Local pickup — Lets the customer collect the order themselves, with optional cost and tax status.
+- Store policies — Privacy (PDPA), returns, shipping and payment pages tell customers what to expect before they pay.
 
 
 ### Activity — Discussion — Recommend Payment and Shipping for Customer Experience  (15 minutes)
@@ -551,103 +834,184 @@ Working from the store you have built, recommend the payment and shipping mix th
 
 A recommended payment and shipping configuration with the customer-experience reason for each choice.
 
-> **Note:** Write your answer down as you go. The same reasoning is what the Oral Questioning asks you to demonstrate for K3.
+> **Note:** Write your answer down. The same reasoning is what the Oral Questioning asks you to show for K3.
 
 
-### Lab 5 — Configure Payment Methods and Shipping Zones
+### Key Concepts for Lab 4
+
+- Customers read four pages before paying: Privacy (PDPA), Returns & Refunds, Shipping & Delivery, Payment Methods.
+- Offline payments (PayNow / bank transfer, pay at pickup) hold the order until payment is confirmed.
+- A shipping zone holds methods: flat rate, free shipping above a minimum, local pickup.
+- Shipping costs are entered excluding tax — enter 4.59 (taxable) to charge S$5.00.
+
+
+### Lab 4 — AI Drafts the Policies, You Switch On Payments and Shipping
+
+Phase 1 · 18 minutes · LO4 · A3, K3 (with A1, K1) · folder labs/lab-04-ai-policies-payments-shipping/
+
+ChatGPT drafts the privacy, returns, shipping and payment pages. You make the checkout keep every promise.
 
 Objective: Recommend and configure payment and shipping methods that improve customer experience (A3, K3).
 
-Goal: Make the store able to take money and deliver goods. You enable offline and online payment methods, then build a shipping zone for your country and add flat rate, free shipping and local pickup to it — finishing with a test checkout that proves the whole path works.
+**The business scenario**
 
-**What you'll build**
+Customers will not pay a store that hides its rules. Harbour & Co needs four pages before launch — Privacy Policy (Singapore PDPA), Returns & Refunds, Shipping & Delivery and Payment Methods — and a checkout that matches them: PayNow or bank transfer, pay at pickup, S$5 delivery, free above S$100, free studio pickup.
 
-A store that accepts payment and offers three shipping options, verified by a test checkout   (Tools: WooCommerce > Settings > Payments · Settings > Shipping · Shipping zones · Shipping classes.)
+**You will deliver**
 
-![WooCommerce — Lab 5: Configure Payment Methods and Shipping Zones](courseware/assets/woo-shipping.png)
+- Four AI-drafted policy pages, checked against the brand promises and published
+- Privacy and Terms pages linked in Settings so checkout shows them
+- Payments: Direct bank transfer (PayNow) and Pay at pickup enabled
+- Shipping zone Singapore: flat rate S$5, free shipping from S$100, local pickup
+- A 'Customer care' footer menu linking the four policies
 
-*WooCommerce — Lab 5: Configure Payment Methods and Shipping Zones*
+**Who does what**
 
-**Why the business cares**
+- AI does — ChatGPT drafts every policy page from the brand promises in the brief.
+- You decide — You check every promise matches the settings you configure — and you flag the drafts for the owner's legal review.
 
-Payment and shipping are where carts are abandoned. Every method you offer, and every rate you set, is a direct customer-experience decision with a measurable effect on conversion.
+**Plugins and themes**
 
-**Step-by-step**
+- WooCommerce (from Lab 1) — Offline payment methods are built in
 
-1. Go to WooCommerce > Settings > Payments. You see the payment methods available to your store, each with a toggle.
+**Lab files**
 
-   ```bash
-   WooCommerce > Settings > Payments
-   ```
+| File | What it is |
+|---|---|
+| data/brand-brief.txt | Brand promises: delivery, returns, payment |
+| data/policy-facts.txt | The facts every policy must state: fees, days, contact, PDPA officer |
+| templates/privacy-policy.html | Reference draft — Privacy Policy (PDPA) |
+| templates/returns-and-refunds.html | Reference draft — Returns & Refunds |
+| templates/shipping-and-delivery.html | Reference draft — Shipping & Delivery |
+| templates/payment-methods.html | Reference draft — Payment Methods |
+| templates/terms-and-conditions.html | Reference draft — Terms and Conditions |
 
-2. Enable an offline method for classroom testing. Toggle on 'Cash on delivery', then click 'Set up' or Manage to give it a Title and Description — this is the text the customer sees at checkout.
+**Step by step**
 
-   ```bash
-   Title:  Cash on delivery
-   ```
+1. Draft the four policy pages — ChatGPT (chatgpt.com) — a new chat
 
-3. Enable 'Direct bank transfer (BACS)' and add your account details. Note that offline methods place the order 'On hold' until you confirm payment yourself.
-4. Review the online gateways. Stripe supports 25+ countries and keeps the customer on your site; PayPal is active in 200+ countries; Square suits merchants who also sell in person. Choosing between them is a trade-off of fees, currencies, and whether the customer is redirected away.
-5. Reorder the payment methods by dragging the rows. The order here is the order the customer sees at checkout — put the method you most want used at the top.
-6. Go to WooCommerce > Settings > Shipping. Select the unit of measurement for weight and dimensions if you have not already, under the Shipping options sub-tab.
+Attach data/brand-brief.txt and data/policy-facts.txt, then paste the prompt.
 
-   ```bash
-   Weight unit: kg   ·   Dimensions unit: cm
-   ```
+```text
+ROLE: You are an eCommerce operations writer for small Singapore retailers.
+CONTEXT: Harbour & Co (brief attached). The attached policy facts are the ONLY source of fees, days and contacts.
+TASK: Draft four customer-facing pages: 1) Privacy Policy aligned to Singapore's Personal Data Protection Act 2012 (PDPA) — what we collect at checkout, why, who we share it with (payment and delivery partners), retention, the customer's access and correction rights, our Data Protection Officer contact; 2) Returns & Refunds; 3) Shipping & Delivery; 4) Payment Methods.
+CONSTRAINTS: Plain English, short headed sections, under 350 words per page. Use only the facts given — if a fact is missing write [TO CONFIRM]. Use British spelling. Prices in S$ including 9% GST. Do not invent facts, reviews, awards or sustainability claims.
+FORMAT: Four Markdown sections, each starting with the page title as a # heading.
+```
 
-7. Click 'Add shipping zone'. Give the zone a name and choose the regions it covers. A zone is a geographic area that carries its own methods and rates.
+✓ Expected: Four pages. Any [TO CONFIRM] marks a fact Rachel must supply.
 
-   ```bash
-   Zone name: Singapore   ·   Region: Singapore
-   ```
+2. Check every promise — You
 
-8. Inside the zone click 'Add shipping method' and choose Flat rate. Click on it to edit: enter a Title shown at checkout, set the Tax status, and enter a Cost applied to the whole cart.
+Tick each number against policy-facts.txt. The page and the checkout must say the same thing.
 
-   ```bash
-   Title: Standard Delivery   ·   Cost: 5.00
-   ```
+```text
+Delivery S$5 islandwide · free from S$100 · 2–4 working days
+Returns 14 days · unworn with tags · refund in 5–7 working days
+Pickup free at 71 Ayer Rajah Crescent, Tue–Sun 11am–7pm
+```
 
-9. Add a second method to the zone: Free shipping. Edit it and set 'Free shipping requires…' to 'A minimum order amount', then enter the threshold. This is the classic lever for raising average order value.
+3. Publish the four pages — Pages > Add Page
 
-   ```bash
-   Requires: A minimum order amount   ·   Minimum: 100.00
-   ```
+Create Privacy Policy, Returns & Refunds, Shipping & Delivery and Payment Methods. Paste the Markdown — the block editor turns # headings and lists into blocks. Publish each.
 
-10. Add a third method: Local pickup. Give it a Title, set its Tax status and a Cost of 0 so customers can collect the order themselves at no charge — Harbour & Co has a physical shop, so pickup is a genuine option for its customers.
+```text
+WordPress already has a draft 'Privacy Policy' page — open it from Pages and replace its content.
+```
 
-   ```bash
-   Title: Collect in store (71 Ayer Rajah Crescent)   ·   Cost: 0
-   ```
+4. Link privacy and terms to checkout — Settings > Privacy · WooCommerce > Settings > Advanced
 
-11. Optionally create a shipping class under the Shipping classes sub-tab (for example 'Bulky'), assign it to a product on that product's Shipping tab, then give it its own cost inside the Flat rate settings.
+In Settings > Privacy select your Privacy Policy page. In WooCommerce > Settings > Advanced > Page setup set Terms and conditions to Returns & Refunds (or a Terms page from the challenge). Save.
 
-   ```bash
-   Class: Bulky   ·   Flat rate class cost: 15.00
-   ```
+✓ Expected: Checkout now shows the privacy notice and a terms checkbox.
 
-12. Test the whole path: open your store in a private browser window, add the Classic Cotton T-Shirt (S$29.90) to the cart, and go to Checkout. Confirm all three shipping options appear, then place an order using Cash on delivery and check the order arrives in WooCommerce > Orders.
+5. Switch on PayNow / bank transfer — WooCommerce > Settings > Payments > Take offline payments
 
-   ```bash
-   Cart: 1 x Classic Cotton T-Shirt  S$29.90   ·   Standard Delivery  S$5.00
-   ```
+Enable Direct bank transfer, then Manage it and rename it so customers recognise it. Add the account details.
 
-13. Add more products — for example the Classic Denim Jacket (S$89.90) and a Premium Polo Shirt — to push the cart above your S$100 free-shipping threshold and confirm Free shipping now appears as an option. This proves the rule is working as the customer will experience it.
+```text
+Title: PayNow or bank transfer
+Instructions: PayNow to UEN 201900000H (Harbour & Co Pte Ltd). Use your order number as the reference.
+Account: Harbour & Co Pte Ltd · DBS · 000-000000-0 (training data)
+```
 
-   ```bash
-   Cart total S$159.70  >  S$100  →  Free shipping appears
-   ```
+6. Switch on pay at pickup — WooCommerce > Settings > Payments > Take offline payments
+
+Enable Cash on delivery, rename it, and limit it to local pickup so nobody expects a courier to collect cash.
+
+```text
+Title: Pay at pickup (cash or card)   ·   Enable for shipping methods: Local pickup
+```
+
+7. Build the Singapore shipping zone — WooCommerce > Settings > Shipping > Add zone
+
+Name the zone, choose the region, then add three shipping methods and set each one.
+
+```text
+Zone name: Singapore · Zone regions: Singapore
+1) Flat rate — Tax status: Taxable · Cost 4.59  (shipping costs are entered EXCLUDING GST: 4.59 + 9% = S$5.00)
+2) Free shipping — Free shipping requires: A minimum order amount · 100.00
+3) Local pickup — Name: Studio pickup (71 Ayer Rajah Crescent) · Cost: blank (free)
+```
+
+8. Add the Customer care footer menu — Appearance > Menus
+
+Create a menu called Customer care with the four policy pages. Then Appearance > Widgets > Footer Column 2 > + > Navigation Menu > Customer care. Update.
+
+```text
+Menu: Customer care → Shipping & Delivery · Returns & Refunds · Payment Methods · Privacy Policy
+```
+
+9. Test the checkout as a customer — Private browser window
+
+Add the T-shirt to the cart, go to Checkout, enter a Singapore address (fill City: Singapore — checkout rejects a blank city) and look — do not place the order yet.
+
+✓ Expected: Flat rate S$5.00, Local pickup, and (once the cart passes S$100) Free shipping; PayNow or bank transfer; Pay at pickup; policy links.
+
+**Prompt Playbook — step → prompt → step → prompt**
+
+- Step 1 · AI PROMPT · Draft the four policy pages
+- Step 2 · YOU · Check every promise
+- Step 3 · YOU · Publish the four pages
+- Step 4 · YOU · Link privacy and terms to checkout
+- Step 5 · YOU · Switch on PayNow / bank transfer
+- Step 6 · YOU · Switch on pay at pickup
+- Step 7 · YOU · Build the Singapore shipping zone
+- Step 8 · YOU · Add the Customer care footer menu
+- Step 9 · YOU · Test the checkout as a customer
+
+![Checkout after Lab 4: delivery options, PayNow / bank transfer and the privacy / terms notice.](assets/screenshots/harbour-checkout.png)
+
+*Checkout after Lab 4: delivery options, PayNow / bank transfer and the privacy / terms notice.*
+
+**Checkpoint**
+
+Checkout shows three delivery options, two payment methods, and links to the Privacy Policy and Terms.
+
+- ☐ Four policy pages are published and in the Customer care footer menu
+- ☐ Privacy page is set in Settings > Privacy; a Terms page is set in WooCommerce > Advanced
+- ☐ Two payment methods are enabled with customer-friendly titles
+- ☐ The Singapore zone has flat rate S$5, free shipping from S$100 and local pickup
+- ☐ The checkout options match what the policy pages promise
+
+**Troubleshooting**
+
+| Symptom | Fix |
+|---|---|
+| No shipping options at checkout | The address must be in Singapore (inside the zone) and each method must be enabled in the zone. |
+| Free shipping never appears | The cart total must reach S$100 after any coupon; check 'Requires: A minimum order amount'. |
+| Pay at pickup shows for delivery orders | Set 'Enable for shipping methods' to Local pickup only. |
+| Flat rate shows S$5.45, not S$5.00 | Shipping costs are entered excluding tax. Enter 4.59 with Tax status Taxable, or 5.00 with Tax status None. |
+
+**Stretch challenge**
+
+Ask ChatGPT for Terms and Conditions using the same facts, publish it, and point WooCommerce > Advanced > Terms and conditions at it.
+
+> **Note:** PP Task 4: ONE screenshot of the checkout page showing the shipping options, the payment methods and the privacy / terms link at checkout.
 
 
-**Test it**
-
-At checkout the store offers your payment methods and all three shipping options, free shipping appears only above the threshold you set, and a test order is created successfully.
-
-> **Note:** A standalone copy of this lab is in labs/lab-05-*.md so you can repeat it after the course. Your WooCommerce project stays available to you.
-
----
-
-
-## Topic 04 — Manage Sales on WooCommerce Store  (LO5 · A5, K5 · Day 1 PM)
+## Topic 05 — Manage Sales on WooCommerce Store  (LU4 · LO5 · A5, K5)
 
 Orders & order statuses · Editing single orders · Refunds & restocking · Coupons and promotions
 
@@ -661,113 +1025,176 @@ Orders & order statuses · Editing single orders · Refunds & restocking · Coup
 - Coupons and promotions — Percentage, fixed cart and fixed product discounts, with usage limits and expiry dates.
 
 
-### Lab 6 — Process Orders, Refunds and Coupons
+### Key Concepts for Lab 5
+
+- Order statuses: Pending payment → On hold (bank transfer) → Processing → Completed; Refunded, Cancelled, Failed.
+- Refunds can restock items so inventory stays accurate.
+- Coupons: percentage, fixed cart or fixed product, with minimum spend, usage limits and expiry.
+- A Note to customer on the order emails the reply and keeps it on the record.
+
+
+### Lab 5 — Run a Day of Orders — Refund, Restock, Reply with AI
+
+Phase 1 · 18 minutes · LO5 · A5, K5 · folder labs/lab-05-orders-refunds-ai-replies/
+
+Take an order with WELCOME10, refund a damaged item with restocking, and send a reply ChatGPT drafted.
 
 Objective: Highlight and resolve issues related to sales, stock, refunds and promotions (A5, K5).
 
-Goal: Run the store as a shop manager. You walk an order through its statuses, edit and manually create orders, issue a refund that restocks the item, then build a coupon and prove it applies at checkout — the day-to-day issue resolution the CMS is used for.
+**The business scenario**
 
-**What you'll build**
+Launch morning. Tan Wei Ling orders a polo and a tote using the welcome coupon, then emails: the tote's strap stitching came loose. Daniel is off sick, so you run the shop: process the order, refund the tote and put it back in stock, and send her a reply that sounds like Harbour & Co — drafted by AI, approved by you.
 
-A processed order, a completed refund with restocking, and a working discount coupon   (Tools: WooCommerce > Orders · Order statuses · Refund · WooCommerce > Coupons · Checkout.)
+**You will deliver**
 
-![WooCommerce — Lab 6: Process Orders, Refunds and Coupons](courseware/assets/woo-single-order.png)
+- WELCOME10 coupon: 10% off, minimum spend S$50, one use per customer
+- A test order placed at checkout with WELCOME10 and moved from Processing to Completed
+- The tote refunded with 'Restock refunded items' ticked
+- An AI-drafted, human-approved note to the customer on the order
+- A manual phone order created for a walk-in customer
 
-*WooCommerce — Lab 6: Process Orders, Refunds and Coupons*
+**Who does what**
 
-**Why the business cares**
+- AI does — ChatGPT drafts the customer reply and an out-of-stock message.
+- You decide — You decide the refund, check the amount, edit the reply and press send.
 
-Orders, refunds and promotions are where customer problems surface. Resolving them quickly and correctly — with stock and revenue staying accurate — is the operational heart of the store.
+**Plugins and themes**
 
-**Step-by-step**
+- WooCommerce (from Lab 1) — Orders, coupons and refunds are built in
 
-1. Go to WooCommerce > Orders. If you placed a test order in the previous lab it is listed here with an order number, customer name, date, status, address and total.
+**Lab files**
 
-   ```bash
-   WooCommerce > Orders
-   ```
+| File | What it is |
+|---|---|
+| data/brand-brief.txt | Voice for customer replies |
+| data/customer-tan-wei-ling.txt | The mock customer, her order and her complaint email |
+| data/order-issues.csv | Five realistic order issues to triage |
+| templates/customer-replies.txt | Reference replies: refund, out of stock, delayed delivery |
 
-2. Click Screen Options at the top right to choose which columns and how many rows to display. Use the Preview 'eye' icon on an order row to see its contents without leaving the list.
-3. Open the order by clicking its number. Review the three panels: Order data (status, customer, dates), Order items (products, quantities, totals) and Order notes on the right.
-4. Work through the order statuses and note what each means: Pending payment (unpaid), Processing (paid, stock reduced, awaiting fulfilment), On hold (awaiting payment confirmation), Completed (fulfilled), Cancelled, Refunded and Failed.
+**Step by step**
 
-   ```bash
-   Status:  Processing  →  Completed
-   ```
+1. Create the WELCOME10 coupon — Marketing > Coupons > Add coupon
 
-5. Change the status to Completed and click Update. Check Order notes — WooCommerce logs the status change, and a completion email is sent to the customer.
-6. Create an order by hand, as you would for a phone or offline sale. Go to WooCommerce > Orders and click Add order. Set the customer — use the mock walk-in customer below — then click 'Add item(s)' to add products.
+Enter the code and set the rules on each tab. Publish.
 
-   ```bash
-   Customer: Tan Wei Ling · tan.weiling@example.com
-Billing: 8 Marina Boulevard, #12-04, Singapore 018981
-Items: 1 x Merino Wool Scarf (S$34.90) · 1 x Leather Belt (S$32.90)
-   ```
+```text
+Code: WELCOME10 · Discount type: Percentage discount · Amount: 10
+Usage restriction: Minimum spend 50
+Usage limits: Usage limit per user 1
+```
 
-7. With line items added, click 'Recalculate' so WooCommerce works out the totals and tax. Set the status to Pending payment and Create the order.
-8. Use the Order actions dropdown to send 'Email invoice / order details to customer', which gives them payment instructions for the manual order.
+2. Place the test order — Private browser window (as the customer)
 
-   ```bash
-   Order actions:  Email invoice / order details to customer
-   ```
+Add a Premium Polo (M / Black) and a Canvas Tote Bag. At checkout apply WELCOME10, use Tan Wei Ling's details and pay with PayNow or bank transfer.
 
-9. Issue a refund. Open a Completed or Processing order and click the Refund button below the line items. Enter the quantity or amount to refund and add a refund reason.
+```text
+Tan Wei Ling · tan.weiling@example.com · 8 Marina Boulevard, #12-04 · City: Singapore · Postcode 018981
+```
 
-   ```bash
-   Refund: 1 x Classic Cotton T-Shirt  S$29.90   ·   Reason: wrong size delivered
-   ```
+✓ Expected: Subtotal S$64.80 · WELCOME10 −S$6.49 · Flat rate S$5.00 · Total S$63.32 (includes GST) · order status On hold.
 
-10. Tick 'Restock refunded items' so the returned stock goes back into inventory, then click 'Refund manually'. Manual refund records the refund in WooCommerce; a gateway refund would also return the money automatically.
+3. Move the order through its statuses — WooCommerce > Orders > the order
 
-   ```bash
-   Restock refunded items: ticked  →  Refund manually
-   ```
+Bank transfer orders arrive On hold. Mark it Processing when the PayNow money lands, then Completed once shipped. Update each time.
 
-11. Verify the stock movement: open the refunded product and confirm its Inventory quantity has increased, and check the order notes for the refund entry.
-12. Enable coupons if they are not already on. Go to WooCommerce > Settings > General and tick 'Enable the use of coupon codes', then save.
+```text
+On hold → Processing (payment received) → Completed (shipped)
+```
 
-   ```bash
-   Settings > General > Enable coupons
-   ```
+4. Draft the reply with AI — ChatGPT (chatgpt.com) — a new chat
 
-13. Go to Marketing > Coupons (WooCommerce > Coupons on older versions) and click Add coupon. Enter or generate a Coupon code and a Description for internal reference.
+Attach data/brand-brief.txt and data/customer-tan-wei-ling.txt, then paste the prompt.
 
-   ```bash
-   Code:  WELCOME10
-   ```
+```text
+ROLE: You are Harbour & Co's customer-care lead.
+CONTEXT: Tan Wei Ling's email and order are attached. We will refund the Canvas Tote Bag in full to her original payment method within 5–7 working days and she does not need to post it back.
+TASK: Draft a reply to her.
+CONSTRAINTS: Under 120 words. Apologise once, state the refund amount (S$24.90 less her share of the 10% coupon = S$22.41) and timing, thank her for the photo, no discount bribes, sign off as Harbour & Co Customer Care. Use British spelling. Prices in S$ including 9% GST. Do not invent facts, reviews, awards or sustainability claims.
+FORMAT: Plain text, ready to paste.
+```
 
-14. On the General tab choose the Discount type and amount. Percentage discount takes a share of the qualifying items; Fixed cart discount takes a flat sum off the whole cart; Fixed product discount takes a set amount off each qualifying item. Set an expiry date and tick 'Allow free shipping' if appropriate.
+✓ Expected: A short, warm reply with the exact refund figure. Edit anything that over-promises.
 
-   ```bash
-   Discount type: Percentage discount   ·   Amount: 10
-   ```
+5. Refund the tote and restock it — WooCommerce > Orders > the order > Refund
 
-15. On the Usage restriction tab set a Minimum spend and any product or category limits. On the Usage limits tab set 'Usage limit per coupon' and 'Usage limit per user' so the promotion cannot be abused. Publish the coupon.
+Enter quantity 1 against the Canvas Tote Bag, tick 'Restock refunded items', give the reason, and click Refund manually.
 
-   ```bash
-   Minimum spend: 50   ·   Usage limit per user: 1
-   ```
+```text
+Refund quantity: 1 × Canvas Tote Bag · Restock refunded items ✓ · Reason: strap stitching loose
+```
 
-16. Test the promotion: open the store in a private window, add products to the cart, and apply your coupon code at the cart or checkout. Confirm the discount is deducted and complete the checkout.
+✓ Expected: A red refund line, and an order note 'Item #… stock increased from 59 to 60'.
 
-   ```bash
-   Apply coupon:  WELCOME10
-   ```
+6. Send your approved reply — Order notes (right sidebar)
 
-17. Return to WooCommerce > Orders, open the new order and confirm the coupon is recorded against it. Check Marketing > Coupons to see the usage count has incremented.
+Paste your edited reply, choose Note to customer, and click Add. WooCommerce emails it and keeps it on the order record.
 
-**Test it**
+```text
+Add note → Note to customer → Add
+```
 
-You have moved an order to Completed, created an order manually, refunded an item with stock restored, and redeemed a coupon at checkout that shows on the resulting order.
+7. Enter a phone order by hand — WooCommerce > Orders > Add order
 
-> **Note:** A standalone copy of this lab is in labs/lab-06-*.md so you can repeat it after the course. Your WooCommerce project stays available to you.
+A walk-in customer phoned: one Linen Summer Shirt for local pickup. Add the customer, the product and the Local pickup shipping line, then Create.
 
----
+✓ Expected: A new Pending payment order you can email to the customer for payment.
+
+8. Triage the rest of the inbox with AI — Same ChatGPT chat
+
+Attach data/order-issues.csv and paste the prompt.
+
+```text
+ROLE: You are a WooCommerce store manager.
+CONTEXT: The attached CSV lists five customer issues.
+TASK: For each, give the order status to set, the WooCommerce action (refund, restock, edit order, coupon, note) and a one-line customer reply.
+FORMAT: A table: issue · status · action · reply.
+```
+
+✓ Expected: A triage table you can act on — check each action is possible in WooCommerce.
+
+**Prompt Playbook — step → prompt → step → prompt**
+
+- Step 1 · YOU · Create the WELCOME10 coupon
+- Step 2 · YOU · Place the test order
+- Step 3 · YOU · Move the order through its statuses
+- Step 4 · AI PROMPT · Draft the reply with AI
+- Step 5 · YOU · Refund the tote and restock it
+- Step 6 · YOU · Send your approved reply
+- Step 7 · YOU · Enter a phone order by hand
+- Step 8 · AI PROMPT · Triage the rest of the inbox with AI
+
+![The order screen after Lab 5: coupon, restocked refund and the note to the customer.](assets/screenshots/harbour-order-refund.png)
+
+*The order screen after Lab 5: coupon, restocked refund and the note to the customer.*
+
+**Checkpoint**
+
+The order shows WELCOME10, a refund for the tote, a stock-increase order note, and your note to the customer.
+
+- ☐ WELCOME10 exists with minimum spend S$50 and one use per customer
+- ☐ The test order used WELCOME10 and reached Completed
+- ☐ The tote is refunded and its stock went back up
+- ☐ The order carries your note to the customer
+- ☐ A manual order exists for the phone customer
+
+**Troubleshooting**
+
+| Symptom | Fix |
+|---|---|
+| 'The minimum spend for this coupon is S$50.00' | The cart must reach S$50 before the discount — add the tote. |
+| Refund button is missing | Refunds are available once the order is Processing or Completed. |
+| Stock did not go back up | 'Restock refunded items' was not ticked — adjust stock in the product's Inventory tab. |
+
+**Stretch challenge**
+
+Ask ChatGPT for a polite 'back in stock soon' message, then set the Classic Denim Jacket stock to 0 and check how the product page reports it.
+
+> **Note:** PP Task 5: ONE screenshot of the order's edit page (WooCommerce > Orders) showing the coupon, the refund and the order notes.
 
 
-## Topic 05 — Manage WooCommerce Performance  (LO6 · A2, K6, K7 · Day 1 PM)
+## Topic 06 — Manage WooCommerce Performance  (LU5 · LO6 · A2, K6, K7)
 
-Sales reports · Customer & stock reports · Dashboard widgets · eCommerce metrics · Google Analytics
+Reports & Analytics · Customer & stock reports · Dashboard widgets · eCommerce metrics · Google Analytics
 
 **Key concepts**
 
@@ -788,130 +1215,390 @@ Decide which metrics you would use to judge whether the store is succeeding, and
 - Which three metrics would you put in front of the business owner every week?
 - What makes a metric useful — is it actionable, comparable, and tied to a decision?
 - What does a rising refund rate or a falling repeat-customer rate actually tell you?
-- Which report or tool produces each metric — WooCommerce Reports or Google Analytics?
+- Which report or tool produces each metric — WooCommerce Analytics or Google Analytics?
 
 **What to produce**
 
 A shortlist of performance metrics with the criteria used to select them and their data source.
 
-> **Note:** Write your answer down as you go. The same reasoning is what the Oral Questioning asks you to demonstrate for K6 and K7.
+> **Note:** Write your answer down. The same reasoning is what the Oral Questioning asks you to show for K6 and K7.
 
 
-### Lab 7 — Measure Store Performance with Reports and Analytics
+## Topic 07 — SEO in the Age of AI Search  (LU5 · LO6 · A2, K6, K7 (with A4, A6 for on-page content))
 
-Objective: Develop and review metrics to measure the performance of the store (A2, K6, K7).
+How search works · SEO, AEO & GEO · E-E-A-T · AI for SEO · On-page SEO · Digital marketing with GenAI
 
-Goal: Turn the store's activity into evidence. You read the Orders, Customers, Stock and Taxes reports, arrange the dashboard widgets a manager would want, install the Google Analytics integration, and select the handful of metrics you would actually use to judge whether the store is succeeding.
+**Key concepts**
 
-**What you'll build**
-
-A reviewed set of store reports, a configured dashboard, and a defined list of performance metrics   (Tools: WooCommerce > Reports · Analytics · Dashboard widgets · Screen Options · Google Analytics plugin.)
-
-![WooCommerce — Lab 7: Measure Store Performance with Reports and Analytics](courseware/assets/woo-reports.png)
-
-*WooCommerce — Lab 7: Measure Store Performance with Reports and Analytics*
-
-**Why the business cares**
-
-Metrics are only useful if they change a decision. Choosing which few to track — and knowing what each one would tell you — is what separates a measured store from a busy one.
-
-**Step-by-step**
-
-1. Go to WooCommerce > Reports. The reports are grouped into four tabs: Orders, Customers, Stock and Taxes.
-
-   ```bash
-   WooCommerce > Reports
-   ```
-
-2. On the Orders tab open 'Sales by date'. Switch between Year, Last month, This month and Last 7 days, and note gross sales, net sales, orders placed and items purchased. Use the Custom range to pick your own dates.
-
-   ```bash
-   Orders > Sales by date > Last 7 days
-   ```
-
-3. Open 'Sales by product'. Search for one of your products to see its sales volume, then review the Top sellers, Top freebies and Top earners lists on the right — these tell you what to promote and what to stock. After the day's test orders, the Classic Cotton T-Shirt should appear among your top sellers.
-
-   ```bash
-   Sales by product > Search:  Classic Cotton T-Shirt
-   ```
-
-4. Open 'Sales by category' and 'Coupons by date'. Coupon reports show which promotions were actually redeemed and how much discount they cost you — the direct measure of a campaign's uptake.
-5. Go to the Customers tab. 'Customers vs. Guests' compares registered purchasers against one-off guest checkouts; the Customer list shows who your buyers are. A high guest ratio suggests account creation is a barrier.
-6. Go to the Stock tab and review Low in stock, Out of stock and Most stocked. Out-of-stock items on a live storefront are lost revenue and a content issue you should be resolving proactively.
-
-   ```bash
-   Stock > Low in stock
-   ```
-
-7. If your store has WooCommerce Analytics (bundled in current versions), open Analytics > Overview. It offers the same data with more flexible filtering, comparison against a previous period, and downloadable CSVs.
-
-   ```bash
-   Analytics > Overview
-   ```
-
-8. Go to the WordPress Dashboard. WooCommerce adds a Status widget summarising the store. Click Screen Options at the top right to show or hide widgets and set the number of columns.
-
-   ```bash
-   Dashboard > Screen Options
-   ```
-
-9. Drag the widgets to arrange the dashboard so the information a shop manager needs is visible without scrolling. This is a small but real content-management decision about what matters most.
-10. Install the analytics integration: go to Plugins > Add New, search for 'WooCommerce Google Analytics Integration', then Install and Activate it.
-
-   ```bash
-   Plugins > Add New > WooCommerce Google Analytics Integration
-   ```
-
-11. Configure it under WooCommerce > Settings > Integration > Google Analytics. Enter your Google Analytics measurement ID and enable the eCommerce tracking options you need, then save.
-
-   ```bash
-   Measurement ID:  G-XXXXXXXXXX
-   ```
-
-12. Review the free plugins WooCommerce recommends for extending measurement and marketing: WooCommerce Admin for richer reporting, Mailchimp for WooCommerce for email campaigns, and Facebook for WooCommerce for social channels.
-13. Define your metric set. Write down the metrics you would report weekly and, for each, the criteria that justify it: is it actionable, comparable over time, and tied to a decision? Draw from sales, conversion rate, website traffic, revenue by traffic source, email click-through rate, organic acquisition, social engagement, customer retention, repeat customer rate, refund and return rate, and email subscription rate.
-14. For each chosen metric, record where it comes from — WooCommerce Reports, WooCommerce Analytics, or Google Analytics — and what value would prompt you to act. A metric with no threshold and no owner will not change anything.
-
-**Test it**
-
-You can produce a sales figure for a chosen period, name your top-selling product, identify any low-stock items, and present a short list of performance metrics with their source and the criteria used to select them.
-
-> **Note:** A standalone copy of this lab is in labs/lab-07-*.md so you can repeat it after the course. Your WooCommerce project stays available to you.
-
----
+- How search works — Crawl, index, rank and serve — and what a modern results page looks like.
+- SEO, AEO and GEO — Rich snippets, featured snippets and AI Overviews, and how the three disciplines connect.
+- E-E-A-T — Experience, Expertise, Authoritativeness and Trustworthiness.
+- AI tools for SEO — Write prompts around objective, keywords, intent, structure and on-page needs.
+- Titles, descriptions and URLs — The on-page elements that shape how a page appears in search.
+- Campaigns that measure themselves — Social posts and newsletters carry a coupon and UTM tags, so Analytics shows which channel sold.
 
 
-## Putting It Together — Running a Store End to End
+### Key Concepts for Lab 6
 
-By the end of the day you should be able to carry one product through the whole arc of the course. This is the reasoning the assessment is built around:
-
-1. Set up and govern the store: install WooCommerce, apply a theme, set the currency and tax treatment, and decide who may publish what. You did this in Lab 1. (A1, K1)
-2. Create and curate the content: add a product with a description, images, category and tags, then build a variable product whose variations carry their own price and stock. Labs 2 and 3. (A6, K2, K4)
-3. Maintain the catalogue at scale: link up-sells and cross-sells, and import or update products in bulk from a CSV file. Lab 4. (A4, K2, K4)
-4. Make it purchasable: recommend and configure the payment methods and shipping zones that give your customers the best experience, then prove it with a test checkout. Lab 5. (A3, K3)
-5. Resolve the day-to-day issues: move an order through its statuses, refund an item and restock it, and run a coupon promotion that applies correctly at checkout. Lab 6. (A5, K5)
-6. Measure whether it works: read the sales, customer and stock reports, connect analytics, and choose the metrics you would actually report — with the criteria that justify each one. Lab 7. (A2, K6, K7)
-
-> **Note:** If you can work through these six steps for your own store, you are ready for both the Oral Questioning and the Practical Performance.
+- One primary keyword per page; meta title ≈ 60 characters (AIOSEO: 600 pixels), meta description ≈ 155.
+- AI cannot see live search volumes — treat its estimates as guesses and decide yourself.
+- Alt text and an XML sitemap help crawlers find and understand the store.
 
 
-## Troubleshooting the Labs
+### Lab 6 — Get Found — AI Writes the SEO, You Approve It
 
-- A setting will not take effect — you almost certainly did not click Save changes. WooCommerce settings screens never save automatically.
-- The product does not appear in the shop — check that it is Published (not a draft), that its Catalog visibility is 'Shop and search', and that it has a price. A product with no price cannot be purchased.
-- A variation cannot be selected on the front end — every variation needs its own Regular price. Variations left without a price are hidden from the dropdown.
-- The attribute does not generate variations — you must tick 'Used for variations' on the Attributes tab and click Save attributes before opening the Variations tab.
-- No shipping option appears at checkout — confirm the customer's address falls inside a shipping zone that has at least one shipping method added to it.
-- Free shipping never shows — check the 'Free shipping requires…' condition and that the cart total actually exceeds the minimum order amount you set.
-- The coupon is rejected — confirm coupons are enabled under Settings > General, that the code matches exactly, and that the cart meets any minimum spend or product restriction.
-- The CSV import fails or creates duplicates — check the column mapping screen before running the importer, and tick 'Update existing products' when you intend to update rather than create.
-- Reports look empty — the built-in reports only count orders in a paid status, so place and complete a test order first.
+Phase 2 · 9 minutes · LO6 · A2, K6 (with A4, A6) · folder labs/lab-06-ai-seo/
+
+Keywords from ChatGPT, meta titles under 60 characters, descriptions under 155, alt text on every image.
+
+Objective: Maintain web content that search engines and AI answers can find, and set the search metrics you will track (A4, A6, K2).
+
+**The business scenario**
+
+The store works, but nobody can find it. 'Linen shirt singapore' should land on Harbour & Co, not a marketplace. You ask ChatGPT for buyer keywords, map one keyword to each page, write meta titles and descriptions in All in One SEO, fill the alt text, and check the sitemap Google will crawl.
+
+**You will deliver**
+
+- A keyword map: one primary keyword per page, from AI research checked by you
+- Meta title (≤ 60 characters) and meta description (≤ 155 characters) on the home page and three products
+- Alt text on every product image
+- The XML sitemap live at /sitemap.xml
+
+**Who does what**
+
+- AI does — ChatGPT researches buyer keywords and writes titles, descriptions and alt text to the character limits.
+- You decide — You choose the keyword for each page and approve the wording — AI cannot see your rankings.
+
+**Plugins and themes**
+
+- All in One SEO (AIOSEO) — Plugins > Add Plugin > search 'All in One SEO' > Install Now > Activate
+
+**Lab files**
+
+| File | What it is |
+|---|---|
+| data/brand-brief.txt | Brand brief |
+| data/keyword-seeds.txt | Market, pages to rank, seed terms |
+| data/keyword-map-template.csv | Fill in: page · primary keyword · title · description |
+| data/seo-meta-reference.csv | Reference answer for all 12 products |
+| data/product-catalogue.csv | Every product with its short description — context for the prompts |
+
+**Step by step**
+
+1. Install All in One SEO — Plugins > Add Plugin
+
+Search for All in One SEO, Install Now, Activate. When its setup wizard opens, click 'Go back to the Dashboard' — the defaults are fine.
+
+✓ Expected: An All in One SEO menu appears, and an 'AIOSEO Settings' panel appears under each product.
+
+2. Research buyer keywords — ChatGPT (chatgpt.com) — a new chat
+
+Attach data/keyword-seeds.txt and data/brand-brief.txt, then paste the prompt.
+
+```text
+ROLE: You are an SEO strategist for Singapore fashion retailers.
+CONTEXT: Keyword seeds and the brand brief are attached. Pages to rank: Home, Resort Linen Camp Shirt, Linen Wide-Leg Trousers, Classic Cotton T-Shirt.
+TASK: Suggest 12 buyer-intent keywords and assign ONE primary keyword to each page so no two pages compete.
+CONSTRAINTS: Singapore searchers, English. Prefer specific, high-relevance, lower-competition phrases. Mark each as transactional or commercial. Do not include competitor brand names. You cannot see live search volumes — say so and rate volume as an estimate only.
+FORMAT: Table 1: keyword · intent · estimated volume (low/med/high) · why. Table 2: page · primary keyword.
+```
+
+✓ Expected: A keyword table and a page map. Copy the map into data/keyword-map-template.csv.
+
+3. Write the meta titles and descriptions — Same ChatGPT chat
+
+```text
+TASK: For each page in your map, write a meta title and a meta description.
+CONSTRAINTS: Title ≤ 60 characters, primary keyword first, then '| Harbour & Co'. Description ≤ 155 characters, includes the keyword naturally, states one concrete fact (fabric, price or delivery) and ends with a reason to click. Count the characters and show the count. Use British spelling. Prices in S$ including 9% GST. Do not invent facts, reviews, awards or sustainability claims.
+FORMAT: Table: page · meta title · chars · meta description · chars.
+```
+
+✓ Expected: Every title ≤ 60 and description ≤ 155 — check the counts yourself.
+
+4. Apply them to the products — Products > edit product > AIOSEO Settings (below the editor)
+
+Open the Resort Linen Camp Shirt. On the Appearance tab, under Search Appearance, replace the Product Title and Meta Description with yours. On the Optimization tab enter the Focus Keyphrase. Update. Repeat for the trousers and the T-shirt. (AIOSEO also has an AI Copilot tab — compare its suggestion with ChatGPT's.)
+
+```text
+Appearance > Product Title: Resort Linen Camp Shirt, Palm Print | Harbour & Co
+Appearance > Meta Description: Relaxed camp-collar shirt in 150 gsm European linen …
+Optimization > Focus Keyphrase: linen camp shirt singapore
+```
+
+✓ Expected: The SERP Preview shows your title and description; counters read under 600 pixels and under 160 characters.
+
+5. Set the home page meta — All in One SEO > Search Appearance > Global Settings
+
+Set the Home Page Title and Meta Description from your table. Save Changes.
+
+6. Write alt text for every image — Same ChatGPT chat, then Media > Library
+
+In Media > Library open each image and paste its Alternative Text.
+
+```text
+TASK: Write alt text for each Harbour & Co product image: what the image shows, colour, product name.
+CONSTRAINTS: ≤ 125 characters, no 'image of', no keyword stuffing.
+FORMAT: Table: SKU · alt text.
+```
+
+✓ Expected: Every product image has alt text.
+
+7. Check the sitemap — All in One SEO > Sitemaps
+
+Confirm 'Enable Sitemap' is on, then click Open Sitemap. Products, pages and product categories should be listed.
+
+```text
+https://YOUR-SITE/sitemap.xml
+```
+
+**Prompt Playbook — step → prompt → step → prompt**
+
+- Step 1 · YOU · Install All in One SEO
+- Step 2 · AI PROMPT · Research buyer keywords
+- Step 3 · AI PROMPT · Write the meta titles and descriptions
+- Step 4 · YOU · Apply them to the products
+- Step 5 · YOU · Set the home page meta
+- Step 6 · AI PROMPT · Write alt text for every image
+- Step 7 · YOU · Check the sitemap
+
+![AIOSEO Settings after Lab 6: SERP Preview, Product Title and Meta Description.](assets/screenshots/harbour-aioseo.png)
+
+*AIOSEO Settings after Lab 6: SERP Preview, Product Title and Meta Description.*
+
+**Checkpoint**
+
+The AIOSEO snippet preview for the Resort Linen Camp Shirt shows a keyword-led title under 60 characters and a description under 155.
+
+- ☐ AIOSEO is active
+- ☐ Home page and three products carry keyword-led titles ≤ 60 characters and descriptions ≤ 155
+- ☐ Each of the four pages targets a different primary keyword
+- ☐ Every product image has alt text
+- ☐ /sitemap.xml lists products and pages
+
+**Troubleshooting**
+
+| Symptom | Fix |
+|---|---|
+| No AIOSEO Settings panel on the product | Open Screen Options at the top of the editor and tick AIOSEO Settings. |
+| The snippet preview shows the old title | Click Update, then reload — the preview reads the saved value. |
+| ChatGPT's counts are wrong | Trust AIOSEO's counters: the title must stay under 600 pixels (about 60 characters), the description under 160 characters. |
+
+**Stretch challenge**
+
+Ask ChatGPT for an FAQ block for the Resort Linen Camp Shirt (AEO) and add it to the long description.
+
+> **Note:** PP Task 6: ONE screenshot of the product's AIOSEO Settings > Appearance tab showing the SERP Preview, the Product Title and the Meta Description with their counters.
+
+
+### Key Concepts for Lab 7
+
+- Each channel needs its own format: Instagram caption + image, Facebook post, newsletter subject + preheader.
+- UTM tags (source, medium, campaign) plus a campaign coupon attribute each sale to a channel.
+- A useful metric is actionable, comparable over time, attributable and tied to a decision.
+
+
+### Lab 7 — Launch the Resort Linen Drop — Social, Newsletter, Results
+
+Phase 3 · 9 minutes · LO6 · A2, K6, K7 (with A5, A6) · folder labs/lab-07-ai-digital-marketing/
+
+AI writes the posts and the newsletter; RESORT15 and UTM tags prove which one sold.
+
+Objective: Develop and review the metrics that measure whether the store and its campaign are performing (A2, K6, K7).
+
+**The business scenario**
+
+The Resort Linen Drop goes live today. Rachel wants an Instagram post, a Facebook post and a newsletter — and proof of what worked. You create the RESORT15 coupon, ask ChatGPT for the posts, the post image and the newsletter, tag every link, place a test order through the Instagram link, and read the results.
+
+**You will deliver**
+
+- RESORT15: 15% off the four Resort Linen pieces, 14 days, one use per customer
+- An Instagram post and a Facebook post (caption, hashtags, image) drafted by AI and approved by you
+- A MailPoet newsletter with UTM-tagged links
+- A test order through the Instagram link showing its source in the order
+- A one-page results review: three metrics, what they mean, what to change
+
+**Who does what**
+
+- AI does — ChatGPT writes the captions, generates the post image, drafts the newsletter and analyses week-1 results.
+- You decide — You approve every word before it is public and decide what to change from the numbers.
+
+**Plugins and themes**
+
+- MailPoet — Plugins > Add Plugin > search 'MailPoet' > Install Now > Activate
+- WooCommerce Analytics — Built in — Analytics > Coupons / Orders
+
+**Lab files**
+
+| File | What it is |
+|---|---|
+| data/brand-brief.txt | Brand brief |
+| data/campaign-brief.txt | Offer, channels, hashtag, UTM links and KPIs |
+| data/campaign-week1.csv | Mock week-1 results for the AI review |
+| templates/social-post-mockup.html | Open in a browser: load your image, paste your caption, screenshot the post |
+| templates/newsletter-resort-linen.html | Reference newsletter |
+| templates/social-posts-reference.txt | Reference captions |
+| assets/images/social-resort-linen-1080.jpg | Starter post image (1080 × 1080) |
+| assets/images/newsletter-header.jpg | Newsletter header image |
+
+**Step by step**
+
+1. Create the RESORT15 coupon — Marketing > Coupons > Add coupon
+
+Limit it to the four Resort Linen products and give it a 14-day expiry.
+
+```text
+Code: RESORT15 · Percentage discount · 15 · Coupon expiry date: today + 14 days
+Usage restriction > Products: Resort Linen Camp Shirt, Linen Wide-Leg Trousers, Rattan Crossbody Bag, Linen Summer Shirt
+Usage limits: Usage limit per user 1
+```
+
+2. Write the social posts — ChatGPT (chatgpt.com) — a new chat
+
+Attach data/brand-brief.txt and data/campaign-brief.txt, then paste the prompt.
+
+```text
+ROLE: You are Harbour & Co's social media lead.
+CONTEXT: Brand brief and campaign brief attached.
+TASK: Write (1) an Instagram feed caption, (2) a 3-frame Instagram story script, and (3) a Facebook page post for the Resort Linen Drop.
+CONSTRAINTS: Lead with the product, not the discount. Mention RESORT15 and the 14-day window once. Instagram ≤ 150 words with 5 hashtags including #HarbourResortLinen; Facebook ≤ 90 words with the tracked link from the brief. Use British spelling. Prices in S$ including 9% GST. Do not invent facts, reviews, awards or sustainability claims. No urgency tricks such as 'only 2 left'.
+FORMAT: Three headed sections.
+```
+
+✓ Expected: Three on-brand drafts. Compare with templates/social-posts-reference.txt.
+
+3. Generate the post image — Same ChatGPT chat
+
+```text
+TASK: Create a square 1080 × 1080 Instagram image for the Resort Linen Drop.
+CONSTRAINTS: Flat lay on sand linen: a sand linen camp-collar shirt with a sea-glass palm print, wide-leg linen trousers and a round rattan bag. Soft daylight. Leave the top third empty for text. Add the words 'Resort Linen' in a clean sans-serif, Harbour Navy #1B2A41. No other text, no people, no logos.
+```
+
+✓ Expected: A square image with clear space. If slow, use assets/images/social-resort-linen-1080.jpg.
+
+4. Mock up the post for approval — templates/social-post-mockup.html (browser)
+
+Open the mock-up, load your image, paste the Instagram caption. This is what Rachel approves — and what you screenshot for the assessment.
+
+✓ Expected: An Instagram-style post preview with your image, caption and hashtags.
+
+5. Draft the newsletter in MailPoet — MailPoet > Emails > Create > Newsletter
+
+Ask ChatGPT for the copy, pick a simple template, paste the copy and add the header image. Every button links to the newsletter-tagged URL. Use Preview to view it in the browser — do not send to a real list.
+
+```text
+Button link: https://YOUR-SITE/product-category/apparel/?utm_source=newsletter&utm_medium=email&utm_campaign=resort-linen
+```
+
+```text
+TASK: Write a launch newsletter for the Resort Linen Drop: subject line (≤ 45 characters), preheader (≤ 90), a 3-sentence opening, the four products with one line each, the RESORT15 offer and a button 'Shop Resort Linen'.
+CONSTRAINTS: Use British spelling. Prices in S$ including 9% GST. Do not invent facts, reviews, awards or sustainability claims.
+FORMAT: Subject, preheader, then the body as plain text with [BUTTON] markers.
+```
+
+6. Place a test order through the Instagram link — Private browser window
+
+Open the Instagram-tagged link, add the Resort Linen Camp Shirt, apply RESORT15 and check out.
+
+```text
+https://YOUR-SITE/product-category/apparel/?utm_source=instagram&utm_medium=social&utm_campaign=resort-linen
+```
+
+✓ Expected: RESORT15 takes 15% off the shirt only; the order's Order attribution panel shows Source: instagram.
+
+7. Read the campaign numbers — Analytics > Coupons · Analytics > Orders
+
+Set the date range to today. Note orders, net sales and discount for RESORT15. Open the order and check its attribution.
+
+✓ Expected: RESORT15 listed with 1 order and its discounted amount.
+
+8. Ask AI to evaluate week 1 — Same ChatGPT chat
+
+Attach data/campaign-week1.csv and paste the prompt.
+
+```text
+ROLE: You are an eCommerce performance analyst.
+CONTEXT: The attached CSV is week 1 of the Resort Linen Drop by channel: sessions, orders, revenue, RESORT15 uses, refunds, newsletter opens and clicks.
+TASK: Pick the THREE metrics that best show whether the campaign works. For each, apply four criteria — actionable, comparable over time, attributable to a channel, tied to a decision — and say what the number tells us. Then recommend two changes for week 2.
+CONSTRAINTS: Use only numbers in the file; show your calculations (conversion rate = orders ÷ sessions).
+FORMAT: Table: metric · value · criteria met · meaning. Then two recommendations.
+```
+
+✓ Expected: A metric review you can defend — check every number against the CSV.
+
+**Prompt Playbook — step → prompt → step → prompt**
+
+- Step 1 · YOU · Create the RESORT15 coupon
+- Step 2 · AI PROMPT · Write the social posts
+- Step 3 · AI PROMPT · Generate the post image
+- Step 4 · YOU · Mock up the post for approval
+- Step 5 · AI PROMPT · Draft the newsletter in MailPoet
+- Step 6 · YOU · Place a test order through the Instagram link
+- Step 7 · YOU · Read the campaign numbers
+- Step 8 · AI PROMPT · Ask AI to evaluate week 1
+
+![Analytics > Coupons after Lab 7: the campaign coupon with its orders.](assets/screenshots/harbour-analytics-coupons.png)
+
+*Analytics > Coupons after Lab 7: the campaign coupon with its orders.*
+
+**Checkpoint**
+
+Analytics > Coupons shows RESORT15 with your test order, and that order's Order attribution says Source: instagram.
+
+- ☐ RESORT15 applies to the four Resort Linen pieces only
+- ☐ Social posts and newsletter were drafted by AI and approved by you
+- ☐ Every campaign link carries utm_source, utm_medium and utm_campaign
+- ☐ The test order shows RESORT15 and Source: instagram
+- ☐ You can name three metrics and the criteria that make each worth tracking
+
+**Troubleshooting**
+
+| Symptom | Fix |
+|---|---|
+| RESORT15 'is not applicable to selected products' | Add a Resort Linen product to the cart — the coupon is product-restricted. |
+| Analytics shows nothing | Analytics refreshes on a schedule. In the Data status box (top right) click Update now, then reload the report. |
+| Order attribution says 'Direct' | Open the tagged link in a NEW private window before adding to cart; the source is captured on arrival. |
+| MailPoet asks to activate a sending service | You do not need to send — design and use Preview > View in browser. |
+
+**Stretch challenge**
+
+Ask ChatGPT to turn the week-1 review into a 5-slide summary for Rachel, with one chart idea per slide.
+
+> **Note:** PP Task 7: ONE screenshot of your social media post (published, scheduled, or in templates/social-post-mockup.html). PP Task 8: ONE screenshot of Analytics > Coupons (or Analytics > Orders) for the current period showing your campaign coupon and its order.
+
+
+## Putting It Together — One Store, End to End
+
+- Lab 1 — Launch Harbour & Co — WooCommerce Plus an AI-Designed Homepage: Your site's front page shows the Harbour & Co homepage, prices display in S$, and Users lists Daniel Koh as Shop manager.
+- Lab 2 — Shoot and Write a Product with AI: The product page shows your AI photo, the short description beside it, S$24.90 sale price and the Apparel > Shirts category.
+- Lab 3 — Let AI Build the New-Season Catalogue: All Products lists 11 products, the polo shows S$39.90 – S$41.90, and Apparel has Shirts, Bottoms and Outerwear under it.
+- Lab 4 — AI Drafts the Policies, You Switch On Payments and Shipping: Checkout shows three delivery options, two payment methods, and links to the Privacy Policy and Terms.
+- Lab 5 — Run a Day of Orders — Refund, Restock, Reply with AI: The order shows WELCOME10, a refund for the tote, a stock-increase order note, and your note to the customer.
+- Lab 6 — Get Found — AI Writes the SEO, You Approve It: The AIOSEO snippet preview for the Resort Linen Camp Shirt shows a keyword-led title under 60 characters and a description under 155.
+- Lab 7 — Launch the Resort Linen Drop — Social, Newsletter, Results: Analytics > Coupons shows RESORT15 with your test order, and that order's Order attribution says Source: instagram.
+
+> **Note:** If you can repeat these seven checkpoints on your own store, you are ready for the Practical Performance and the Oral Questioning.
+
+
+## Rebuild the Store at Home
+
+The course repository has a docker/ folder that builds the finished Harbour & Co store on your own computer with the same plugins and data:
+
+```text
+cd docker
+docker compose up -d
+bash setup.sh
+open http://localhost:8088   (admin: /wp-admin)
+```
 
 
 ## Glossary
 
+- **AEO (Answer Engine Optimization)** — Structuring content so search engines can lift a direct answer into a featured snippet.
+- **AI Overview** — Google's AI-written summary at the top of results, citing a handful of sources.
+- **Alt text** — The text alternative for an image, read by screen readers and used by image search.
 - **Attribute** — A characteristic of a product such as Size or Colour. Global attributes power layered navigation and are required to create variations.
 - **Backorder** — Allowing a product to be ordered when its stock has reached zero, to be fulfilled later.
+- **Block pattern** — A reusable, pre-designed group of WordPress blocks — the toolkit adds five for Harbour & Co.
 - **Catalog visibility** — Where a product appears — shop and search, shop only, search only, or hidden.
 - **Category** — A hierarchical grouping of products. Every product must belong to at least one; unassigned products fall into 'Uncategorized'.
 - **Checkout** — The page where the customer supplies their details, chooses shipping and payment, and places the order.
@@ -920,11 +1607,19 @@ By the end of the day you should be able to carry one product through the whole 
 - **Cross-sell** — A complementary product promoted on the cart page, based on what the customer is already buying.
 - **CSV importer / exporter** — The built-in tool for creating or updating many products at once from a comma-separated file.
 - **Downloadable product** — A product delivered as a file after purchase, with an optional download limit and expiry.
+- **E-E-A-T** — Experience, Expertise, Authoritativeness and Trustworthiness — Google's quality framework.
 - **Gateway** — A payment service such as Stripe, PayPal or Square that processes the customer's payment.
+- **GEO (Generative Engine Optimization)** — Earning citations and mentions inside AI-generated answers.
 - **Grouped product** — A collection of related simple products that are purchased individually.
+- **GST** — Singapore's Goods and Services Tax — 9% since 1 January 2024.
+- **Meta description** — The ~155-character summary search engines may show under the page title.
+- **Meta title** — The page's clickable headline in search results — about 60 characters.
+- **Order attribution** — WooCommerce's record of where an order came from (UTM source, medium, campaign).
 - **Order status** — The stage an order has reached — pending payment, processing, completed, on hold, cancelled, refunded or failed.
+- **PDPA** — Singapore's Personal Data Protection Act 2012 — the basis of the store's privacy policy.
 - **Permalink / slug** — The URL-friendly version of a name, used in the address of a product, category or tag.
 - **Product Data panel** — The metabox on the product edit screen holding the General, Inventory, Shipping, Linked Products and Attributes tabs.
+- **Prompt** — The instruction you give an AI model: role, context, task, constraints and output format.
 - **Related products** — Products shown automatically because they share categories or tags with the current product.
 - **Restock** — Returning refunded items to inventory so the stock figure stays accurate.
 - **Shipping class** — A grouping of products that share a shipping cost — for example bulky or fragile items.
@@ -936,8 +1631,10 @@ By the end of the day you should be able to carry one product through the whole 
 - **Tag** — A flat, non-hierarchical label used to relate products across categories.
 - **Taxonomy** — A way of grouping content. WooCommerce adds product categories, tags and attributes to WordPress.
 - **Up-sell** — A higher-value or better-quality product recommended on the product page instead of the current item.
+- **UTM tags** — utm_source, utm_medium and utm_campaign added to a link so analytics can attribute a visit or sale.
 - **Variable product** — A product with variations, each of which may carry its own SKU, price, stock level and image.
 - **Variation** — One purchasable combination of a variable product's attributes, for example Size = Medium, Colour = Black.
 - **Virtual product** — A product that requires no shipping, such as a service.
 - **Widget** — A block of content placed in a theme's widget area — product lists, filters, categories, cart or search.
 - **WooCommerce Blocks** — Gutenberg blocks that display products by category, tag, attribute, rating or sales inside any post or page.
+- **WordPress AI Connectors** — Settings > Connectors (WordPress 7.0+): one place to store AI provider keys for plugins.

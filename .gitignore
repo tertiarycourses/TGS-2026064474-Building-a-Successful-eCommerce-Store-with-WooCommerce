@@ -25,3 +25,22 @@ __pycache__/
 
 # Distribution archives (rebuildable — never pushed to GitHub)
 *.zip
+
+# Facilitator Guide + Assessment Plan embed the answer keys and rubric:
+# trainer-only (Google Drive + TMS), never GitHub
+**/FG_*
+**/FG-*
+**/Assessment_Plan_*
+**/AP-*
+
+# Build caches (regenerated)
+build/art_cache/
+build/icons/
+build/build_pp.py
+
+# Course application pack: CP, validation forms, trainer résumés (personal data) — Drive only
+course_application/
+# Trainer-merged master deck (24 MB); its content is extracted to build/master_map.json + assets/deck/
+build/source/
+build/slide_map.json
+.playwright-mcp/

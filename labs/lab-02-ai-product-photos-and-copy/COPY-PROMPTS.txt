@@ -1,0 +1,21 @@
+LAB 2 — Shoot and Write a Product with AI
+AI for eCommerce (TGS-2026064474) · paste each prompt into ChatGPT
+========================================================================
+
+Before the first prompt: attach data/brand-brief.txt (paperclip icon in ChatGPT).
+
+[PROMPT 1] Step 1 — Generate the product photo
+------------------------------------------------------------------------
+ROLE: You are a fashion product photographer.
+CONTEXT: Harbour & Co (brand brief attached) sells the Classic Cotton T-Shirt (spec attached): a white, relaxed-fit 180 gsm combed-cotton tee.
+TASK: Create ONE square (1:1) product photo for the online store.
+CONSTRAINTS: Flat lay, viewed from directly above, on a warm sand (#EFE6D8) linen background. Soft daylight from the left, gentle shadow, no harsh flash. The tee is neatly folded at the sleeves. No people, no text, no logos, no props except one small sprig of green leaves in a corner.
+FORMAT: Generate the image.
+
+[PROMPT 2] Step 2 — Write the descriptions from the facts
+------------------------------------------------------------------------
+ROLE: You are Harbour & Co's copywriter.
+CONTEXT: Use ONLY the facts in the attached product spec and the voice rules in the brand brief.
+TASK: Write (a) a product SHORT description of at most 30 words, and (b) a LONG description that follows this structure: a 2-sentence hook; 'Fabric & fit'; 'Size guide' as a small table S–XL with chest width in cm from the spec; 'Care'.
+CONSTRAINTS: Use British spelling. Prices in S$ including 9% GST. Do not invent facts, reviews, awards or sustainability claims. No claims about cooling, sweat or sustainability.
+FORMAT: Two headed sections: SHORT DESCRIPTION and LONG DESCRIPTION (Markdown).
