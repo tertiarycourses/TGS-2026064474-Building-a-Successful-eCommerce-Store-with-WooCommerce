@@ -227,7 +227,10 @@ for i, tp in enumerate(C.TOPICS):
     text(s, 1.35, y + 0.02, 4.6, 0.54, tp["title"], 14.5, WHITE if dk else INK, bold=True, font=SERIF, anchor="m", minpt=11)
     text(s, 6.0, y + 0.02, 5.4, 0.54, tp["subtitle"], 11, SOFT if dk else MUTED, anchor="m", minpt=8.5)
     text(s, 11.45, y + 0.02, 1.2, 0.54, tp["lu"], 11, ACC, bold=True, align="r", anchor="m", autofit=False)
-_sched = [(f"{a}–{b}", (t.split(":")[0] if t.startswith("Topic") else t.split(";")[0])[:110], lu or "—") for a, b, m, k, t, lu in C.SCHEDULE[1]]
+def _short(t):   # session label for the slide: topic name, or the activity up to its first ';' — never cut mid-word
+    if t.startswith("Topic") and ":" in t: return t.split(":")[0]
+    return t.split(";")[0].split(" — ")[0] if t.startswith("Practical") or t.startswith("Oral") else t.split(";")[0]
+_sched = [(f"{a}–{b}", _short(t), lu or "—") for a, b, m, k, t, lu in C.SCHEDULE[1]]
 _lunch = next(i for i, r in enumerate(C.SCHEDULE[1]) if r[3] == "lunch")
 table(D, "Schedule · Day 1 · morning", "Lesson Plan — Day 1 (9:30am – 12:30pm)", ["Time", "Session", "LU"], _sched[:_lunch + 1], colw=[1.9, 9.3, 0.9], size=12)
 table(D, "Schedule · Day 1 · afternoon", "Lesson Plan — Day 1 (1:30pm – 6:30pm)", ["Time", "Session", "LU"], _sched[_lunch + 1:], colw=[1.9, 9.3, 0.9], size=11.5,
