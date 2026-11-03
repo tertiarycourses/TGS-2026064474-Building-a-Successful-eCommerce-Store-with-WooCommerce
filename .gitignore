@@ -44,3 +44,4 @@ course_application/
 build/source/
 build/slide_map.json
 .playwright-mcp/
+**/pushed_links.json
