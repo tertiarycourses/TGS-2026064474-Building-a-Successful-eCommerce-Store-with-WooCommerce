@@ -4,7 +4,8 @@
 Cambria headings, Calibri body, white shadowed cards with icon circles.
 
 Content
-  * Teaching slides come from the trainer-merged master (build/source/AI for eCommerce - Merged.pptx),
+  * Five topics, one per Course Proposal learning unit, each split into the CP's numbered sub-topics
+    (kicker "Topic 2.5 · …"); the Generative-AI sub-topics sit beside them. Teaching slides come from the trainer-merged master (build/source/AI for eCommerce - Merged.pptx),
     read through master_map.json (extract_master.py) — titles, tiles, captions and screenshots
     are carried over and re-rendered in the new design.
   * Admin, schedule, labs, credentials and assessment slides are generated from course_data.py and
@@ -29,6 +30,29 @@ MARK = {}
 def mark(k): MARK[k] = D.n + 1
 LAB = {L["num"]: L for L in LABS}
 PHASE = {n: t for n, t, _, _ in C.PHASES}
+
+# ------------------------------------------------------------------ topic / sub-topic structure (Course Proposal)
+# Topic N = CP learning unit N. Every kicker that starts "Topic …" is rewritten to the current sub-topic
+# ("Topic 2.5 · …"), so each teaching slide shows which CP sub-topic it delivers. Lab and discussion kickers keep the topic.
+CUR = [None]
+_hdr = K.header
+def header(D_, s, kicker, title, sub=None):
+    if CUR[0] and re.match(r"Topic \d", kicker) and not re.search(r"Lab \d+ · Phase|Discussion", kicker):
+        kicker = re.sub(r"^Topic \d+(\.\d+)?", f"Topic {CUR[0]}", kicker)
+    return _hdr(D_, s, kicker, title, sub)
+K.header = header
+def topic(n):
+    tp = C.TOPICS[n - 1]; CUR[0] = None; mark(f"t{n}")
+    section(D, f"Topic {n} · {tp['lu']} · {tp['elo']}", tp["title"], [s["title"] for s in tp["subtopics"]],
+            sub=tp["pitch"], nums=[s["n"] for s in tp["subtopics"]])
+def sub(n):
+    t = int(n.split(".")[0]); first = C.TOPICS[t - 1]["subtopics"][0]["n"] == n
+    CUR[0] = n; MARK[f"s{n}"] = MARK[f"t{t}"] if first else D.n + 1
+def discussion(i):
+    d = C.DISCUSSIONS[i]; mark(f"d{d['topic']}")
+    cards(D, f"Topic {d['topic']} · Discussion · {d['mins']} min", d["title"],
+          [(f"Question {j + 1}", q, "chat") for j, q in enumerate(d["prompts"])], cols=2, sub=d["brief"], dark=True,
+          tipt="Produce: " + d["output"])
 
 # ------------------------------------------------------------------ master helpers
 NUM = re.compile(r"^(\d{1,2}|0\d|▶|AI|WC|SEO|✓|[A-Z]{2}|p\?)$")
@@ -212,29 +236,33 @@ table(D, "What this course develops", "TSC Abilities — Assessed by the Practic
       [(c, t) for c, t in C.ABILITIES], colw=[1.2, 10.9], size=14)
 table(D, "What this course develops", "TSC Knowledge — Assessed by Oral Questioning", ["Code", "Knowledge"],
       [(c, t) for c, t in C.KNOWLEDGE], colw=[1.2, 10.9], size=14)
-cards(D, "What you'll achieve", "Learning Outcomes", [
-    (lo.split(":")[0] + " · " + ["Set up and monitor", "Edit and curate", "Maintain content", "Payments & shipping", "Manage issues", "Manage performance"][i],
-     lo.split(": ", 1)[1], ["shield", "pen", "layers", "truck", "alert", "chart"][i]) for i, lo in enumerate(C.LEARNING_OUTCOMES)], cols=3, desc_pt=13)
-table(D, "Approved Course Proposal", "Learning Units, Topics and Labs", ["LU", "Learning unit", "Topics", "Labs", "TSC"],
-      [(u["lu"], u["title"], ", ".join(f"T{t}" for t in u["topics"]), ", ".join(f"Lab {l}" for l in u["labs"]), ", ".join(u["codes"])) for u in C.LUS] +
-      [("Assess", "Practical Performance 75 min + Oral Questioning 15 min", "—", "PP tasks 1–8", "A1–A6 · K1–K7")],
-      colw=[0.9, 4.4, 1.6, 2.2, 3.0], size=13, sub="Each LU: 60 min classroom + 18 min hands-on, per the approved Course Proposal.")
-s = D.new(); header(D, s, "Seven topics · one day · seven labs", "Course Outline")
+cards(D, "What you'll achieve · Course Proposal ELOs", "Learning Outcomes", [
+    (lo.split(":")[0] + " · " + C.LO_SHORT[i], lo.split(": ", 1)[1], ["shield", "pen", "layers", "truck", "alert", "chart"][i])
+    for i, lo in enumerate(C.LEARNING_OUTCOMES)], cols=3, desc_pt=13, sub="Terminal Learning Outcome — " + C.TLO)
+table(D, "Approved Course Proposal", "Learning Units, Topics and Labs", ["LU", "Topic = learning unit", "ELO", "Labs", "TSC"],
+      [(u["lu"], f"Topic {u['topics'][0]} · {u['title']}", u["elo"], ", ".join(f"Lab {l}" for l in u["labs"]), ", ".join(u["codes"])) for u in C.LUS] +
+      [("Assess", "Practical Performance 75 min + Oral Questioning 15 min", "All", "PP tasks 1–8", "A1–A6 · K1–K7")],
+      colw=[0.9, 5.2, 1.6, 1.6, 2.8], size=13, sub="Each LU: 60 min classroom + 18 min hands-on, per the approved Course Proposal.")
+s = D.new(); header(D, s, "Five topics · five learning units · seven labs", "Course Outline")
+_hs = [0.72, 1.34, 0.64, 0.72, 0.9]; y = 1.7
 for i, tp in enumerate(C.TOPICS):
-    y = 1.9 + i * 0.68; dk = tp["num"] in (1, 7)
-    card(s, 0.6, y, 12.1, 0.58, fill=CHAR if dk else WHITE)
-    circle(s, 0.72, y + 0.07, 0.44, ACC); text(s, 0.72, y + 0.07, 0.44, 0.44, str(tp["num"]), 14, WHITE, bold=True, font=SERIF, align="c", anchor="m", autofit=False)
-    text(s, 1.35, y + 0.02, 4.6, 0.54, tp["title"], 14.5, WHITE if dk else INK, bold=True, font=SERIF, anchor="m", minpt=11)
-    text(s, 6.0, y + 0.02, 5.4, 0.54, tp["subtitle"], 11, SOFT if dk else MUTED, anchor="m", minpt=8.5)
-    text(s, 11.45, y + 0.02, 1.2, 0.54, tp["lu"], 11, ACC, bold=True, align="r", anchor="m", autofit=False)
+    h = _hs[i]; dk = i % 2 == 1
+    card(s, 0.6, y, 12.1, h, fill=CHAR if dk else WHITE)
+    circle(s, 0.75, y + (h - 0.48) / 2, 0.48, ACC)
+    text(s, 0.75, y + (h - 0.48) / 2, 0.48, 0.48, str(tp["num"]), 15, WHITE, bold=True, font=SERIF, align="c", anchor="m", autofit=False)
+    text(s, 1.4, y + h / 2 - 0.4, 3.9, 0.46, tp["title"], 13.5, WHITE if dk else INK, bold=True, font=SERIF, anchor="m", minpt=10.5)
+    text(s, 1.4, y + h / 2 + 0.06, 3.9, 0.3, f"{tp['lu']} · {tp['elo']} · {tp['codes']}", 10, ACC, bold=True, autofit=False)
+    text(s, 5.25, y + 0.05, 7.3, h - 0.1, "   ".join(f"{st['n']}\u00a0{st['title']}" + ("\u00a0✦" if not st["cp"] else "") for st in tp["subtopics"]),
+         10.5, SOFT if dk else MUTED, anchor="m", minpt=8.5)
+    y += h + 0.1
+text(s, 0.6, 6.55, 12.1, 0.3, "Sub-topics are the Course Proposal topic list, in order.  ✦ = Generative-AI sub-topic added by this course.", 10.5, MUTED, autofit=False)
 def _short(t):   # session label for the slide: topic name, or the activity up to its first ';' — never cut mid-word
     if t.startswith("Topic") and ":" in t: return t.split(":")[0]
     return t.split(";")[0].split(" — ")[0] if t.startswith("Practical") or t.startswith("Oral") else t.split(";")[0]
 _sched = [(f"{a}–{b}", _short(t), lu or "—") for a, b, m, k, t, lu in C.SCHEDULE[1]]
 _lunch = next(i for i, r in enumerate(C.SCHEDULE[1]) if r[3] == "lunch")
 table(D, "Schedule · Day 1 · morning", "Lesson Plan — Day 1 (9:30am – 12:30pm)", ["Time", "Session", "LU"], _sched[:_lunch + 1], colw=[1.9, 9.3, 0.9], size=12)
-table(D, "Schedule · Day 1 · afternoon", "Lesson Plan — Day 1 (1:30pm – 6:30pm)", ["Time", "Session", "LU"], _sched[_lunch + 1:], colw=[1.9, 9.3, 0.9], size=11.5,
-      tipt="Each LU: 60 min classroom + 18 min hands-on. Assessment: PP 75 min + OQ 15 min.")
+table(D, "Schedule · Day 1 · afternoon", "Lesson Plan — Day 1 (1:30pm – 6:30pm)", ["Time", "Session", "LU"], _sched[_lunch + 1:], colw=[1.9, 9.3, 0.9], size=11.5)
 s = D.new(dark=True); header(D, s, "The course scenario", "Meet Harbour & Co", "A Singapore fashion label — the store every lab builds. All data is synthetic.")
 for i, (ic, t, d) in enumerate([("shirt", "City wear for the tropics", "Linen shirts, polos, tees, skirts, trousers, bags — breathable for 32°C, sharp at 20°C."),
                                 ("store", "Studio at 71 Ayer Rajah Crescent", "Founder Rachel Lim sells in person. Today she sells online."),
@@ -297,11 +325,10 @@ ASSESS_FLOW = [("clipboard", "TRAQOM", "Scan the TRAQOM QR code on the LMS and c
                ("send", "Submit & sign", "Upload your PP document to the LMS; sign the Assessment Summary Record.")]
 flow(D, "On assessment day", "Assessment Flow", ASSESS_FLOW, sub="Follow these five steps in order.")
 
-# ====================================================================== SECTION 1 — Topic 1 AI
-mark("t1")
-section(D, "Section 1 · Topic 1", "AI for WordPress and WooCommerce", ["Choosing an AI tool", "Model tiers", "Effective prompts", "WordPress AI Connectors", "AI features in the editor"],
-        sub="The AI toolkit you use in every lab.")
-M_cards(29)
+# ====================================================================== TOPIC 1 — LU1 Overview of WooCommerce CMS
+topic(1)
+sub("1.1")
+M_cards(29, title="Key Concepts — Generative AI Tools")
 tb = [[c.replace("Most seamless if", "Easiest if") for c in r] for r in MM[30]["tables"][0]]
 table(D, "Topic 1 · Choosing a tool", "ChatGPT, Gemini or Claude?", tb[0], tb[1:], colw=[1.8, 3.4, 3.4, 3.5], size=10.5)
 cards(D, "Topic 1 · Choosing a tool", "Which Tool for Which Job", [
@@ -349,17 +376,14 @@ cards(D, "Topic 1 · Your AI co-worker", "The Brand Brief Goes Into Every Prompt
     ("You are the editor", "AI drafts; you check every fact against the spec before it goes live.", "eyecheck")], cols=4,
     tipt="The single rule of this course: AI writes the first draft, a human approves anything public.")
 
-# ====================================================================== SECTION 2 — WooCommerce
-mark("t2")
-section(D, "Section 2 · Topics 2–6", "WooCommerce", ["Store setup", "Products", "Payments & shipping", "Sales", "Performance"])
-section(D, "Topic 2", "Overview of WooCommerce CMS", ["What WooCommerce is", "Installing it", "Setup wizard", "Themes & widgets", "Settings, currency & tax"])
+sub("1.2")
 M_image(44, caption="WooCommerce is an open-source, fully customisable eCommerce platform built on WordPress.")
 M_cards(45, cols=3)
-M_cards(46)
+M_cards(46, title="Key Concepts — Setting Up WooCommerce")
 M_image(47); M_image(48)
 M_cards(49, cols=3, title="Start with WooCommerce in Six Steps")
 M_cards(50)
-flow(D, "Topic 2 · Install", "Install WooCommerce on WordPress — Step by Step", [
+flow(D, "Topic 1 · Install", "Install WooCommerce on WordPress — Step by Step", [
     ("login", "Log in", "Your demo site /wp-admin with your training login."),
     ("search", "Find the plugin", "Plugins > Add Plugin > search 'WooCommerce' — author Automattic."),
     ("download", "Install & activate", "Install Now, then Activate. The setup wizard opens."),
@@ -368,7 +392,7 @@ flow(D, "Topic 2 · Install", "Install WooCommerce on WordPress — Step by Step
     sub=f"Verified on WordPress {C.STACK['wordpress']} with WooCommerce {C.STACK['woocommerce']}.",
     tipt="On 'Get a boost with our free features' click Skip this step — Harbour & Co adds its own plugins.")
 M_image(51, caption="Plugins > Add Plugin > search 'WooCommerce' by Automattic > Install Now > Activate.")
-table(D, "Topic 2 · Install", "The Setup Wizard, Screen by Screen — for Harbour & Co", ["Screen", "What it asks", "Harbour & Co answer"],
+table(D, "Topic 1 · Install", "The Setup Wizard, Screen by Screen — for Harbour & Co", ["Screen", "What it asks", "Harbour & Co answer"],
       [("Welcome to Woo!", "Set up my store / Skip guided setup", "Set up my store"),
        ("Which one of these best describes you?", "Just starting · Already selling · Setting up for a client", "I'm already selling (in person, at the studio)"),
        ("Tell us a bit about your store", "Store name · Industry · Location · Email", "Harbour & Co · Clothing and accessories · Singapore"),
@@ -376,181 +400,208 @@ table(D, "Topic 2 · Install", "The Setup Wizard, Screen by Screen — for Harbo
        ("WooCommerce > Home", "Task list: products, payments, shipping, tax, appearance", "Continue in Settings (Lab 1, steps 4–5)")],
       colw=[3.2, 4.6, 4.3], size=12.5)
 M_image(52); M_image(53)
-M_cards(54, title=None)
+M_cards(54)
+
+sub("1.3")
 M_image(55); M_image(56)
 M_cards(57)
 M_cards(58)
 for n in (59, 60, 61, 62): M_image(n)
 M_cards(63)
+cards(D, "Topic 1 · WordPress templates with AI", "Three Ways AI Output Becomes a WordPress Page", [
+    ("Custom HTML block", "Paste the AI's HTML + CSS into one block. Fast, exact, but edited as code.", "code"),
+    ("Block patterns", "Reusable designed sections — the toolkit adds Hero, Collections, New arrivals, Trust bar, Policy links.", "layout"),
+    ("Paste Markdown", "Paste AI Markdown into the editor: # headings and lists turn into real blocks.", "pen")], cols=3,
+    tipt="Lab 1 uses the first two: the AI-written homepage in a Custom HTML block, plus the live New arrivals pattern.")
+image(D, "Topic 1 · What you'll build", "The Harbour & Co Homepage — AI-Designed, Live on WooCommerce", os.path.join(SHOT, "harbour-home.png"),
+      caption="Built in the docker test store from the Lab 1 template and the toolkit plugin — your version will differ.")
+
+sub("1.4")
 M_image(64)
 M_cards(65)
 for n in (66, 67, 68): M_image(n)
 M_cards(69)
-table(D, "Topic 2 · Harbour & Co settings", "Singapore Dollars and 9% GST — the Settings That Matter", ["Setting", "Where", "Harbour & Co value", "Why"],
+table(D, "Topic 1 · Harbour & Co settings", "Singapore Dollars and 9% GST — the Settings That Matter", ["Setting", "Where", "Harbour & Co value", "Why"],
       [("Currency", "Settings > General", "Singapore dollar — shown as S$ by the toolkit", "WooCommerce's SGD symbol is a plain $"),
        ("Default customer location", "Settings > General", "Shop country/region", "Unknown visitors otherwise see prices without GST"),
        ("Prices entered with tax", "Settings > Tax", "Yes — inclusive", "Every product price already contains GST"),
        ("Standard rate", "Tax > Standard rates", "SG · 9% · GST", "Singapore GST rate since 1 Jan 2024"),
        ("Shipping cost", "Shipping > zone > Flat rate", "4.59, taxable", "Shipping costs are entered excluding tax: 4.59 + 9% = S$5.00")],
       colw=[2.4, 2.6, 3.4, 3.7], size=12, tipt="Every row here was checked on a live WooCommerce 11 store before it went on this slide.")
-cards(D, "Topic 2 · WordPress templates with AI", "Three Ways AI Output Becomes a WordPress Page", [
-    ("Custom HTML block", "Paste the AI's HTML + CSS into one block. Fast, exact, but edited as code.", "code"),
-    ("Block patterns", "Reusable designed sections — the toolkit adds Hero, Collections, New arrivals, Trust bar, Policy links.", "layout"),
-    ("Paste Markdown", "Paste AI Markdown into the editor: # headings and lists turn into real blocks.", "pen")], cols=3,
-    tipt="Lab 1 uses the first two: the AI-written homepage in a Custom HTML block, plus the live New arrivals pattern.")
-image(D, "Topic 2 · What you'll build", "The Harbour & Co Homepage — AI-Designed, Live on WooCommerce", os.path.join(SHOT, "harbour-home.png"),
-      caption="Built in the docker test store from the Lab 1 template and the toolkit plugin — your version will differ.")
 lab_block(LAB[1], shots=[(crop(73), "What the Settings Look Like", "Store address, Singapore dollar currency and the GST standard rate; Daniel Koh as Shop manager.")])
-b = body(74)
-cards(D, "Topic 2 · Discussion · 15 min", "Discussion — Content Management Policies for Your Store",
-      [(f"Question {i + 1}", q, "chat") for i, q in enumerate(C.DISCUSSIONS[0]["prompts"])], cols=2, sub=C.DISCUSSIONS[0]["brief"], dark=True,
-      tipt="Produce: " + C.DISCUSSIONS[0]["output"])
+discussion(0)
 
-# ---------------- Topic 3
-mark("t3")
-section(D, "Topic 3", "Manage Products on WooCommerce Store", ["Product types", "AI product photos & copy", "Variations", "Categories, tags & attributes", "Up-sells & CSV import"])
+# ====================================================================== TOPIC 2 — LU2 Manage Products on WooCommerce Store
+topic(2)
+sub("2.1")
 M_cards(76)
 M_cards(77)
-for n in (78, 79, 80, 81, 82): M_image(n)
+for n in (78, 79, 80): M_image(n)
 M_cards(83)
-cards(D, "Topic 3 · AI product content", "Prompt the Photo, Then Fact-Check the Copy", [
+M_image(86); M_image(87)
+sub("2.2")
+M_image(82)
+cards(D, "Topic 2 · AI product content", "Prompt the Photo, Then Fact-Check the Copy", [
     ("Photo prompt", "Square 1:1 · flat lay from above · sand linen background · soft daylight · no text, no logos, no people.", "camera"),
     ("Copy prompt", "Only facts from the spec sheet · short ≤ 30 words · long: hook, Fabric & fit, Size guide, Care.", "pen"),
     ("Fact-check", "Delete 'cooling', 'eco-friendly', 'luxurious' — anything the spec cannot prove.", "eyecheck"),
     ("Alt text", "Plain description for screen readers and image search: colour + product + setting.", "image")], cols=4,
     tipt="A product shoot costs time and money; an AI flat lay takes a minute. The facts still come from you.")
 lab_block(LAB[2], shots=[(os.path.join(SHOT, "harbour-product.png"), "What Done Looks Like", "Product photo, short description, S$ price, stock and the Apparel > Shirts breadcrumb.")])
-mark("t3b")
-for n in (86, 87, 88): M_image(n)
+sub("2.3")
 M_cards(89, cols=3, title="Creating a Variable Product")
+sub("2.4")
+rows(D, "Topic 2 · Shipping classes", "Shipping Classes: Charge More for the Bulky Box", [
+    ("gear", "Create the class", "WooCommerce > Settings > Shipping > Classes, e.g. 'Bulky' or 'Fragile'."),
+    ("shirt", "Assign it to a product", "Product data > Shipping > Shipping class."),
+    ("truck", "Price it in the zone", "Flat rate > Shipping class costs: an amount per class, charged per class or for the most expensive class per order."),
+    ("tag", "Harbour & Co needs none", "Every piece ships at one S$5.00 flat rate. A homeware store shipping lamps and rugs would.")],
+    sub="Products that cost the same to ship share a class; the flat rate prices each class.", dark=False)
+sub("2.5")
+M_image(81)
 M_cards(92)
-for n in (93, 94, 95, 96): M_image(n)
-compare(D, "Topic 3 · Raising order value", "Up-Sells, Cross-Sells and Related Products",
+for n in (93, 94, 95): M_image(n)
+sub("2.6")
+M_image(88)
+sub("2.7")
+M_image(96)
+compare(D, "Topic 2 · Raising order value", "Up-Sells, Cross-Sells and Related Products",
         ("Up-sells & cross-sells — you choose", "trend", ["Up-sells: on the PRODUCT page, recommended INSTEAD of this item, usually higher value",
                                                          "Cross-sells: in the CART, complementary to what's being bought",
                                                          "Harbour & Co: T-shirt up-sells the polo; cross-sells the cap and tote"]),
         ("Related products — automatic", "link", ["Shown on the PRODUCT page", "Chosen AUTOMATICALLY from shared categories or tags",
                                                  "You influence them by how you categorise and tag"]))
 for n in (98, 99, 100): M_image(n)
+sub("2.8")
 M_cards(101)
-for n in (102, 103, 104, 105, 106, 107): M_image(n)
-cards(D, "Topic 3 · AI catalogue", "From WhatsApp Notes to an Import-Ready CSV", [
+M_image(102); M_image(103)
+cards(D, "Topic 2 · AI catalogue", "From WhatsApp Notes to an Import-Ready CSV", [
     ("Give the exact headers", "Type, SKU, Name, Published, Short description, Regular price, Sale price, Categories, Tags, In stock?, Stock, Weight (kg).", "list"),
     ("Spell out the rules", "Categories with ' > ' · weight in kg · no S$ sign · quote fields with commas.", "gear"),
     ("Check before import", "SKU, price, sale price and stock against the notes — the importer will not.", "eyecheck"),
     ("First import: create", "Leave 'Update existing products' unticked — that option skips SKUs not yet in the store.", "download")], cols=4)
+sub("2.9")
+for n in (104, 105, 106): M_image(n)
+sub("2.10")
+M_image(107)
 lab_block(LAB[3], shots=[(os.path.join(SHOT, "harbour-products-admin.png"), "What Done Looks Like", "CSV-imported products, the polo's S$39.90 – S$41.90 range, and Apparel > Shirts / Bottoms / Outerwear."),
-                         (os.path.join(SHOT, "harbour-shop.png"), "The Catalogue on the Storefront", "Twelve products with starter images — replace them with your AI photos.")])
+                         (os.path.join(SHOT, "harbour-shop.png"), "The Catalogue on the Storefront", "The catalogue with starter images — replace them with your AI photos.")])
 
-# ---------------- Topic 4
-mark("t4")
-section(D, "Topic 4", "Manage Payments and Shipping", ["Store policies", "Payment methods", "Gateways", "Shipping zones", "Flat rate, free & pickup"])
+# ====================================================================== TOPIC 3 — LU3 Manage Payments and Shipping
+topic(3)
+sub("3.1")
 M_cards(111)
 M_image(112)
 M_cards(113)
-for n in (114, 115, 116): M_image(n)
+for n in (114, 115): M_image(n)
+sub("3.2")
+M_image(116)
 M_cards(117, cols=3, title="How Shipping Is Structured")
 M_cards(118)
 for n in (119, 120, 121): M_image(n)
-cards(D, "Topic 4 · Store policies", "Four Pages Customers Read Before They Pay", [
+sub("3.3")
+cards(D, "Topic 3 · Store policies", "Four Pages Customers Read Before They Pay", [
     ("Privacy Policy", "Singapore PDPA 2012: what you collect, why, who it goes to, retention, access & correction, DPO contact.", "lock"),
     ("Returns & Refunds", "Days, condition, sale items, faulty items, refund timing.", "loop"),
     ("Shipping & Delivery", "Where, cost, free threshold, days, pickup hours.", "truck"),
     ("Payment Methods", "PayNow / bank transfer, pay at pickup, cards — and what happens to unpaid orders.", "wallet")], cols=4,
     tipt="AI drafts are not legal advice. Every number must match the checkout, and the owner signs off.")
 lab_block(LAB[4], shots=[(os.path.join(SHOT, "harbour-checkout.png"), "What Done Looks Like", "Flat rate S$5.00, studio pickup, PayNow or bank transfer, and the Terms / Privacy notice at checkout.")])
-cards(D, "Topic 4 · Discussion · 15 min", C.DISCUSSIONS[1]["title"],
-      [(f"Question {i + 1}", q, "chat") for i, q in enumerate(C.DISCUSSIONS[1]["prompts"])], cols=2, sub=C.DISCUSSIONS[1]["brief"], dark=True,
-      tipt="Produce: " + C.DISCUSSIONS[1]["output"])
+discussion(1)
 
-# ---------------- Topic 5
-mark("t5")
-section(D, "Topic 5", "Manage Sales on WooCommerce Store", ["Orders & statuses", "Editing orders", "Refunds & restocking", "Coupons", "AI customer replies"])
+# ====================================================================== TOPIC 4 — LU4 Manage Sales on WooCommerce Store
+topic(4)
+sub("4.1")
 M_cards(126)
 M_image(127)
 M_cards(128, cols=4)
 for n in (129, 130, 131, 132): M_image(n)
 M_cards(133)
-for n in (134, 135, 136, 137, 138): M_image(n)
+M_image(134)
+sub("4.2")
+M_image(135); M_image(136)
+sub("4.3")
+M_image(137); M_image(138)
 M_cards(139)
-cards(D, "Topic 5 · AI customer care", "AI Drafts the Reply. You Check the Number and Press Send.", [
+sub("4.4")
+cards(D, "Topic 4 · AI customer care", "AI Drafts the Reply. You Check the Number and Press Send.", [
     ("Give it the facts", "The order, the complaint, the decision you have already made.", "file"),
     ("Constrain the tone", "Apologise once, exact refund figure, timing, no bribes, under 120 words.", "chat"),
     ("Check the maths", "Tote S$24.90 less its share of WELCOME10 = S$22.41 — WooCommerce shows the same.", "coins"),
     ("Send from the order", "Order notes → Note to customer: emailed and kept on the record.", "send")], cols=4)
 lab_block(LAB[5], shots=[(os.path.join(SHOT, "harbour-order-refund.png"), "What Done Looks Like", "WELCOME10 applied, the tote refunded with restock, and the note to the customer on the order.")])
 
-# ---------------- Topic 6
-mark("t6")
-section(D, "Topic 6", "Manage WooCommerce Performance", ["Reports & Analytics", "Customer & stock reports", "Dashboard widgets", "eCommerce metrics", "Google Analytics"])
+# ====================================================================== TOPIC 5 — LU5 Manage WooCommerce Performance
+topic(5)
+sub("5.1")
 M_cards(143)
-for n in (144, 145, 146, 147, 148): M_image(n)
+for n in (144, 145, 146, 147): M_image(n)
 M_cards(149)
 M_cards(150)
-for n in (151, 152, 153, 154, 155, 156): M_image(n)
-cards(D, "Topic 6 · Discussion · 15 min", C.DISCUSSIONS[2]["title"],
-      [(f"Question {i + 1}", q, "chat") for i, q in enumerate(C.DISCUSSIONS[2]["prompts"])], cols=2, sub=C.DISCUSSIONS[2]["brief"], dark=True,
-      tipt="Produce: " + C.DISCUSSIONS[2]["output"])
-
-# ====================================================================== SECTION 3 — SEO + marketing
-mark("t7")
-section(D, "Section 3 · Topic 7", "SEO in the Age of AI Search", ["How search works", "SEO, AEO & GEO", "E-E-A-T", "AI for SEO", "On-page SEO"],
-        sub="Then the payoff: a campaign that measures itself.")
-M_cards(162)
-image(D, "Topic 7 · Search landscape", "How a Search Engine Works", pic(163),
+sub("5.2")
+M_image(148)
+sub("5.3")
+M_image(153)
+for n in (151, 152, 154, 155, 156): M_image(n)
+discussion(2)
+sub("5.4")
+section(D, "Topic 5 · 5.4 · Phase 2 · Get found", "Search Performance: SEO in the Age of AI Search", ["How search works", "SEO, AEO & GEO", "E-E-A-T", "AI for SEO", "On-page SEO"],
+        sub="A store nobody finds sells nothing. AI writes the SEO; you approve it.")
+M_cards(162, title="Key Concepts — SEO in the Age of AI Search")
+image(D, "Topic 5 · Search landscape", "How a Search Engine Works", pic(163),
       side=[("network", "Crawling", "Discovering and scanning websites"), ("list", "Indexing", "Analysing and storing information"),
             ("trend", "Ranking", "Evaluating and ranking content"), ("send", "Serving", "Delivering results to users")])
 M_crop(164, title="Modern Search Engine Results Page")
-cards(D, "Topic 7 · Search landscape", "AI Overview, AI Mode and Position Zero", [
+cards(D, "Topic 5 · Search landscape", "AI Overview, AI Mode and Position Zero", [
     ("AI Overview", "An AI-composed answer at the top of results, citing only a handful of selected sources.", "sparkles"),
     ("AI Mode", "A fully conversational search experience that replaces the results list entirely.", "chat"),
     ("Position Zero", "Winning a citation inside AI Overviews is the new position zero — the highest-value placement on the page.", "target")], cols=3)
 M_cards(166)
-cards(D, "Topic 7 · Search landscape", "How SEO, AEO and GEO Interact", [
+cards(D, "Topic 5 · Search landscape", "How SEO, AEO and GEO Interact", [
     ("SEO", "Earns crawlability, indexation and authority: the raw material AI systems draw from.", "search"),
     ("AEO", "Structures content so machines can efficiently extract and display direct answers.", "list"),
     ("GEO", "Builds the reputation signals that make AI recommend you by name.", "sparkles")], cols=3,
     sub="The foundation discipline: it starts with SEO, and everything else builds on it.", tipt="One integrated effort. Three visibility outcomes.")
 b = body(168)
-image(D, "Topic 7 · Search landscape", "Beyond the Results Page — Rich Snippets", pic(168),
+image(D, "Topic 5 · Search landscape", "Beyond the Results Page — Rich Snippets", pic(168),
       side=[("star", "They stand out", "Some results look different and catch the eye more than the plain blue line."),
             ("layers", "More information", "Rich snippets take more space and show extra helpful details."),
             ("map", "Example", "Extra links, address and opening hours.")])
-compare(D, "Topic 7 · Search landscape", "AEO — Answer Engine Optimization",
+compare(D, "Topic 5 · Search landscape", "AEO — Answer Engine Optimization",
         ("Benefits", "thumbs", ["Massive visibility and more brand awareness", "Positions you as an authority on the subject",
                                 "Google shows the featured snippet above the #1 listing (Position #0)"]),
         ("Disadvantage", "alert", ["The question is answered directly on the results page", "No need to click the blue link — click-through falls",
                                    "Optimise anyway: answer clearly, in bullets, under clear headings, on content that already ranks"]),
         sub="New searches seek answers to problems — 'How to …?'", tipt="This strategy is called AEO — Answer Engine Optimization.")
-image(D, "Topic 7 · Search landscape", "GEO — Generative Engine Optimization", pic(170),
+image(D, "Topic 5 · Search landscape", "GEO — Generative Engine Optimization", pic(170),
       side=[("sparkles", "AI Overview", "Google's AI synthesises several web sources into one conversational answer at the top."),
             ("trend", "The impact", "Fewer clicks for everyone not cited — being one of the cited sources is what counts.")])
 M_crop(171, title="AI Overview vs AI Mode")
-image(D, "Topic 7 · Search landscape", "GEO — Adapting to AI Search", pic(172),
+image(D, "Topic 5 · Search landscape", "GEO — Adapting to AI Search", pic(172),
       side=[("book", "In-depth, helpful content", "Answer the whole question, not a keyword."),
             ("user", "First-hand experience", "Complex topics that need a unique perspective."),
             ("shield", "Strong E-E-A-T", "Show who wrote it and why they know.")],
       caption="Adapting means doubling down on SEO fundamentals — this is Generative Engine Optimization (GEO).")
-image(D, "Topic 7 · E-E-A-T", "Experience, Expertise, Authoritativeness, Trustworthiness", pic(173),
+image(D, "Topic 5 · E-E-A-T", "Experience, Expertise, Authoritativeness, Trustworthiness", pic(173),
       side=[("user", "Feature real people", "A visible author byline with a photo and a short bio on advice-driven content."),
             ("camera", "Show first-hand experience", "Original images, case studies and testimonials — not generic stock content.")],
       caption="E-E-A-T is the framework Google's human Search Quality Raters use to judge a site's quality and credibility.")
-compare(D, "Topic 7 · E-E-A-T", "Building Authoritativeness and Trustworthiness",
+compare(D, "Topic 5 · E-E-A-T", "Building Authoritativeness and Trustworthiness",
         ("Authoritativeness", "medal", ["Earn quality backlinks with unique, high-value content", "Highlight mentions: an 'As Seen On' section",
                                         "Consistent public profiles: LinkedIn, Google Business Profile, directories"]),
         ("Trustworthiness", "shield", ["Secure the site with HTTPS", "Make About Us, Contact and Policies easy to find (Lab 4)",
                                        "Show genuine Google reviews and testimonials"]))
-cards(D, "Topic 7 · AI for SEO", "Using AI Tools for SEO — Part 1", [
+cards(D, "Topic 5 · AI for SEO", "Using AI Tools for SEO — Part 1", [
     ("Define the OBJECTIVE", "Informational (posts) · Transactional (products, services) · Navigational (brand, location).\nExample: a landing page for linen shirts to rank for Harbour & Co in Singapore.", "target"),
     ("Specify TARGET KEYWORDS", "Short-tail buying keywords · search volume · high relevance, low competition.", "search"),
     ("Identify INTENT and AUDIENCE", "Consumers, B2B or SMEs — and the problem they are trying to solve.\nExample: busy office workers who commute in the heat.", "users")], cols=3,
     sub="Guide the model towards search intent, ranking factors and your business goals.")
-cards(D, "Topic 7 · AI for SEO", "Using AI Tools for SEO — Part 2", [
+cards(D, "Topic 5 · AI for SEO", "Using AI Tools for SEO — Part 2", [
     ("Define CONTENT TYPE and STRUCTURE", "Search engines favour structure.\nExample: 1,000 words with H1, H2, H3 headings and an FAQ.", "list"),
     ("Optimise ON-PAGE requirements", "Meta titles and descriptions, image alt text, URL and internal links.", "gear"),
     ("Include E-E-A-T factors", "Improves credibility and ranking potential.", "shield")], cols=3)
 b = body(177)
-s = D.new(); header(D, s, "Topic 7 · AI for SEO", "Using Gemini to Find Keywords")
+s = D.new(); header(D, s, "Topic 5 · AI for SEO", "Using Gemini to Find Keywords")
 card(s, 0.6, 1.9, 12.1, 1.1, fill=CODEBG)
 text(s, 0.85, 1.98, 11.6, 0.95, b[0]["t"].split("\n", 1)[-1], 12.5, "F1EDE4", font=MONO, cw=0.62)
 res = [x["t"].split("\n") for x in b[2:10]]
@@ -558,51 +609,51 @@ for i, r in enumerate(res):
     rr, cc = divmod(i, 2); x = 0.6 + cc * 6.1; y = 3.2 + rr * 0.86
     card(s, x, y, 5.95, 0.76); text(s, x + 0.2, y + 0.04, 5.6, 0.36, r[0], 13, INK, bold=True, font=SERIF, minpt=10)
     text(s, x + 0.2, y + 0.4, 5.6, 0.34, r[1] if len(r) > 1 else "", 11, MUTED, minpt=8.5)
-image(D, "Topic 7 · On-page SEO", "Page Title / Meta Title", pic(178),
+image(D, "Topic 5 · On-page SEO", "Page Title / Meta Title", pic(178),
       side=[("code", "The <title> tag", "Tells users and search engines what the page is about; sits in the <head>."),
             ("star", "The most important meta tag", "It is your tagline on the results page — unique for every page."),
             ("gauge", "Length", "Roughly 50–60 characters — AIOSEO measures it in pixels (600).")])
-cards(D, "Topic 7 · On-page SEO", "Meta Titles: Your First Impression Everywhere", [
+cards(D, "Topic 5 · On-page SEO", "Meta Titles: Your First Impression Everywhere", [
     ("Seen first", "The clickable headline in search results is also the first label AI systems read.", "eye"),
     ("Example", "Linen Summer Shirt Singapore | Harbour & Co — keyword first, brand second, under 60 characters.", "tag"),
     ("The rules", "Lead with the primary keyword · ~60 characters · every page unique.", "list")], cols=3)
 b = body(180)
-image(D, "Topic 7 · On-page SEO", "Example: Asking AI for a Page Title", pic(180),
+image(D, "Topic 5 · On-page SEO", "Example: Asking AI for a Page Title", pic(180),
       side=[("search", "Primary keyword", "'Hatha Yoga Classes' is the core service searched; 'Singapore' is essential for local SEO."),
             ("users", "User intent and appeal", "'Beginner Friendly & All Levels' answers 'Is Hatha yoga good for beginners?'"),
             ("gauge", "Length", "Kept close to the 60-character limit.")],
       caption="PROMPT  Please provide a keyworded SEO title for a Hatha yoga class and justify the result")
 M_image(181, caption="Check the counter: keep titles at roughly 50–60 characters.")
-image(D, "Topic 7 · On-page SEO", "Meta Description", pic(182),
+image(D, "Topic 5 · On-page SEO", "Meta Description", pic(182),
       side=[("file", "A summary of the page", "A sentence or two — Google may use it as the snippet."),
             ("code", "Where it lives", "Like <title>, inside the page's <head>."),
             ("gauge", "Length", "Roughly 155–160 characters.")])
-cards(D, "Topic 7 · On-page SEO", "Meta Descriptions: The Pitch Below the Title", [
+cards(D, "Topic 5 · On-page SEO", "Meta Descriptions: The Pitch Below the Title", [
     ("The format", "~155 characters. State the value, include the keyword naturally, end with a reason to act.", "pen"),
     ("Click-through, not ranking", "Not a ranking factor, but a click-through factor — it earns the click from a lower position.", "trend"),
     ("AI reads it too", "AI systems read descriptions when summarising what a page offers.", "sparkles")], cols=3)
-image(D, "Topic 7 · On-page SEO", "Example: Meta Description in All in One SEO", os.path.join(SHOT, "harbour-aioseo.png"),
+image(D, "Topic 5 · On-page SEO", "Example: Meta Description in All in One SEO", os.path.join(SHOT, "harbour-aioseo.png"),
       caption=f"AIOSEO {C.STACK['aioseo']} on the Harbour & Co test store: SERP Preview, Product Title (pixels) and Meta Description (characters).")
 M_image(185, caption="Each piece of content needs its own unique URL — the URL appears below the page title.")
 M_cards(186, cols=2)
 M_crop(187, caption="AI cannot crawl your site — use your SEO plugin's sitemap (AIOSEO: /sitemap.xml), then submit it in Search Console.")
 M_cards(188)
 M_image(189)
-cards(D, "Topic 7 · Lab 6 setup", "Keyword → Page → Meta → Alt Text", [
+cards(D, "Topic 5 · Lab 6 setup", "Keyword → Page → Meta → Alt Text", [
     ("One keyword per page", "Two pages chasing the same phrase compete with each other.", "target"),
     ("AI estimates, you decide", "ChatGPT cannot see live search volumes — treat its numbers as guesses.", "eyecheck"),
     ("Apply in AIOSEO", "Appearance tab: Product Title + Meta Description · Optimization tab: Focus Keyphrase.", "gear"),
     ("Alt text everywhere", "Describe colour, product and setting in ≤ 125 characters.", "image")], cols=4)
 lab_block(LAB[6], shots=[(os.path.join(SHOT, "harbour-aioseo.png"), "What Done Looks Like", "A keyword-led title and description in the SERP Preview, inside the length guides.")])
-mark("mkt")
-section(D, "Phase 3 · Digital marketing", "One Campaign, Three Channels, Measured", ["Social posts", "Newsletter", "Campaign coupon", "UTM links", "Analytics"],
+sub("5.5")
+section(D, "Topic 5 · 5.5 · Phase 3 · Get customers", "Campaigns That Measure Themselves", ["Social posts", "Newsletter", "Campaign coupon", "UTM links", "Analytics"],
         sub="The Resort Linen Drop: AI writes, you approve, the numbers decide.")
-cards(D, "Digital marketing with GenAI", "What Each Channel Needs from the AI", [
+cards(D, "Topic 5 · Digital marketing", "What Each Channel Needs from the AI", [
     ("Instagram", "Product first, ≤ 150 words, 5 hashtags incl. #HarbourResortLinen, a 1080 × 1080 image with clear space.", "camera"),
     ("Facebook", "≤ 90 words, the offer once, the tracked link.", "users"),
     ("Newsletter (MailPoet)", "Subject ≤ 45 characters, preheader ≤ 90, four products, one button.", "mail"),
     ("No tricks", "No fake scarcity, no invented reviews, no claims the brief cannot prove.", "shield")], cols=4)
-table(D, "Digital marketing with GenAI", "UTM Tags + a Coupon = Proof of What Sold", ["Piece", "Value", "Shows up in"],
+table(D, "Topic 5 · Digital marketing", "UTM Tags + a Coupon = Proof of What Sold", ["Piece", "Value", "Shows up in"],
       [("utm_source", "instagram · facebook · newsletter", "Order > Order attribution: Source"),
        ("utm_medium", "social · email", "Order attribution: medium"),
        ("utm_campaign", "resort-linen", "Order attribution: campaign"),
@@ -612,16 +663,17 @@ table(D, "Digital marketing with GenAI", "UTM Tags + a Coupon = Proof of What So
 lab_block(LAB[7], shots=[(os.path.join(SHOT, "harbour-social-post.png"), "The Post Rachel Approves", "templates/social-post-mockup.html — load your AI image, paste the caption, screenshot it."),
                          (os.path.join(SHOT, "harbour-analytics-coupons.png"), "Reading the Results", "Analytics > Coupons: RESORT15 and WELCOME10 with orders and amount discounted. Click Update now if empty.")])
 
+CUR[0] = None
 # ====================================================================== CLOSE
 mark("wrap")
 section(D, "Wrap-up", "Course Summary & Next Steps", ["What you achieved", "Practice exam", "Assessment", "Digital attendance"])
 cards(D, "Learning outcomes", "What You Achieved", [
-    ("LO1 · Set up and monitor", "Installed WooCommerce, set S$ and GST, applied a theme and an AI homepage, set roles.", "shield"),
-    ("LO2 · Edit and curate", "Published a product with an AI photo and fact-checked AI copy.", "pen"),
-    ("LO3 · Maintain content", "Imported an AI-built CSV, built variations and linked products.", "layers"),
-    ("LO4 · Payments & shipping", "Published AI-drafted policies and a checkout that keeps them.", "truck"),
-    ("LO5 · Manage issues", "Ran orders, a restocked refund and an AI-drafted customer reply.", "alert"),
-    ("LO6 · Manage performance", "Wrote the SEO, launched a tracked campaign and read the numbers.", "chart")], cols=3, desc_pt=13)
+    ("ELO1 · Set up and monitor", "Installed WooCommerce, set S$ and GST, applied a theme and an AI homepage, set roles.", "shield"),
+    ("ELO2a · Edit and curate", "Published a product with an AI photo and fact-checked AI copy.", "pen"),
+    ("ELO2b · Maintain content", "Imported an AI-built CSV, built variations and linked products.", "layers"),
+    ("ELO3 · Payments & shipping", "Published AI-drafted policies and a checkout that keeps them.", "truck"),
+    ("ELO4 · Manage issues", "Ran orders, a restocked refund and an AI-drafted customer reply.", "alert"),
+    ("ELO5 · Manage performance", "Wrote the SEO, launched a tracked campaign and read the numbers.", "chart")], cols=3, desc_pt=13)
 rows(D, "After today", "Your Next Steps", [
     ("store", "Keep building", "Rebuild the store at home with docker/ in the course repo — the same plugins and data."),
     ("rocket", "Launch one real product", "Price it with GST, shoot it with AI, take one real order."),

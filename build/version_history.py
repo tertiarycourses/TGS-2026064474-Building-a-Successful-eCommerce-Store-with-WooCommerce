@@ -13,7 +13,7 @@ PRIOR = [
  ("15.2", "28 September 2026", "Course retitled from 'Building a Successful eCommerce Store with WooCommerce' to 'AI for eCommerce' to "
   "match the current course listing. Topics, labs, schedule and assessment unchanged.", C.TRAINER),
 ]
-V16 = (C.VERSION.lstrip("v"), C.VERSION_DATE,
+V16 = ("16.0", "4 November 2026",
        "Major revision from the trainer-merged v16 master deck. Seven topics: Topic 1 AI for WordPress and WooCommerce (choosing ChatGPT, "
        "Gemini or Claude, model tiers, prompt structure, WordPress 7 AI Connectors and AI features) and Topic 7 SEO in the Age of AI Search "
        "(SEO, AEO, GEO, E-E-A-T, AI for SEO, on-page SEO) join the five WooCommerce topics. The seven labs are rebuilt as one Generative-AI "
@@ -26,4 +26,11 @@ V16 = (C.VERSION.lstrip("v"), C.VERSION_DATE,
        "in a docker sandbox (docker/). Deck redesigned in the 'Agentic AI Applications with Claude Code' house design. Schedule re-timed to the "
        "Course Proposal (each LU 60 min classroom + 18 min hands-on). Practical Performance updated to v16.1: eight screenshot tasks, one per lab "
        "outcome; Oral Questioning unchanged.", C.TRAINER)
-ROWS = PRIOR + [V16]
+V161 = (C.VERSION.lstrip("v"), C.VERSION_DATE,
+        "Topics restructured to the approved Course Proposal (CA-WSQ-2020-002216-v3): five topics, one per Learning Unit, titled as the CP "
+        "LUs, each with its CP ELO (ELO1, ELO2a/ELO2b, ELO3, ELO4, ELO5) and the CP topic list as numbered sub-topics (1.2–1.4, 2.1–2.10, "
+        "3.1–3.2, 4.1–4.3, 5.1–5.3). The Generative-AI content is kept as added sub-topics: 1.1 Generative AI Tools for WooCommerce, "
+        "3.3 Store Policies Drafted with AI, 4.4 Customer Replies Drafted with AI, 5.4 Search Performance (SEO in the Age of AI Search) "
+        "and 5.5 Campaign Performance. New sub-topic 2.4 Product Shipping Classes; teaching slides re-ordered into CP order. Learning "
+        "outcomes relabelled to the CP ELOs. Labs, schedule minutes and assessment unchanged.", C.TRAINER)
+ROWS = PRIOR + [V16, V161]

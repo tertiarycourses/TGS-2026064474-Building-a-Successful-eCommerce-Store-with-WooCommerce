@@ -9,6 +9,7 @@ and keeps text inside its box via a conservative fit-to-box font sizing.
 Icons are react-icons glyphs rendered to PNG by render_icons.js and cached in
 ./icons/.
 """
+import re
 import math, os, subprocess
 from lxml import etree
 from pptx import Presentation
@@ -215,9 +216,12 @@ def footer(D, s):
     text(s, 0.5, 7.08, 7.0, 0.3, "© Tertiary Infotech Academy Pte Ltd", 9, c, autofit=False)
     text(s, 6.4, 7.08, 5.9, 0.3, f"{D.short}  ·  {D.code}", 9, c, align="r", autofit=False)
 
+def _case(t):
+    return re.sub(r"ELO(\d)([AB])\b", lambda m: f"ELO{m.group(1)}{m.group(2).lower()}", t)
+
 def header(D, s, kicker, title, sub=None):
     dark = D.dark
-    text(s, 0.6, 0.42, 11.5, 0.3, kicker.upper(), 12, ACC, bold=True, autofit=False)
+    text(s, 0.6, 0.42, 11.5, 0.3, _case(kicker.upper()), 12, ACC, bold=True, autofit=False)
     long = len(title) > 58
     if long:   # two-line title: smaller type, subtitle pushed down so they never crowd
         text(s, 0.6, 0.68, 12.1, 1.02, title, 24, WHITE if dark else INK, bold=True, font=SERIF, cw=0.52, lh=1.0)
@@ -248,20 +252,27 @@ def cover(D, kicker, title, version_line, org_lines, contact, logo=None):
     text(s, 0.9, 6.7, 11.5, 0.35, contact, 12, DIM, autofit=False)
     return s
 
-def section(D, label, title, items, sub=None):
+def section(D, label, title, items, sub=None, nums=None):
+    """nums: optional labels for the item numbers (e.g. sub-topic numbers '2.1' … '2.10')."""
     s = D.new(dark=True)
     circle(s, -1.7, 5.0, 4.4, ACC)
-    text(s, 0.9, 2.0, 7.6, 0.5, label.upper(), 18, ACC, bold=True, autofit=False)
-    text(s, 0.85, 2.55, 7.9, 2.2, title, 40, WHITE, bold=True, font=SERIF, cw=0.52, lh=1.04)
-    if sub: text(s, 0.9, 4.75, 7.6, 0.9, sub, 15, SOFT)
-    n = len(items); rowh = 0.56 if n <= 6 else 0.46
+    tw = 6.2 if nums else 7.9
+    text(s, 0.9, 2.0, tw - 0.3, 0.5, _case(label.upper()), 18, ACC, bold=True, autofit=False)
+    text(s, 0.85, 2.55, tw, 2.2, title, 40 if not nums else 36, WHITE, bold=True, font=SERIF, cw=0.52, lh=1.04)
+    if sub: text(s, 0.9, 4.3 if nums else 4.75, tw - 0.3, 0.65 if nums else 0.9, sub, 15, SOFT, minpt=12)
+    n = len(items); rowh = (0.56 if n <= 6 else 0.46) if not nums else (0.62 if n <= 5 else 0.52)
     ph = 0.45 + n * rowh
-    py = max(0.6, (7.5 - ph) / 2 - 0.2)
-    card(s, 8.95, py, 3.85, ph, fill=PANEL, shadow=False)
+    py = max(0.5, (7.5 - ph) / 2 - 0.2)
+    cx, cw_ = (7.35, 5.45) if nums else (8.95, 3.85)
+    card(s, cx, py, cw_, ph, fill=PANEL, shadow=False)
     for i, it in enumerate(items):
         yy = py + 0.25 + i * rowh
-        text(s, 9.15, yy, 0.5, 0.42, str(i + 1), 17, ACC, bold=True, font=SERIF, autofit=False)
-        text(s, 9.65, yy, 3.0, rowh, it, 13.5, LIGHT, anchor="t", minpt=10)
+        if nums:
+            text(s, 7.5, yy + 0.02, 0.62, 0.4, nums[i], 13, ACC, bold=True, font=SERIF, autofit=False)
+            text(s, 8.15, yy, 4.5, rowh, it, 13, LIGHT, anchor="t", minpt=9.5)
+        else:
+            text(s, 9.15, yy, 0.5, 0.42, str(i + 1), 17, ACC, bold=True, font=SERIF, autofit=False)
+            text(s, 9.65, yy, 3.0, rowh, it, 13.5, LIGHT, anchor="t", minpt=10)
     text(s, 6.4, 7.08, 6.4, 0.3, f"© Tertiary Infotech Academy Pte Ltd  ·  {D.code}", 9, FOOT, align="r", autofit=False)
     return s
 

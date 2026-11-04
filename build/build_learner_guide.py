@@ -79,7 +79,15 @@ p("This guide holds the full step-by-step instructions and every prompt. Each la
   "with an instructions PDF, COPY-PROMPTS.txt, data, product assets and templates. Keep this guide for the assessment — it is open book.")
 
 h1("Course Learning Outcomes")
-p("On completion of this course, you will be able to:"); bullets(C.LEARNING_OUTCOMES)
+p(f"Terminal Learning Outcome: {C.TLO}")
+p("Enabling Learning Outcomes — on completion of this course, you will be able to:"); bullets(C.LEARNING_OUTCOMES)
+
+h1("Course Topics")
+p("The course has five topics, one for each learning unit of the approved Course Proposal. Each topic is split into numbered "
+  "sub-topics; the labs run straight after the sub-topic they practise.")
+table(["Topic", "Sub-topics", "Labs"],
+      [(f"Topic {t['num']} — {t['title']} ({t['lu']} · {t['elo']})", "; ".join(f"{s['n']} {s['title']}" for s in t["subtopics"]),
+        ", ".join(f"Lab {n}" for s in t["subtopics"] for n in s["labs"])) for t in C.TOPICS])
 
 h1("How This Course Is Assessed")
 bullets([C.ASSESSMENT["practical"], C.ASSESSMENT["oral"],
@@ -120,39 +128,46 @@ bullets(["Menu paths are written as they appear in the WordPress sidebar, e.g. W
          "AI drafts, you approve: check every fact against the brief or spec before it goes on the store."])
 note("Every AI answer is a draft. Policies, prices and claims on a real store are your responsibility — the owner signs them off.")
 
-DISC = {d["topic"]: d for d in C.DISCUSSIONS}
+DISC = {d["after"]: d for d in C.DISCUSSIONS}
+LAB = {L["num"]: L for L in LABS}
+def lab_section(L):
+    h2(f"Key Concepts for Lab {L['num']}"); bullets(LAB_CONCEPTS[L["num"]])
+    h2(f"Lab {L['num']} — {L['title']}")
+    p(f"Phase {L['phase']} · {L['minutes']} minutes · {L['lo']} · folder labs/{L['slug']}/")
+    p(L["hook"]); p(f"Objective: {L['objective']}"); h3("The business scenario"); p(L["scenario"])
+    h3("You will deliver"); bullets(L["deliverables"])
+    h3("Who does what"); bullets([f"AI does — {L['ai']}", f"You decide — {L['human']}"])
+    h3("Plugins and themes"); bullets([f"{a} — {b}" for a, b in L["plugins"]])
+    h3("Lab files"); table(["File", "What it is"], L["kit"])
+    h3("Step by step")
+    for i, st in enumerate(L["steps"], 1):
+        p(f"{i}. {st['title']} — {st.get('where', '')}")
+        if st.get("body"): p(st["body"])
+        if st.get("value"): code(st["value"])
+        if st.get("prompt"): promptb(st["prompt"])
+        if st.get("expect"): p(f"✓ Expected: {st['expect']}")
+    h3("Prompt Playbook — step → prompt → step → prompt")
+    bullets([f"Step {i} · {'AI PROMPT' if st.get('prompt') else 'YOU'} · {st['title']}" for i, st in enumerate(L["steps"], 1)])
+    f, cap = LAB_SHOTS[L["num"]]; image(os.path.join(SHOT, f), cap)
+    h3("Checkpoint"); p(L["check"]); bullets([f"☐ {v}" for v in L["verify"]])
+    h3("Troubleshooting"); table(["Symptom", "Fix"], L["trouble"])
+    h3("Stretch challenge"); p(L["challenge"])
+    pp = [x for x in PP_TASKS if x["lab"] == L["num"]]
+    note(" ".join(f"PP Task {x['n']}: {x['shot']}" for x in pp))
+
 for t in C.TOPICS:
-    h1(f"Topic {t['code']} — {t['title']}  ({t['weighting']})")
-    p(t["subtitle"]); h3("Key concepts"); bullets([f"{n} — {d}" for n, d in t["concepts"]])
-    d = DISC.get(t["num"])
-    if d:
-        h2(f"Activity — {d['title']}  ({d['mins']} minutes)"); p(d["brief"]); h3("Discussion prompts"); bullets(d["prompts"])
-        h3("What to produce"); p(d["output"])
-        note(f"Write your answer down. The same reasoning is what the Oral Questioning asks you to show for {d['knowledge']}.")
-    for L in [x for x in LABS if x["topic"] == t["num"]]:
-        h2(f"Key Concepts for Lab {L['num']}"); bullets(LAB_CONCEPTS[L["num"]])
-        h2(f"Lab {L['num']} — {L['title']}")
-        p(f"Phase {L['phase']} · {L['minutes']} minutes · {L['lo']} · folder labs/{L['slug']}/")
-        p(L["hook"]); p(f"Objective: {L['objective']}"); h3("The business scenario"); p(L["scenario"])
-        h3("You will deliver"); bullets(L["deliverables"])
-        h3("Who does what"); bullets([f"AI does — {L['ai']}", f"You decide — {L['human']}"])
-        h3("Plugins and themes"); bullets([f"{a} — {b}" for a, b in L["plugins"]])
-        h3("Lab files"); table(["File", "What it is"], L["kit"])
-        h3("Step by step")
-        for i, st in enumerate(L["steps"], 1):
-            p(f"{i}. {st['title']} — {st.get('where', '')}")
-            if st.get("body"): p(st["body"])
-            if st.get("value"): code(st["value"])
-            if st.get("prompt"): promptb(st["prompt"])
-            if st.get("expect"): p(f"✓ Expected: {st['expect']}")
-        h3("Prompt Playbook — step → prompt → step → prompt")
-        bullets([f"Step {i} · {'AI PROMPT' if st.get('prompt') else 'YOU'} · {st['title']}" for i, st in enumerate(L["steps"], 1)])
-        f, cap = LAB_SHOTS[L["num"]]; image(os.path.join(SHOT, f), cap)
-        h3("Checkpoint"); p(L["check"]); bullets([f"☐ {v}" for v in L["verify"]])
-        h3("Troubleshooting"); table(["Symptom", "Fix"], L["trouble"])
-        h3("Stretch challenge"); p(L["challenge"])
-        pp = [x for x in PP_TASKS if x["lab"] == L["num"]]
-        note(" ".join(f"PP Task {x['n']}: {x['shot']}" for x in pp))
+    h1(f"Topic {t['code']} — {t['title']}  ({t['lu']} · {t['elo']} · {t['codes']})")
+    p(t["pitch"])
+    for st in t["subtopics"]:
+        h2(f"{st['n']} {st['title']}")
+        p(f"With AI: {st['ai']}." if st["cp"] else f"Added to this course: {st['ai']}.")
+        bullets([f"{n} — {d}" for n, d in st["concepts"]])
+        for n in st["labs"]: lab_section(LAB[n])
+        d = DISC.get(st["n"])
+        if d:
+            h2(f"Activity — {d['title']}  ({d['mins']} minutes)"); p(d["brief"]); h3("Discussion prompts"); bullets(d["prompts"])
+            h3("What to produce"); p(d["output"])
+            note(f"Write your answer down. The same reasoning is what the Oral Questioning asks you to show for {d['knowledge']}.")
 
 h1("Putting It Together — One Store, End to End")
 bullets([f"Lab {L['num']} — {L['title']}: {L['check']}" for L in LABS])

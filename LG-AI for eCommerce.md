@@ -1,36 +1,61 @@
 # AI for eCommerce — Learner Guide
 
-**WSQ Course Code:** TGS-2026064474  |  **Conducted by:** Tertiary Infotech Academy Pte Ltd (UEN 201200696W)  |  **Version v16.0 · 4 November 2026**
+**WSQ Course Code:** TGS-2026064474  |  **Conducted by:** Tertiary Infotech Academy Pte Ltd (UEN 201200696W)  |  **Version v16.1 · 4 November 2026**
 
 ## Contents
 
 - [Introduction](#introduction)
 - [Course Learning Outcomes](#course-learning-outcomes)
+- [Course Topics](#course-topics)
 - [How This Course Is Assessed](#how-this-course-is-assessed)
 - [Skills Framework Mapping](#skills-framework-mapping)
 - [Before You Start — Setting Up for the Hands-On Labs](#before-you-start--setting-up-for-the-hands-on-labs)
-- [Topic 01 — AI for WordPress and WooCommerce  (LU1 · LO1 · A1, K1 · AI toolkit used in every lab)](#topic-01--ai-for-wordpress-and-woocommerce--lu1--lo1--a1-k1--ai-toolkit-used-in-every-lab)
-- [Topic 02 — Overview of WooCommerce CMS  (LU1 · LO1 · A1, K1)](#topic-02--overview-of-woocommerce-cms--lu1--lo1--a1-k1)
-  - [Activity — Discussion — Content Management Policies for Your Store  (15 minutes)](#activity--discussion--content-management-policies-for-your-store--15-minutes)
+- [Topic 01 — Overview of WooCommerce CMS  (LU1 · ELO1 · A1, K1)](#topic-01--overview-of-woocommerce-cms--lu1--elo1--a1-k1)
+  - [1.1 Generative AI Tools for WooCommerce](#11-generative-ai-tools-for-woocommerce)
+  - [1.2 Setup WooCommerce CMS](#12-setup-woocommerce-cms)
+  - [1.3 Configure WooCommerce Themes](#13-configure-woocommerce-themes)
+  - [1.4 WooCommerce Settings and Options](#14-woocommerce-settings-and-options)
   - [Key Concepts for Lab 1](#key-concepts-for-lab-1)
   - [Lab 1 — Launch Harbour & Co — WooCommerce Plus an AI-Designed Homepage](#lab-1--launch-harbour--co--woocommerce-plus-an-ai-designed-homepage)
-- [Topic 03 — Manage Products on WooCommerce Store  (LU2 · LO2, LO3 · A4, A6, K2, K4)](#topic-03--manage-products-on-woocommerce-store--lu2--lo2-lo3--a4-a6-k2-k4)
+  - [Activity — Discussion — Content Management Policies for Your Store  (15 minutes)](#activity--discussion--content-management-policies-for-your-store--15-minutes)
+- [Topic 02 — Manage Products on WooCommerce Store  (LU2 · ELO2a, ELO2b · A6, K2, A4, K4)](#topic-02--manage-products-on-woocommerce-store--lu2--elo2a-elo2b--a6-k2-a4-k4)
+  - [2.1 Adding and Managing Products](#21-adding-and-managing-products)
+  - [2.2 Adding Product Images and Galleries](#22-adding-product-images-and-galleries)
   - [Key Concepts for Lab 2](#key-concepts-for-lab-2)
   - [Lab 2 — Shoot and Write a Product with AI](#lab-2--shoot-and-write-a-product-with-ai)
+  - [2.3 Variable Product](#23-variable-product)
+  - [2.4 Product Shipping Classes](#24-product-shipping-classes)
+  - [2.5 Managing Product Categories, Tags and Attributes](#25-managing-product-categories-tags-and-attributes)
+  - [2.6 Digital/Downloadable Product Handling](#26-digitaldownloadable-product-handling)
+  - [2.7 Set up Related Products, Up-Sells and Cross-Sells](#27-set-up-related-products-up-sells-and-cross-sells)
+  - [2.8 Product CSV Importer and Exporter](#28-product-csv-importer-and-exporter)
+  - [2.9 WooCommerce Customizer](#29-woocommerce-customizer)
+  - [2.10 WooCommerce Blocks](#210-woocommerce-blocks)
   - [Key Concepts for Lab 3](#key-concepts-for-lab-3)
   - [Lab 3 — Let AI Build the New-Season Catalogue](#lab-3--let-ai-build-the-new-season-catalogue)
-- [Topic 04 — Manage Payments and Shipping  (LU3 · LO4 · A3, K3)](#topic-04--manage-payments-and-shipping--lu3--lo4--a3-k3)
-  - [Activity — Discussion — Recommend Payment and Shipping for Customer Experience  (15 minutes)](#activity--discussion--recommend-payment-and-shipping-for-customer-experience--15-minutes)
+- [Topic 03 — Manage Payments and Shipping  (LU3 · ELO3 · A3, K3)](#topic-03--manage-payments-and-shipping--lu3--elo3--a3-k3)
+  - [3.1 Payment Methods](#31-payment-methods)
+  - [3.2 Shipping Options](#32-shipping-options)
+  - [3.3 Store Policies Drafted with AI](#33-store-policies-drafted-with-ai)
   - [Key Concepts for Lab 4](#key-concepts-for-lab-4)
   - [Lab 4 — AI Drafts the Policies, You Switch On Payments and Shipping](#lab-4--ai-drafts-the-policies-you-switch-on-payments-and-shipping)
-- [Topic 05 — Manage Sales on WooCommerce Store  (LU4 · LO5 · A5, K5)](#topic-05--manage-sales-on-woocommerce-store--lu4--lo5--a5-k5)
+  - [Activity — Discussion — Recommend Payment and Shipping for Customer Experience  (15 minutes)](#activity--discussion--recommend-payment-and-shipping-for-customer-experience--15-minutes)
+- [Topic 04 — Manage Sales on WooCommerce Store  (LU4 · ELO4 · A5, K5)](#topic-04--manage-sales-on-woocommerce-store--lu4--elo4--a5-k5)
+  - [4.1 Manage Orders and Issues](#41-manage-orders-and-issues)
+  - [4.2 Manage Refund](#42-manage-refund)
+  - [4.3 Manage Coupon and Promotion](#43-manage-coupon-and-promotion)
+  - [4.4 Customer Replies Drafted with AI](#44-customer-replies-drafted-with-ai)
   - [Key Concepts for Lab 5](#key-concepts-for-lab-5)
   - [Lab 5 — Run a Day of Orders — Refund, Restock, Reply with AI](#lab-5--run-a-day-of-orders--refund-restock-reply-with-ai)
-- [Topic 06 — Manage WooCommerce Performance  (LU5 · LO6 · A2, K6, K7)](#topic-06--manage-woocommerce-performance--lu5--lo6--a2-k6-k7)
+- [Topic 05 — Manage WooCommerce Performance  (LU5 · ELO5 · A2, K6, K7)](#topic-05--manage-woocommerce-performance--lu5--elo5--a2-k6-k7)
+  - [5.1 Sales Reports](#51-sales-reports)
+  - [5.2 Dashboard Widgets](#52-dashboard-widgets)
+  - [5.3 Google Analytics Integration](#53-google-analytics-integration)
   - [Activity — Discussion — Metrics to Measure Store Performance  (15 minutes)](#activity--discussion--metrics-to-measure-store-performance--15-minutes)
-- [Topic 07 — SEO in the Age of AI Search  (LU5 · LO6 · A2, K6, K7 (with A4, A6 for on-page content))](#topic-07--seo-in-the-age-of-ai-search--lu5--lo6--a2-k6-k7-with-a4-a6-for-on-page-content)
+  - [5.4 Search Performance: SEO in the Age of AI Search](#54-search-performance-seo-in-the-age-of-ai-search)
   - [Key Concepts for Lab 6](#key-concepts-for-lab-6)
   - [Lab 6 — Get Found — AI Writes the SEO, You Approve It](#lab-6--get-found--ai-writes-the-seo-you-approve-it)
+  - [5.5 Campaign Performance: AI Marketing That Measures Itself](#55-campaign-performance-ai-marketing-that-measures-itself)
   - [Key Concepts for Lab 7](#key-concepts-for-lab-7)
   - [Lab 7 — Launch the Resort Linen Drop — Social, Newsletter, Results](#lab-7--launch-the-resort-linen-drop--social-newsletter-results)
 - [Putting It Together — One Store, End to End](#putting-it-together--one-store-end-to-end)
@@ -49,14 +74,29 @@ This guide holds the full step-by-step instructions and every prompt. Each lab a
 
 ## Course Learning Outcomes
 
-On completion of this course, you will be able to:
+Terminal Learning Outcome: Learners will be able to manage WooCommerce content management system.
 
-- LO1: Setup and monitor WooCommerce CMS to ensure adherence to guidelines and policies. (A1, K1)
-- LO2: Edit and curate product website on WooCommerce CMS. (A6, K2, K4)
-- LO3: Maintain product web content on WooCommerce CMS. (A4, K2, K4)
-- LO4: Recommend payment and shipping methods on WooCommerce CMS to improve customer experience. (A3, K3)
-- LO5: Manage issues related to WooCommerce CMS such as sales, out-of-stock, promotion etc. (A5, K5)
-- LO6: Manage WooCommerce CMS performance. (A2, K6, K7)
+Enabling Learning Outcomes — on completion of this course, you will be able to:
+
+- ELO1: Setup and monitor WooCommerce CMS to ensure adherence to guidelines and policies. (A1, K1)
+- ELO2a: Edit and curate product website on WooCommerce CMS. (A6, K2)
+- ELO2b: Maintain product web content on WooCommerce CMS. (A4, K4)
+- ELO3: Recommend payment and shipping methods on WooCommerce CMS to improve customer experience. (A3, K3)
+- ELO4: Manage issues related to WooCommerce CMS such as sales, out-of-stock, promotion etc. (A5, K5)
+- ELO5: Manage WooCommerce CMS performance. (A2, K6, K7)
+
+
+## Course Topics
+
+The course has five topics, one for each learning unit of the approved Course Proposal. Each topic is split into numbered sub-topics; the labs run straight after the sub-topic they practise.
+
+| Topic | Sub-topics | Labs |
+|---|---|---|
+| Topic 1 — Overview of WooCommerce CMS (LU1 · ELO1) | 1.1 Generative AI Tools for WooCommerce; 1.2 Setup WooCommerce CMS; 1.3 Configure WooCommerce Themes; 1.4 WooCommerce Settings and Options | Lab 1 |
+| Topic 2 — Manage Products on WooCommerce Store (LU2 · ELO2a, ELO2b) | 2.1 Adding and Managing Products; 2.2 Adding Product Images and Galleries; 2.3 Variable Product; 2.4 Product Shipping Classes; 2.5 Managing Product Categories, Tags and Attributes; 2.6 Digital/Downloadable Product Handling; 2.7 Set up Related Products, Up-Sells and Cross-Sells; 2.8 Product CSV Importer and Exporter; 2.9 WooCommerce Customizer; 2.10 WooCommerce Blocks | Lab 2, Lab 3 |
+| Topic 3 — Manage Payments and Shipping (LU3 · ELO3) | 3.1 Payment Methods; 3.2 Shipping Options; 3.3 Store Policies Drafted with AI | Lab 4 |
+| Topic 4 — Manage Sales on WooCommerce Store (LU4 · ELO4) | 4.1 Manage Orders and Issues; 4.2 Manage Refund; 4.3 Manage Coupon and Promotion; 4.4 Customer Replies Drafted with AI | Lab 5 |
+| Topic 5 — Manage WooCommerce Performance (LU5 · ELO5) | 5.1 Sales Reports; 5.2 Dashboard Widgets; 5.3 Google Analytics Integration; 5.4 Search Performance: SEO in the Age of AI Search; 5.5 Campaign Performance: AI Marketing That Measures Itself | Lab 6, Lab 7 |
 
 
 ## How This Course Is Assessed
@@ -191,50 +231,51 @@ Must never   Claim "100% sustainable", "eco-friendly" or medical/cooling benefit
 > **Note:** Every AI answer is a draft. Policies, prices and claims on a real store are your responsibility — the owner signs them off.
 
 
-## Topic 01 — AI for WordPress and WooCommerce  (LU1 · LO1 · A1, K1 · AI toolkit used in every lab)
+## Topic 01 — Overview of WooCommerce CMS  (LU1 · ELO1 · A1, K1)
 
-AI tools · Effective prompts · WordPress AI connectors · AI features in the editor
-
-**Key concepts**
-
-- Choosing an AI tool — ChatGPT, Gemini and Claude compared on strengths, ease of use and price.
-- Model tiers — From fast and budget to heavy-duty models, for each provider.
-- Effective prompts — Role, context, task, constraints, format and examples.
-- Prompting in practice — Generate a replacement About Us page in line with E-E-A-T.
-- WordPress AI Connectors — Connect Google, Anthropic or OpenAI from Settings > Connectors (WordPress 7.0+).
-- AI in the editor — Enable AI features, and know the WooCommerce Classic Editor limits.
+Install WooCommerce, price in S$ with 9% GST, and let AI design the homepage.
 
 
-## Topic 02 — Overview of WooCommerce CMS  (LU1 · LO1 · A1, K1)
+### 1.1 Generative AI Tools for WooCommerce
 
-What WooCommerce is · Installing it · Setup wizard · Themes · Widgets & shortcodes · Settings, currency & tax
+Added to this course: The AI co-worker for every lab.
 
-**Key concepts**
-
-- What WooCommerce is — An open-source, fully customisable eCommerce platform built on WordPress, powering a large share of the world's online stores.
-- Six steps to a store — Choose hosting, install WordPress, pick a theme, activate WooCommerce, run the setup wizard, then extend with plugins.
-- System requirements — PHP 7.2+, MySQL 5.6+ or MariaDB 10.0+, a 128 MB WordPress memory limit, and HTTPS support.
-- Taxonomies and post types — WooCommerce adds its own post types and taxonomies to WordPress to group and structure products.
-- Themes and widgets — The theme sets the storefront's look; widgets surface products, filters and categories in widgetised areas.
-- Settings, currency and tax — General, Products, Tax, Shipping, Payments and Privacy settings define how the store behaves and prices goods.
+- Choosing an AI tool — ChatGPT for content and images, Gemini for SEO and long files, Claude for long, careful writing.
+- Model tiers — Each provider runs fast, budget models and heavy-duty ones; match the tier to the job.
+- Effective prompts — Role, context, task, constraints and output format, with the brand brief attached.
+- WordPress AI Connectors — Settings > Connectors (WordPress 7.0+) stores one Anthropic, Google or OpenAI key for every AI plugin.
+- AI in the editor — Settings > AI turns on image generation, alt text and title suggestions; WooCommerce products still open in the classic editor.
 
 
-### Activity — Discussion — Content Management Policies for Your Store  (15 minutes)
+### 1.2 Setup WooCommerce CMS
 
-In pairs, consider a store you would run. Decide what content management policies, guidelines and user permissions it needs, and how you would monitor that people actually follow them.
+With AI: Run the setup wizard with Harbour & Co's answers.
 
-**Discussion prompts**
+- What WooCommerce is — An open-source eCommerce plugin by Automattic that turns WordPress into a store.
+- Six steps to a store — Hosting, WordPress, a theme, the WooCommerce plugin, the setup wizard, then extensions.
+- System requirements — PHP 7.2+, MySQL 5.6+ or MariaDB 10.0+, a 128 MB WordPress memory limit and HTTPS.
+- Install and the wizard — Plugins > Add Plugin > WooCommerce > Activate; the wizard asks store name, industry and location.
+- Taxonomies and post types — WooCommerce adds products, orders and product categories, tags and attributes to WordPress.
 
-- Who should be able to publish a product, and who should only be able to draft one?
-- Which WordPress/WooCommerce roles map to those responsibilities?
-- What product-content guidelines would you set — image size, description length, mandatory fields?
-- Who checks AI-written copy before it goes live, and against which brand rules?
 
-**What to produce**
+### 1.3 Configure WooCommerce Themes
 
-A short policy statement: the roles, the content guidelines, and how adherence is monitored.
+With AI: An AI-written homepage in a Custom HTML block.
 
-> **Note:** Write your answer down. The same reasoning is what the Oral Questioning asks you to show for K1.
+- Themes — Storefront is WooCommerce's own theme; third-party themes trade flexibility for support and speed.
+- Widgets and shortcodes — Widgets surface products and filters in sidebars and footers; shortcodes such as [products] place store content in any page.
+- AI output to a page — Paste AI HTML into a Custom HTML block, insert a block pattern, or paste Markdown that turns into blocks.
+- The toolkit plugin — The Harbour & Co Toolkit adds brand styles and five block patterns: hero, collections, new arrivals, trust bar, policy links.
+
+
+### 1.4 WooCommerce Settings and Options
+
+With AI: Set S$, 9% GST and the roles that keep AI drafts in check.
+
+- WooCommerce > Settings — General, Products, Tax, Shipping, Payments, Accounts & Privacy, Emails and Advanced tabs.
+- Currency and location — Singapore dollar; Default customer location = Shop country/region, so visitors see GST-inclusive prices.
+- Tax — Prices entered inclusive of tax; one standard rate: SG, 9%, GST.
+- Roles as policy — An Administrator changes settings; a Shop manager runs products, orders and coupons. That split is your content-management policy.
 
 
 ### Key Concepts for Lab 1
@@ -247,7 +288,7 @@ A short policy statement: the roles, the content guidelines, and how adherence i
 
 ### Lab 1 — Launch Harbour & Co — WooCommerce Plus an AI-Designed Homepage
 
-Phase 1 · 18 minutes · LO1 · A1, K1 (with A6) · folder labs/lab-01-launch-harbour-and-co/
+Phase 1 · 18 minutes · ELO1 · A1, K1 (with A6) · folder labs/lab-01-launch-harbour-and-co/
 
 Install WooCommerce, run the wizard, then let ChatGPT design the homepage you publish.
 
@@ -450,18 +491,47 @@ Ask ChatGPT for an About Us page that meets E-E-A-T (founder byline, first-hand 
 > **Note:** PP Task 1: ONE screenshot of your store's front page in the browser, showing the AI-designed homepage, the site address of your demo site, and at least one product price in S$.
 
 
-## Topic 03 — Manage Products on WooCommerce Store  (LU2 · LO2, LO3 · A4, A6, K2, K4)
+### Activity — Discussion — Content Management Policies for Your Store  (15 minutes)
 
-Product types · AI product photos & copy · Variations · Categories, tags & attributes · Up-sells · CSV import
+In pairs, consider a store you would run. Decide what content management policies, guidelines and user permissions it needs, and how you would monitor that people actually follow them.
 
-**Key concepts**
+**Discussion prompts**
 
-- Product types — Simple, Grouped, Virtual, Downloadable, External/Affiliate and Variable each model a different kind of offer.
-- The Product Data panel — General, Inventory, Shipping, Linked Products and Attributes — where the substance of a product is defined.
-- Images and galleries — A featured image plus a gallery, with catalogue visibility controlling where the product appears.
-- Categories, tags, attributes — Categories are hierarchical, tags are flat, and attributes drive filtering and product variations.
-- Up-sells and cross-sells — Up-sells appear on the product page; cross-sells appear in the cart; related products are automatic.
-- CSV import and export — Create or update hundreds of products in one pass, including variations, from a single CSV file.
+- Who should be able to publish a product, and who should only be able to draft one?
+- Which WordPress/WooCommerce roles map to those responsibilities?
+- What product-content guidelines would you set — image size, description length, mandatory fields?
+- Who checks AI-written copy before it goes live, and against which brand rules?
+
+**What to produce**
+
+A short policy statement: the roles, the content guidelines, and how adherence is monitored.
+
+> **Note:** Write your answer down. The same reasoning is what the Oral Questioning asks you to show for K1.
+
+
+## Topic 02 — Manage Products on WooCommerce Store  (LU2 · ELO2a, ELO2b · A6, K2, A4, K4)
+
+Shoot, write and import the new-season catalogue. AI drafts it; you check every fact.
+
+
+### 2.1 Adding and Managing Products
+
+With AI: Spec sheet in, product page out.
+
+- Product types — Simple, grouped, external/affiliate and variable, plus the virtual and downloadable options.
+- The Product Data panel — General, Inventory, Shipping, Linked Products and Attributes: where a product's facts live.
+- Short and long descriptions — The short description sits beside the price; the long one carries fabric, fit, size and care.
+- Catalogue visibility — Shop and search results, shop only, search only, or hidden.
+
+
+### 2.2 Adding Product Images and Galleries
+
+With AI: AI flat-lay photos and fact-checked AI copy.
+
+- Featured image and gallery — One main image plus a gallery; square images keep the shop grid even.
+- Prompt the photo — Square 1:1, flat lay from above, sand linen background, soft daylight, no text, logos or people.
+- Fact-check the copy — Keep only what the spec sheet proves; delete 'cooling', 'eco-friendly' and other unprovable claims.
+- Alt text — Colour, product and setting in plain words, for screen readers and image search.
 
 
 ### Key Concepts for Lab 2
@@ -474,7 +544,7 @@ Product types · AI product photos & copy · Variations · Categories, tags & at
 
 ### Lab 2 — Shoot and Write a Product with AI
 
-Phase 1 · 9 minutes · LO2 · A6, K2, K4 · folder labs/lab-02-ai-product-photos-and-copy/
+Phase 1 · 9 minutes · ELO2a · A6, K2 · folder labs/lab-02-ai-product-photos-and-copy/
 
 ChatGPT makes the product photo and writes the copy. You publish the Classic Cotton T-Shirt.
 
@@ -626,6 +696,73 @@ Repeat for the Cotton Cap (CAP-COTTON-001, S$19.90, Accessories) and ask ChatGPT
 > **Note:** PP Task 2: ONE screenshot of the live product page showing the AI product photo, the short description, the price and the category.
 
 
+### 2.3 Variable Product
+
+With AI: One polo, every size and colour.
+
+- Attributes used for variations — Add Size and Colour, tick 'Used for variations', then generate the combinations.
+- Each variation is its own item — Its own SKU, price, stock and image; a variation with no price cannot be bought.
+
+
+### 2.4 Product Shipping Classes
+
+With AI: Group products that cost the same to ship.
+
+- Where classes live — WooCommerce > Settings > Shipping > Classes; assign one in Product data > Shipping.
+- How they price — A flat rate can add a cost per class, e.g. bulky or fragile items. Harbour & Co ships everything at one flat rate, so it needs none.
+
+
+### 2.5 Managing Product Categories, Tags and Attributes
+
+With AI: A category tree AI can fill from a CSV.
+
+- Categories — Hierarchical (Apparel > Shirts); every product needs one, or it lands in 'Uncategorized'.
+- Tags — Flat labels that link products across categories, e.g. resort-linen.
+- Global attributes — Products > Attributes: shared Size and Colour terms that power filters and variations.
+
+
+### 2.6 Digital/Downloadable Product Handling
+
+With AI: Sell a size guide or lookbook as a file.
+
+- Virtual and downloadable — Virtual needs no shipping; downloadable delivers a file with an optional limit and expiry.
+- Settings > Products > Downloadable products — The file download method and the access rules for logged-in customers.
+
+
+### 2.7 Set up Related Products, Up-Sells and Cross-Sells
+
+With AI: Raise the order value with linked products.
+
+- Up-sells — Shown on the product page as a better or pricier choice: the tee up-sells the polo.
+- Cross-sells — Shown in the cart as an add-on: the cap and the tote.
+- Related products — Picked automatically from shared categories and tags.
+
+
+### 2.8 Product CSV Importer and Exporter
+
+With AI: AI turns supplier notes into an import-ready CSV.
+
+- Import and export — Products > Import / Export creates or updates hundreds of products, variations included.
+- Exact headers — Type, SKU, Name, Regular price, Categories, Stock: the AI must use WooCommerce's column names.
+- First import — Leave 'Update existing products' unticked; that option skips SKUs not yet in the store.
+
+
+### 2.9 WooCommerce Customizer
+
+With AI: Tune the shop page without code.
+
+- Appearance > Customize > WooCommerce — Store notice, product catalogue, product images and checkout options.
+- Product catalogue — What the shop page shows first and how products are sorted, per row and per page.
+
+
+### 2.10 WooCommerce Blocks
+
+With AI: Put products in any page.
+
+- Product blocks — Show products by category, tag, attribute, rating or newest in any post or page.
+- Cart and Checkout blocks — The block-based cart and checkout that new stores use by default.
+
+
 ### Key Concepts for Lab 3
 
 - Variable products carry attributes used for variations; every variation needs its own price.
@@ -636,7 +773,7 @@ Repeat for the Cotton Cap (CAP-COTTON-001, S$19.90, Accessories) and ask ChatGPT
 
 ### Lab 3 — Let AI Build the New-Season Catalogue
 
-Phase 1 · 9 minutes · LO3 · A4, K2, K4 · folder labs/lab-03-ai-builds-the-catalogue/
+Phase 1 · 9 minutes · ELO2b · A4, K4 · folder labs/lab-03-ai-builds-the-catalogue/
 
 Rachel's WhatsApp notes become a WooCommerce CSV. Import it, add the polo's six variations, link the up-sells.
 
@@ -805,36 +942,37 @@ Add the starter images to the nine imported products and ask ChatGPT to write a 
 > **Note:** PP Task 3: ONE screenshot of Products > All Products showing the variable product (with its price range) and the CSV-imported products in parent > child categories.
 
 
-## Topic 04 — Manage Payments and Shipping  (LU3 · LO4 · A3, K3)
+## Topic 03 — Manage Payments and Shipping  (LU3 · ELO3 · A3, K3)
 
-Store policies · Online & offline payment methods · Gateways · Shipping zones · Flat rate, free shipping & local pickup
-
-**Key concepts**
-
-- Payment methods — Online gateways such as Stripe and PayPal, plus offline options like bank transfer, cheque and cash on delivery.
-- Choosing a gateway — Location, fees, supported currencies and whether the customer stays on your site all shape the decision.
-- Shipping zones — A zone is a geographic region; each zone carries its own shipping methods and rates.
-- Flat rate shipping — A standard cost per order, per item or per shipping class, defined inside a shipping zone.
-- Free shipping — A powerful incentive — commonly gated behind a minimum order amount or a valid coupon.
-- Store policies — Privacy (PDPA), returns, shipping and payment pages tell customers what to expect before they pay.
+Give customers the checkout they expect, and the policies that back it up.
 
 
-### Activity — Discussion — Recommend Payment and Shipping for Customer Experience  (15 minutes)
+### 3.1 Payment Methods
 
-Working from the store you have built, recommend the payment and shipping mix that would give your customers the best experience — and justify the trade-offs.
+With AI: Recommend the methods your customers expect.
 
-**Discussion prompts**
+- Online gateways — Stripe, PayPal and WooPayments take cards and wallets; check fees, currencies and payouts.
+- Choosing a gateway — Location, fees, supported currencies and whether the customer stays on your site.
+- Offline methods — Payments > Take offline payments: bank transfer (PayNow), cheque, cash on delivery. The order waits On hold until paid.
 
-- Which payment methods do your customers expect, and what does each one cost you?
-- Does the customer stay on your site, or get redirected? Why does that matter for conversion?
-- Would free shipping above a threshold raise your average order value or erode your margin?
-- Which shipping zones do you actually serve, and what happens to orders outside them?
 
-**What to produce**
+### 3.2 Shipping Options
 
-A recommended payment and shipping configuration with the customer-experience reason for each choice.
+With AI: Flat rate, free above S$100, studio pickup.
 
-> **Note:** Write your answer down. The same reasoning is what the Oral Questioning asks you to show for K3.
+- Shipping zones — A zone is a region with its own methods; Singapore is Harbour & Co's only zone.
+- Flat rate — Costs are entered excluding tax: 4.59, taxable, charges S$5.00.
+- Free shipping — Unlocked by a minimum order amount or a coupon.
+- Local pickup — Collect from the studio at no charge.
+
+
+### 3.3 Store Policies Drafted with AI
+
+Added to this course: Privacy, returns, shipping and payment pages in minutes.
+
+- Four pages customers read — Privacy (PDPA 2012), Returns & Refunds, Shipping & Delivery, Payment Methods.
+- Facts in, policy out — Give the AI the policy fact sheet; every number must match the checkout.
+- Not legal advice — The owner reviews and signs off every policy before it is published.
 
 
 ### Key Concepts for Lab 4
@@ -847,7 +985,7 @@ A recommended payment and shipping configuration with the customer-experience re
 
 ### Lab 4 — AI Drafts the Policies, You Switch On Payments and Shipping
 
-Phase 1 · 18 minutes · LO4 · A3, K3 (with A1, K1) · folder labs/lab-04-ai-policies-payments-shipping/
+Phase 1 · 18 minutes · ELO3 · A3, K3 (with A1, K1) · folder labs/lab-04-ai-policies-payments-shipping/
 
 ChatGPT drafts the privacy, returns, shipping and payment pages. You make the checkout keep every promise.
 
@@ -1011,18 +1149,62 @@ Ask ChatGPT for Terms and Conditions using the same facts, publish it, and point
 > **Note:** PP Task 4: ONE screenshot of the checkout page showing the shipping options, the payment methods and the privacy / terms link at checkout.
 
 
-## Topic 05 — Manage Sales on WooCommerce Store  (LU4 · LO5 · A5, K5)
+### Activity — Discussion — Recommend Payment and Shipping for Customer Experience  (15 minutes)
 
-Orders & order statuses · Editing single orders · Refunds & restocking · Coupons and promotions
+Working from the store you have built, recommend the payment and shipping mix that would give your customers the best experience — and justify the trade-offs.
 
-**Key concepts**
+**Discussion prompts**
 
-- Orders and statuses — Pending, Processing, Completed, On-Hold, Cancelled, Refunded and Failed track an order's life.
-- Managing orders — View, filter and edit orders; change status, edit line items, add fees and apply coupons.
-- Adding orders manually — Phone and offline sales can be entered by hand and emailed to the customer for payment.
-- Refunds — Refund manually or through the gateway, with the option to restock the returned items.
-- Stock issues — Stock management, low-stock thresholds and out-of-stock handling prevent overselling.
-- Coupons and promotions — Percentage, fixed cart and fixed product discounts, with usage limits and expiry dates.
+- Which payment methods do your customers expect, and what does each one cost you?
+- Does the customer stay on your site, or get redirected? Why does that matter for conversion?
+- Would free shipping above a threshold raise your average order value or erode your margin?
+- Which shipping zones do you actually serve, and what happens to orders outside them?
+
+**What to produce**
+
+A recommended payment and shipping configuration with the customer-experience reason for each choice.
+
+> **Note:** Write your answer down. The same reasoning is what the Oral Questioning asks you to show for K3.
+
+
+## Topic 04 — Manage Sales on WooCommerce Store  (LU4 · ELO4 · A5, K5)
+
+Take the order, fix the problem, keep the customer.
+
+
+### 4.1 Manage Orders and Issues
+
+With AI: Read an order and fix it before it ships.
+
+- Order statuses — Pending payment, On hold, Processing, Completed, Cancelled, Refunded, Failed.
+- Editing an order — Change status, line items, fees, coupons and addresses; add notes.
+- Manual orders — Phone and studio sales entered by hand, then emailed for payment.
+- Stock issues — Stock management, low-stock thresholds and out-of-stock handling stop overselling.
+
+
+### 4.2 Manage Refund
+
+With AI: Refund the tote and put it back in stock.
+
+- Manual or gateway refunds — Refund through the gateway, or manually for bank transfers.
+- Restock — Tick 'Restock refunded items' so the stock figure stays right.
+
+
+### 4.3 Manage Coupon and Promotion
+
+With AI: WELCOME10 and RESORT15, built and checked.
+
+- Three discount types — Percentage, fixed cart and fixed product discounts.
+- Limits — Minimum spend, usage limits, product restrictions and expiry dates.
+
+
+### 4.4 Customer Replies Drafted with AI
+
+Added to this course: The apology email, with the right refund figure.
+
+- Facts first — Give the AI the order, the complaint and the decision you have already made.
+- Check the maths — Tote S$24.90 less its share of WELCOME10 = S$22.41, the figure WooCommerce shows.
+- Send from the order — Order notes > Note to customer emails the reply and keeps it on the record.
 
 
 ### Key Concepts for Lab 5
@@ -1035,7 +1217,7 @@ Orders & order statuses · Editing single orders · Refunds & restocking · Coup
 
 ### Lab 5 — Run a Day of Orders — Refund, Restock, Reply with AI
 
-Phase 1 · 18 minutes · LO5 · A5, K5 · folder labs/lab-05-orders-refunds-ai-replies/
+Phase 1 · 18 minutes · ELO4 · A5, K5 · folder labs/lab-05-orders-refunds-ai-replies/
 
 Take an order with WELCOME10, refund a damaged item with restocking, and send a reply ChatGPT drafted.
 
@@ -1192,18 +1374,35 @@ Ask ChatGPT for a polite 'back in stock soon' message, then set the Classic Deni
 > **Note:** PP Task 5: ONE screenshot of the order's edit page (WooCommerce > Orders) showing the coupon, the refund and the order notes.
 
 
-## Topic 06 — Manage WooCommerce Performance  (LU5 · LO6 · A2, K6, K7)
+## Topic 05 — Manage WooCommerce Performance  (LU5 · ELO5 · A2, K6, K7)
 
-Reports & Analytics · Customer & stock reports · Dashboard widgets · eCommerce metrics · Google Analytics
+Read the reports, get found in AI search, and run a campaign that tracks itself.
 
-**Key concepts**
 
-- WooCommerce Reports — Orders, Customers, Stock and Taxes — the built-in view of how the store is performing.
-- Sales reports — Gross and net sales by date, product and category, plus top sellers, top earners and coupon usage.
-- Customer and stock reports — Customers versus guests, and low-stock, out-of-stock and on-backorder items.
-- Dashboard widgets — At-a-glance store status on the WordPress dashboard, configurable through Screen Options.
-- eCommerce metrics — Conversion rate, traffic, revenue by source, retention, repeat purchase and refund rate.
-- Google Analytics — Integrating analytics attributes revenue to channels and shows where customers drop off.
+### 5.1 Sales Reports
+
+With AI: Pick the three numbers the owner sees every week.
+
+- Reports and Analytics — Orders, revenue, products, categories, coupons, customers and stock.
+- eCommerce metrics — Conversion rate, average order value, revenue by channel, repeat purchase and refund rate.
+- Criteria for a metric — Actionable, comparable over time, attributable to a cause, and tied to a decision.
+
+
+### 5.2 Dashboard Widgets
+
+With AI: Store status at a glance.
+
+- WooCommerce Status widget — Sales this month, top seller, orders awaiting processing, low and out-of-stock items.
+- Screen Options — Choose which widgets each admin user sees on the dashboard.
+
+
+### 5.3 Google Analytics Integration
+
+With AI: See which channel brought the buyer.
+
+- Google Analytics for WooCommerce — Sends product views, add-to-cart and purchase events to GA4.
+- Order attribution — WooCommerce records each order's source, medium and campaign from its UTM tags.
+- Extending the store — Subscriptions, Bookings and Memberships add their own reports.
 
 
 ### Activity — Discussion — Metrics to Measure Store Performance  (15 minutes)
@@ -1224,18 +1423,14 @@ A shortlist of performance metrics with the criteria used to select them and the
 > **Note:** Write your answer down. The same reasoning is what the Oral Questioning asks you to show for K6 and K7.
 
 
-## Topic 07 — SEO in the Age of AI Search  (LU5 · LO6 · A2, K6, K7 (with A4, A6 for on-page content))
+### 5.4 Search Performance: SEO in the Age of AI Search
 
-How search works · SEO, AEO & GEO · E-E-A-T · AI for SEO · On-page SEO · Digital marketing with GenAI
+Added to this course: AI writes the meta titles, descriptions and alt text.
 
-**Key concepts**
-
-- How search works — Crawl, index, rank and serve — and what a modern results page looks like.
-- SEO, AEO and GEO — Rich snippets, featured snippets and AI Overviews, and how the three disciplines connect.
+- How search works — Crawl, index, rank and serve, and what a modern results page holds.
+- SEO, AEO and GEO — Rank in results, win the featured answer, and get cited in AI Overviews.
 - E-E-A-T — Experience, Expertise, Authoritativeness and Trustworthiness.
-- AI tools for SEO — Write prompts around objective, keywords, intent, structure and on-page needs.
-- Titles, descriptions and URLs — The on-page elements that shape how a page appears in search.
-- Campaigns that measure themselves — Social posts and newsletters carry a coupon and UTM tags, so Analytics shows which channel sold.
+- On-page SEO — Meta title ≈ 60 characters (AIOSEO: 600 pixels), meta description ≈ 155, clean URLs, a sitemap and alt text.
 
 
 ### Key Concepts for Lab 6
@@ -1247,7 +1442,7 @@ How search works · SEO, AEO & GEO · E-E-A-T · AI for SEO · On-page SEO · Di
 
 ### Lab 6 — Get Found — AI Writes the SEO, You Approve It
 
-Phase 2 · 9 minutes · LO6 · A2, K6 (with A4, A6) · folder labs/lab-06-ai-seo/
+Phase 2 · 9 minutes · ELO5 · A2, K6 (with A4, A6) · folder labs/lab-06-ai-seo/
 
 Keywords from ChatGPT, meta titles under 60 characters, descriptions under 155, alt text on every image.
 
@@ -1390,6 +1585,15 @@ Ask ChatGPT for an FAQ block for the Resort Linen Camp Shirt (AEO) and add it to
 > **Note:** PP Task 6: ONE screenshot of the product's AIOSEO Settings > Appearance tab showing the SERP Preview, the Product Title and the Meta Description with their counters.
 
 
+### 5.5 Campaign Performance: AI Marketing That Measures Itself
+
+Added to this course: Social posts and a newsletter with a coupon and UTM tags.
+
+- One campaign, three channels — Instagram, Facebook and a MailPoet newsletter, each in its own format.
+- UTM tags plus a coupon — utm_source, utm_medium and utm_campaign, plus RESORT15, attribute each sale to a channel.
+- Read the result — Analytics > Coupons and the order's attribution show which channel sold.
+
+
 ### Key Concepts for Lab 7
 
 - Each channel needs its own format: Instagram caption + image, Facebook post, newsletter subject + preheader.
@@ -1399,7 +1603,7 @@ Ask ChatGPT for an FAQ block for the Resort Linen Camp Shirt (AEO) and add it to
 
 ### Lab 7 — Launch the Resort Linen Drop — Social, Newsletter, Results
 
-Phase 3 · 9 minutes · LO6 · A2, K6, K7 (with A5, A6) · folder labs/lab-07-ai-digital-marketing/
+Phase 3 · 9 minutes · ELO5 · A2, K6, K7 (with A5, A6) · folder labs/lab-07-ai-digital-marketing/
 
 AI writes the posts and the newsletter; RESORT15 and UTM tags prove which one sold.
 

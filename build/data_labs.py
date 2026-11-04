@@ -19,11 +19,11 @@ RULES = M.PROMPT_RULES
 
 LABS = [
 # ====================================================================== LAB 1
-dict(num=1, slug="lab-01-launch-harbour-and-co", phase=1, topic=2, lu="LU1", minutes=18, icon="store",
+dict(num=1, slug="lab-01-launch-harbour-and-co", phase=1, topic=1, lu="LU1", minutes=18, icon="store",
      short="Launch the store",
      title="Launch Harbour & Co — WooCommerce Plus an AI-Designed Homepage",
      hook="Install WooCommerce, run the wizard, then let ChatGPT design the homepage you publish.",
-     lo="LO1 · A1, K1 (with A6)",
+     lo="ELO1 · A1, K1 (with A6)",
      objective="Set up and monitor a WooCommerce CMS so it follows the store's guidelines, policies and permissions (A1, K1).",
      scenario=("Rachel Lim has a WordPress site and a studio shop, but no online store. Today you install WooCommerce, "
                "set Singapore dollars and 9% GST the way her accountant wants, give her shop manager the right role, "
@@ -136,11 +136,11 @@ dict(num=1, slug="lab-01-launch-harbour-and-co", phase=1, topic=2, lu="LU1", min
      pp=1),
 
 # ====================================================================== LAB 2
-dict(num=2, slug="lab-02-ai-product-photos-and-copy", phase=1, topic=3, lu="LU2", minutes=9, icon="camera",
+dict(num=2, slug="lab-02-ai-product-photos-and-copy", phase=1, topic=2, lu="LU2", minutes=9, icon="camera",
      short="AI product photos & copy",
      title="Shoot and Write a Product with AI",
      hook="ChatGPT makes the product photo and writes the copy. You publish the Classic Cotton T-Shirt.",
-     lo="LO2 · A6, K2, K4",
+     lo="ELO2a · A6, K2",
      objective="Edit and curate product web content on the WooCommerce CMS (A6, K2, K4).",
      scenario=("Harbour & Co's best-seller, the Classic Cotton T-Shirt, has no photo and no copy. A photo shoot costs "
                "S$800 and takes a week. You have nine minutes and ChatGPT. Generate an on-brand product photo, write the "
@@ -217,11 +217,11 @@ dict(num=2, slug="lab-02-ai-product-photos-and-copy", phase=1, topic=3, lu="LU2"
      pp=2),
 
 # ====================================================================== LAB 3
-dict(num=3, slug="lab-03-ai-builds-the-catalogue", phase=1, topic=3, lu="LU2", minutes=9, icon="layers",
+dict(num=3, slug="lab-03-ai-builds-the-catalogue", phase=1, topic=2, lu="LU2", minutes=9, icon="layers",
      short="AI builds the catalogue",
      title="Let AI Build the New-Season Catalogue",
      hook="Rachel's WhatsApp notes become a WooCommerce CSV. Import it, add the polo's six variations, link the up-sells.",
-     lo="LO3 · A4, K2, K4",
+     lo="ELO2b · A4, K4",
      objective="Ensure smooth maintenance and consistent bulk updates of the product catalogue (A4, K2, K4).",
      scenario=("The Resort Linen pieces arrive next week. Rachel's product details are scattered WhatsApp messages. "
                "Typing four products by hand invites typos in SKUs and prices. ChatGPT turns her notes into an "
@@ -305,11 +305,11 @@ dict(num=3, slug="lab-03-ai-builds-the-catalogue", phase=1, topic=3, lu="LU2", m
      pp=3),
 
 # ====================================================================== LAB 4
-dict(num=4, slug="lab-04-ai-policies-payments-shipping", phase=1, topic=4, lu="LU3", minutes=18, icon="shield",
+dict(num=4, slug="lab-04-ai-policies-payments-shipping", phase=1, topic=3, lu="LU3", minutes=18, icon="shield",
      short="Policies, payments & shipping",
      title="AI Drafts the Policies, You Switch On Payments and Shipping",
      hook="ChatGPT drafts the privacy, returns, shipping and payment pages. You make the checkout keep every promise.",
-     lo="LO4 · A3, K3 (with A1, K1)",
+     lo="ELO3 · A3, K3 (with A1, K1)",
      objective="Recommend and configure payment and shipping methods that improve customer experience (A3, K3).",
      scenario=("Customers will not pay a store that hides its rules. Harbour & Co needs four pages before launch — Privacy "
                "Policy (Singapore PDPA), Returns & Refunds, Shipping & Delivery and Payment Methods — and a checkout that "
@@ -390,11 +390,11 @@ dict(num=4, slug="lab-04-ai-policies-payments-shipping", phase=1, topic=4, lu="L
      pp=4),
 
 # ====================================================================== LAB 5
-dict(num=5, slug="lab-05-orders-refunds-ai-replies", phase=1, topic=5, lu="LU4", minutes=18, icon="clipboard",
+dict(num=5, slug="lab-05-orders-refunds-ai-replies", phase=1, topic=4, lu="LU4", minutes=18, icon="clipboard",
      short="Orders, refunds & AI replies",
      title="Run a Day of Orders — Refund, Restock, Reply with AI",
      hook="Take an order with WELCOME10, refund a damaged item with restocking, and send a reply ChatGPT drafted.",
-     lo="LO5 · A5, K5",
+     lo="ELO4 · A5, K5",
      objective="Highlight and resolve issues related to sales, stock, refunds and promotions (A5, K5).",
      scenario=("Launch morning. Tan Wei Ling orders a polo and a tote using the welcome coupon, then emails: the tote's "
                "strap stitching came loose. Daniel is off sick, so you run the shop: process the order, refund the tote "
@@ -469,11 +469,11 @@ dict(num=5, slug="lab-05-orders-refunds-ai-replies", phase=1, topic=5, lu="LU4",
      pp=5),
 
 # ====================================================================== LAB 6
-dict(num=6, slug="lab-06-ai-seo", phase=2, topic=7, lu="LU5", minutes=9, icon="search",
+dict(num=6, slug="lab-06-ai-seo", phase=2, topic=5, lu="LU5", minutes=9, icon="search",
      short="SEO with AI",
      title="Get Found — AI Writes the SEO, You Approve It",
      hook="Keywords from ChatGPT, meta titles under 60 characters, descriptions under 155, alt text on every image.",
-     lo="LO6 · A2, K6 (with A4, A6)",
+     lo="ELO5 · A2, K6 (with A4, A6)",
      objective="Maintain web content that search engines and AI answers can find, and set the search metrics you will track (A4, A6, K2).",
      scenario=("The store works, but nobody can find it. 'Linen shirt singapore' should land on Harbour & Co, not a "
                "marketplace. You ask ChatGPT for buyer keywords, map one keyword to each page, write meta titles and "
@@ -548,11 +548,11 @@ dict(num=6, slug="lab-06-ai-seo", phase=2, topic=7, lu="LU5", minutes=9, icon="s
      pp=6),
 
 # ====================================================================== LAB 7
-dict(num=7, slug="lab-07-ai-digital-marketing", phase=3, topic=7, lu="LU5", minutes=9, icon="megaphone",
+dict(num=7, slug="lab-07-ai-digital-marketing", phase=3, topic=5, lu="LU5", minutes=9, icon="megaphone",
      short="Digital marketing with AI",
      title="Launch the Resort Linen Drop — Social, Newsletter, Results",
      hook="AI writes the posts and the newsletter; RESORT15 and UTM tags prove which one sold.",
-     lo="LO6 · A2, K6, K7 (with A5, A6)",
+     lo="ELO5 · A2, K6, K7 (with A5, A6)",
      objective="Develop and review the metrics that measure whether the store and its campaign are performing (A2, K6, K7).",
      scenario=("The Resort Linen Drop goes live today. Rachel wants an Instagram post, a Facebook post and a newsletter "
                "— and proof of what worked. You create the RESORT15 coupon, ask ChatGPT for the posts, the post image and "

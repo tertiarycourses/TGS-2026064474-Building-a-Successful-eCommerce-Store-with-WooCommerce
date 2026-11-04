@@ -23,23 +23,12 @@ BRAND = RGBColor(0x1F, 0x6F, 0xEB); GREY = RGBColor(0x55, 0x5B, 0x66); WHITE = R
 HEADER_FILL = "21201C"; TOPIC_FILL = "F6E7DF"; BREAK_FILL = "FFF4E5"; LUNCH_FILL = "FDE9D9"; ASSESS_FILL = "E8F7EE"; LAB_FILL = "E6F2F1"; ADMIN_FILL = "F3F1EB"
 KIND_FILL = {"topic": TOPIC_FILL, "break": BREAK_FILL, "lunch": LUNCH_FILL, "assess": ASSESS_FILL, "admin": ADMIN_FILL, "lab": LAB_FILL}
 
-# slide ranges per section (first slide of each block → the slide before the next block)
-_order = sorted(((v, k) for k, v in MARK.items() if k != "end"))
-def srange(key):
-    starts = [v for v, _ in _order]; v = MARK[key]
-    nxt = min([s for s in starts if s > v] + [MARK["end"]])
-    return f"Slides {v}–{nxt - 1}"
-def slides_for(text, kind):
-    if kind == "lab":
-        n = int(text.split("Lab ")[1].split(":")[0]); return srange(f"lab{n}") + f", labs/{LABS[n - 1]['slug']}/"
-    if kind == "topic":
-        t = int(text.split("Topic ")[1][0])
-        if t == 3 and "Variable products" in text: return srange("t3b")
-        return srange(f"t{t}") if f"t{t}" in MARK else ""
-    if kind == "assess": return "PP v16.1 + OQ question bank"
-    if "Briefing" in text or "summary" in text: return srange("wrap") + ", " + srange("assess")
-    if text.startswith("Learning outcomes") or text.startswith("Welcome"): return f"Slides 1–{MARK['t1'] - 1}"
-    return "QR"
+def slides_for(text, kind):                    # shared with the FG (course_data.slide_range)
+    return C.slide_range(text, kind, MARK, LABS)
+def sub_slides(n):
+    order = sorted(v for k, v in MARK.items() if k != "end"); v = MARK[f"s{n}"]
+    e = min([s for s in order if s > v] + [MARK['end']]) - 1
+    return f"{v}–{e}" if e > v else f"{v}"
 
 doc = Document()
 doc.styles["Normal"].font.name = "Arial"; doc.styles["Normal"].font.size = Pt(11)
@@ -84,7 +73,8 @@ grid(["Item", "Detail"], [
     ("Trainer", C.TRAINER)], [1.8, 4.9])
 
 H("Learning Outcomes", 1)
-doc.add_paragraph("On completion of this course, learners will be able to:")
+p = doc.add_paragraph(); p.add_run("Terminal Learning Outcome (TLO): ").bold = True; p.add_run(C.TLO)
+doc.add_paragraph("Enabling Learning Outcomes (ELOs), as approved in the Course Proposal — on completion of this course, learners will be able to:")
 bullets(C.LEARNING_OUTCOMES)
 
 H(f"Skills Framework Mapping (TSC {C.TSC_CODE} {C.TSC_TITLE})", 1)
@@ -94,13 +84,25 @@ doc.add_paragraph()
 grid(["Code", "Knowledge (assessed by Oral Questioning)"], C.KNOWLEDGE, [0.7, 6.0])
 
 H("Learning Units (approved Course Proposal)", 1)
-grid(["LU", "Learning unit", "Topics", "Labs", "TSC", "Classroom", "Hands-on"],
-     [(u["lu"], u["title"], ", ".join(f"Topic {t}" for t in u["topics"]), ", ".join(f"Lab {l}" for l in u["labs"]),
-       ", ".join(u["codes"]), "60 min", "18 min") for u in C.LUS], [0.5, 1.8, 1.0, 0.9, 1.2, 0.7, 0.7], size=9)
+grid(["LU", "Learning unit = Topic", "ELO", "Labs", "TSC", "Classroom", "Hands-on"],
+     [(u["lu"], f"Topic {u['topics'][0]} — {u['title']}", u["elo"], ", ".join(str(l) for l in u["labs"]),
+       ", ".join(u["codes"]), "60 min", "18 min") for u in C.LUS], [0.45, 2.15, 0.75, 0.5, 1.1, 0.95, 0.85], size=9)
 p = doc.add_paragraph(); r = p.add_run(
     "Each LU's 60 classroom minutes include its topic time plus its share of the welcome, attendance, briefing and tea-break "
     "time (85 min across the day). The 18 hands-on minutes per LU are exactly the lab rows below; the build asserts both.")
 r.italic = True; r.font.size = Pt(9); r.font.color.rgb = GREY
+
+H("Topics and Sub-topics", 1)
+doc.add_paragraph("Each topic is one Course Proposal learning unit. Its sub-topics are the CP topic list, in CP order; the sub-topics "
+                  "marked 'Added' carry the Generative-AI content of this course. The AI column is what each sub-topic adds to the "
+                  "Harbour & Co store.")
+rows_ = []; fills_ = []
+for tp in C.TOPICS:
+    rows_.append((f"T{tp['num']}", f"Topic {tp['num']} — {tp['title']}  ({tp['lu']} · {tp['elo']} · {tp['codes']})", "", "", "")); fills_.append(TOPIC_FILL)
+    for st in tp["subtopics"]:
+        labs_ = "".join(f"  → Lab {n}" for n in st["labs"])
+        rows_.append((st["n"], st["title"], "CP" if st["cp"] else "Added", st["ai"] + labs_, sub_slides(st["n"]))); fills_.append(None)
+grid(["#", "Sub-topic", "Source", "AI angle / lab", "Slides"], rows_, [0.5, 2.6, 0.6, 2.3, 0.7], size=8.5, fills=fills_)
 
 H("Assessment", 1)
 bullets([C.ASSESSMENT["practical"], C.ASSESSMENT["oral"],
@@ -142,7 +144,7 @@ for d in C.DISCUSSIONS:
 H("Instructional Methods", 1)
 bullets(["Lecture — trainer-led explanation of concepts with visual slides.",
          "Didactic questioning — the trainer poses questions to check and deepen understanding.",
-         "Facilitated discussion — learners apply Topics 2, 4 and 6 to their own organisation.",
+         "Facilitated discussion — learners apply Topics 1, 3 and 5 to their own organisation.",
          "Demonstration — the trainer demonstrates each WordPress, WooCommerce and ChatGPT step before learners attempt it.",
          "Hands-on practical — learners complete Labs 1–7 on their own demo store, using ChatGPT for every AI step."])
 
