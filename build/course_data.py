@@ -367,7 +367,8 @@ def slide_range(text, kind, MARK, labs):
         if "discussion" in text: out += ", " + rng(f"d{m.group(1)}", f"d{m.group(1)}")
         return out
     if kind == "assess": return "PP + OQ papers"
-    if "Briefing" in text or "summary" in text: return "Slides " + rng("wrap", "wrap") + ", " + rng("assess", "assess")
+    if "Briefing" in text or "summary" in text:
+        return "Slides " + rng("wrap", "wrap") + ", " + rng("assess", "assess") + f", Briefing {MARK['briefing']}"
     if text.startswith("Learning outcomes") or text.startswith("Welcome"): return f"Slides 1–{MARK['t1'] - 1}"
     return "QR"
 

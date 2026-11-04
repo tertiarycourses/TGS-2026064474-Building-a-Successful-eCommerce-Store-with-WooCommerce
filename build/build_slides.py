@@ -263,7 +263,9 @@ for i, tp in enumerate(C.TOPICS):
     y += h + 0.1
 text(s, 0.6, 6.55, 12.1, 0.3, "Sub-topics are the Course Proposal topic list, in order.  ✦ = Generative-AI sub-topic added by this course.", 10.5, MUTED, autofit=False)
 def _short(t):   # session label for the slide: topic name, or the activity up to its first ';' — never cut mid-word
-    if t.startswith("Topic") and ":" in t: return t.split(":")[0]
+    if t.startswith("Topic"):   # topic name only: drop the detail after ':' / ';' and any long parenthetical
+        t = t.split(":")[0].split(";")[0]
+        return re.sub(r" \([^)]*\)", "", t) if len(t) > 110 else t
     return t.split(";")[0].split(" — ")[0] if t.startswith("Practical") or t.startswith("Oral") else t.split(";")[0]
 _sched = [(f"{a}–{b}", _short(t), lu or "—") for a, b, m, k, t, lu in C.SCHEDULE[1]]
 _lunch = next(i for i, r in enumerate(C.SCHEDULE[1]) if r[3] == "lunch")
