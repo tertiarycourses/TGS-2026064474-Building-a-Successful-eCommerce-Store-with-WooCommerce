@@ -60,20 +60,18 @@ LAB_CONCEPTS = {
         "UTM tags (source, medium, campaign) plus a campaign coupon attribute each sale to a channel.",
         "A useful metric is actionable, comparable over time, attributable and tied to a decision."],
 }
-LAB_SHOTS = {1: ("harbour-home.png", "The Harbour & Co homepage after Lab 1 (docker test store)."),
-             2: ("harbour-product.png", "A finished product page after Lab 2."),
-             3: ("harbour-products-admin.png", "Products > All Products after Lab 3: imported products, the polo's price range, the category hierarchy."),
-             4: ("harbour-checkout.png", "Checkout after Lab 4: delivery options, PayNow / bank transfer and the privacy / terms notice."),
-             5: ("harbour-order-refund.png", "The order screen after Lab 5: coupon, restocked refund and the note to the customer."),
-             6: ("harbour-aioseo.png", "AIOSEO Settings after Lab 6: SERP Preview, Product Title and Meta Description."),
-             7: ("harbour-analytics-coupons.png", "Analytics > Coupons after Lab 7: the campaign coupon with its orders.")}
+LAB_SHOTS = {1: ("harbour-home.png", "The Harbour & Co homepage after Lab 1 (docker test store) — the PP Task 1 screenshot."),
+             2: ("harbour-products-admin.png", "Products > All Products after Lab 2: the AI-photographed T-shirt, imported products, the polo's price range, the category hierarchy — the PP Task 2 screenshot."),
+             3: ("harbour-checkout.png", "Checkout after Lab 3: delivery options, PayNow / bank transfer and the privacy / terms notice — the PP Task 3 screenshot."),
+             4: ("harbour-order-refund.png", "The order screen after Lab 4: coupon, restocked refund and the note to the customer — the PP Task 4 screenshot."),
+             5: ("harbour-analytics-coupons.png", "Analytics > Coupons after Lab 5: the campaign coupon with its orders — the PP Task 5 screenshot.")}
 
 # ------------------------------------------------------------------ content
 h1("Introduction")
 p(f"This Learner Guide accompanies the WSQ course {C.TITLE} ({C.COURSE_CODE}), conducted by {C.ORG}. It is a one-day "
   f"(8-hour) course mapped to the Skills Framework TSC {C.TSC_TITLE} ({C.TSC_CODE}, Level 4).")
 p("You will build one online store from an empty WordPress site, with Generative AI as your co-worker: set the store up "
-  "(Labs 1–5), get it found in search (Lab 6), and market its launch (Lab 7). AI drafts the homepage, product photos and copy, "
+  "(Labs 1–4), then get it found in search and market its launch (Lab 5) — one lab per topic. AI drafts the homepage, product photos and copy, "
   "the catalogue CSV, the policies, the SEO and the campaign; you check every fact and approve anything public.")
 p("This guide holds the full step-by-step instructions and every prompt. Each lab also has its own folder (labs/lab-NN-…/) "
   "with an instructions PDF, COPY-PROMPTS.txt, data, product assets and templates. Keep this guide for the assessment — it is open book.")
@@ -93,7 +91,7 @@ h1("How This Course Is Assessed")
 bullets([C.ASSESSMENT["practical"], C.ASSESSMENT["oral"],
          "Open book: you may refer to the course slides, this Learner Guide and approved materials.", C.ASSESSMENT["note"],
          "An appeal process is available if you disagree with the assessment outcome."])
-p("The Practical Performance asks for eight screenshots of work you complete in the labs — keep your demo site as it is after Lab 7:")
+p("The Practical Performance has five tasks, one per topic. Each is ONE screenshot of the result of that topic's lab — keep your demo site as it is after Lab 5:")
 table(["PP task", "From", "Your screenshot shows"], [(f"Task {t['n']} — {t['title']}", f"Lab {t['lab']}", t["shot"]) for t in PP_TASKS])
 
 h1("Skills Framework Mapping")
@@ -141,6 +139,8 @@ def lab_section(L):
     h3("Lab files"); table(["File", "What it is"], L["kit"])
     h3("Step by step")
     for i, st in enumerate(L["steps"], 1):
+        if L["split"] and i in (1, L["split"] + 1):
+            h3(f"Part {'A' if i == 1 else 'B'} — {L['part_titles'][0 if i == 1 else 1]}")
         p(f"{i}. {st['title']} — {st.get('where', '')}")
         if st.get("body"): p(st["body"])
         if st.get("value"): code(st["value"])
@@ -171,7 +171,7 @@ for t in C.TOPICS:
 
 h1("Putting It Together — One Store, End to End")
 bullets([f"Lab {L['num']} — {L['title']}: {L['check']}" for L in LABS])
-note("If you can repeat these seven checkpoints on your own store, you are ready for the Practical Performance and the Oral Questioning.")
+note("If you can repeat these five checkpoints on your own store, you are ready for the Practical Performance and the Oral Questioning.")
 
 h1("Rebuild the Store at Home")
 p("The course repository has a docker/ folder that builds the finished Harbour & Co store on your own computer with the same plugins and data:")

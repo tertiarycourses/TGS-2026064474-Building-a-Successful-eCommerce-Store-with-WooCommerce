@@ -92,7 +92,7 @@ CATALOGUE = [
          keyword="cotton cap singapore", meta_title="Washed Cotton Cap in Harbour Navy | Harbour & Co",
          meta_desc="Six-panel washed cotton twill cap with a pre-curved brim and adjustable strap. One size, Harbour Navy. S$19.90 from Harbour & Co.",
          alt="Navy washed cotton cap with a curved brim on a sand background"),
-    # -------- core range shipped in harbour-co-products.csv (Lab 3)
+    # -------- core range shipped in harbour-co-products.csv (Lab 2, Part B)
     dict(name="Linen Summer Shirt", sku="LINEN-SHIRT-001", regular="49.90", sale="", cat="Apparel > Shirts",
          tags="linen, summer, breathable", stock=40, weight="0.25", art="shirt", colour="#DCE7E5", lab=3, csv="core",
          fabric="100% linen", fit="Regular fit", care="Machine wash cold, iron while damp",
@@ -133,7 +133,7 @@ CATALOGUE = [
          keyword="leather belt singapore", meta_title="Full-Grain Leather Belt | Harbour & Co Singapore",
          meta_desc="3.5 cm full-grain leather belt with a brushed-steel buckle, sizes 30–38 inch. Ages well, wipes clean. S$32.90 from Harbour & Co.",
          alt="Brown full-grain leather belt with brushed-steel buckle, coiled"),
-    # -------- new season: learners ask ChatGPT to turn SUPPLIER_NOTES into this CSV (Lab 3)
+    # -------- new season: learners ask ChatGPT to turn SUPPLIER_NOTES into this CSV (Lab 2, Part B)
     dict(name="Resort Linen Camp Shirt", sku="RESORT-SHIRT-001", regular="59.90", sale="", cat="Apparel > Shirts",
          tags="linen, resort, breathable", stock=30, weight="0.25", art="resort", colour="#F2E8D8", alt_colour="#5FA8A0", lab=3, csv="new",
          fabric="100% European linen, 150 gsm", fit="Relaxed camp-collar fit", care="Machine wash cold, line dry",
@@ -186,7 +186,7 @@ SUPPLIER_NOTES = """SUPPLIER NOTES — Resort Linen Drop (from Rachel's WhatsApp
 all prices incl GST. tags: linen/resort stuff should be tagged "resort" so we can promo them
 """
 
-KEYWORD_SEEDS = """KEYWORD SEEDS — Harbour & Co (Lab 6)
+KEYWORD_SEEDS = """KEYWORD SEEDS — Harbour & Co (Lab 5, Part A)
 =====================================
 Market          Singapore, English-language search
 Pages to rank   Home page · Resort Linen Camp Shirt · Linen Wide-Leg Trousers · Classic Cotton T-Shirt
@@ -196,7 +196,7 @@ Intent wanted   transactional (ready to buy) and commercial (comparing options)
 Competitors     do NOT name or target competitor brand names
 """
 
-CAMPAIGN_BRIEF = f"""CAMPAIGN BRIEF — {C.CAMPAIGN['name']} (Lab 7)
+CAMPAIGN_BRIEF = f"""CAMPAIGN BRIEF — {C.CAMPAIGN['name']} (Lab 5, Part B)
 =========================================
 Goal           Sell the four Resort Linen pieces in the first 14 days after launch.
 Offer          {C.CAMPAIGN['coupon']} — 15% off the Resort Linen pieces · 14 days · one use per customer

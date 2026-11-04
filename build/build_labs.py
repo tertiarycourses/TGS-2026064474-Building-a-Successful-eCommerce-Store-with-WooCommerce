@@ -70,7 +70,15 @@ def art():
 def kit(L, ld, IM):
     d = lambda *p: os.path.join(ld, *p)
     write(d("data", "brand-brief.txt"), M.BRAND_BRIEF)
-    n = L["num"]
+    for n in L["parts"]: part_kit(n, d, IM)
+    # every file the PDF lists must exist
+    for rel, _ in L["kit"]:
+        assert os.path.exists(d(rel.rstrip("/"))), f"lab {L['num']}: kit file missing {rel}"
+    return sorted(os.path.relpath(f, ld) for f in glob.glob(os.path.join(ld, "**", "*"), recursive=True)
+                  if os.path.isfile(f) and not f.endswith(".pdf") and "/plugin/harbour-co-toolkit/" not in f)
+
+def part_kit(n, d, IM):
+    """Files for one source part (the v16.2 lab numbering: 1–7)."""
     if n == 1:
         write(d("data", "store-setup-sheet.txt"), M.STORE_SETUP_SHEET)
         write(d("templates", "harbour-home.html"), K.HOME_HTML)
@@ -126,11 +134,6 @@ def kit(L, ld, IM):
         os.makedirs(d("assets", "images"), exist_ok=True)
         for name in ("social-resort-linen-1080.jpg", "newsletter-header.jpg"):
             shutil.copy(IM[name], d("assets", "images", name))
-    # every file the PDF lists must exist
-    for rel, _ in L["kit"]:
-        assert os.path.exists(d(rel.rstrip("/"))), f"lab {n}: kit file missing {rel}"
-    return sorted(os.path.relpath(f, ld) for f in glob.glob(os.path.join(ld, "**", "*"), recursive=True)
-                  if os.path.isfile(f) and not f.endswith(".pdf") and "/plugin/harbour-co-toolkit/" not in f)
 
 # ------------------------------------------------------------------ text outputs
 def prompts_of(L):
@@ -182,7 +185,6 @@ def login_table():
 def lab_html(L, files):
     ph, phs = PHASE[L["phase"]]
     prev = "" if L["num"] == 1 else f"<li>The Harbour &amp; Co store from Labs 1–{L['num'] - 1} on your demo site.</li>"
-    pp = next(t for t in PP_TASKS if t["lab"] == L["num"])
     pp_more = [t for t in PP_TASKS if t["lab"] == L["num"]]
     p = [f"<!doctype html><html lang='en'><head><meta charset='utf-8'><title>Lab {L['num']} — {e(L['title'])}</title><style>{CSS}</style></head><body>",
          f"<div class='cover'><p class='k'>{C.COURSE_CODE} · Phase {L['phase']} · {e(ph)} · Topic {L['topic']} · {L['lu']} · {L['minutes']} min</p>",
@@ -203,6 +205,8 @@ def lab_html(L, files):
          "".join(f"<tr><td><code>{e(f)}</code></td><td>{e(d)}</td></tr>" for f, d in L["kit"]) + "</table>",
          "<h2 class='pb'>Step by step</h2>"]
     for i, st in enumerate(L["steps"], 1):
+        if L["split"] and i in (1, L["split"] + 1):
+            p.append(f"<h2>Part {'A' if i == 1 else 'B'} — {e(L['part_titles'][0 if i == 1 else 1])}</h2>")
         p.append(f"<div class='step'><h3>{i}. {e(st['title'])}</h3><p class='where'>{e(st.get('where', ''))}</p>")
         if st.get("body"): p.append(f"<p>{e(st['body'])}</p>")
         if st.get("value"): p.append(f"<div class='val'>{e(st['value'])}</div>")
@@ -276,7 +280,7 @@ pre{{background:var(--code);color:var(--codefg);padding:12px 14px;border-radius:
 #status{{position:fixed;bottom:16px;right:16px;background:#21201C;color:#fff;padding:8px 14px;border-radius:8px;opacity:0;transition:opacity .2s}}#status.on{{opacity:1}}
 </style></head><body><main class="wrap" id="top">
 <p class="k">{C.COURSE_CODE} · {e(C.SHORT_TITLE)} · {C.VERSION}</p><h1>Lab Prompts — Harbour &amp; Co</h1>
-<p class="meta">Seven connected labs for one Singapore fashion label: set the store up with GenAI (Labs 1–5) → get found in search (Lab 6) → market the launch (Lab 7).
+<p class="meta">Five connected labs, one per topic, for one Singapore fashion label: set the store up with GenAI (Labs 1–4) → get found in search and market the launch (Lab 5).
 Pick your lab, click <b>Copy</b>, paste into ChatGPT, and check every answer before it goes on your store. Works offline from the downloaded course folder.</p>
 <nav aria-label="Labs">{nav}</nav>{''.join(secs)}<p class="meta" style="font-size:13px">{e(FOOT)}</p></main><div id="status" role="status" aria-live="polite"></div>
 <script>

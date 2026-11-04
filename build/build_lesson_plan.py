@@ -147,7 +147,7 @@ bullets(["Lecture — trainer-led explanation of concepts with visual slides.",
          "Didactic questioning — the trainer poses questions to check and deepen understanding.",
          "Facilitated discussion — learners apply Topics 1, 3 and 5 to their own organisation.",
          "Demonstration — the trainer demonstrates each WordPress, WooCommerce and ChatGPT step before learners attempt it.",
-         "Hands-on practical — learners complete Labs 1–7 on their own demo store, using ChatGPT for every AI step."])
+         "Hands-on practical — learners complete Labs 1–5, one per topic, on their own demo store, using ChatGPT for every AI step."])
 
 H("Resources Required", 1)
 bullets(["Classroom with projector or large screen, whiteboard and reliable Wi-Fi; one laptop per learner with a modern browser.",

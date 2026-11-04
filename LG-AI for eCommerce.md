@@ -1,6 +1,6 @@
 # AI for eCommerce — Learner Guide
 
-**WSQ Course Code:** TGS-2026064474  |  **Conducted by:** Tertiary Infotech Academy Pte Ltd (UEN 201200696W)  |  **Version v16.2 · 4 November 2026**
+**WSQ Course Code:** TGS-2026064474  |  **Conducted by:** Tertiary Infotech Academy Pte Ltd (UEN 201200696W)  |  **Version v16.3 · 4 November 2026**
 
 ## Contents
 
@@ -21,8 +21,6 @@
 - [Topic 02 — Manage Products with AI  (LU2 · ELO2a, ELO2b · A6, K2, A4, K4)](#topic-02--manage-products-with-ai--lu2--elo2a-elo2b--a6-k2-a4-k4)
   - [2.1 Adding and Managing Products](#21-adding-and-managing-products)
   - [2.2 Adding Product Images and Galleries](#22-adding-product-images-and-galleries)
-  - [Key Concepts for Lab 2](#key-concepts-for-lab-2)
-  - [Lab 2 — Shoot and Write a Product with AI](#lab-2--shoot-and-write-a-product-with-ai)
   - [2.3 Variable Product](#23-variable-product)
   - [2.4 Product Shipping Classes](#24-product-shipping-classes)
   - [2.5 Managing Product Categories, Tags and Attributes](#25-managing-product-categories-tags-and-attributes)
@@ -31,33 +29,31 @@
   - [2.8 Product CSV Importer and Exporter](#28-product-csv-importer-and-exporter)
   - [2.9 WooCommerce Customizer](#29-woocommerce-customizer)
   - [2.10 WooCommerce Blocks](#210-woocommerce-blocks)
-  - [Key Concepts for Lab 3](#key-concepts-for-lab-3)
-  - [Lab 3 — Let AI Build the New-Season Catalogue](#lab-3--let-ai-build-the-new-season-catalogue)
+  - [Key Concepts for Lab 2](#key-concepts-for-lab-2)
+  - [Lab 2 — Shoot, Write and Import the New-Season Catalogue with AI](#lab-2--shoot-write-and-import-the-new-season-catalogue-with-ai)
 - [Topic 03 — Manage Payments and Shipping with AI  (LU3 · ELO3 · A3, K3)](#topic-03--manage-payments-and-shipping-with-ai--lu3--elo3--a3-k3)
   - [3.1 Payment Methods](#31-payment-methods)
   - [3.2 Shipping Options](#32-shipping-options)
   - [3.3 Store Policies Drafted with AI](#33-store-policies-drafted-with-ai)
-  - [Key Concepts for Lab 4](#key-concepts-for-lab-4)
-  - [Lab 4 — AI Drafts the Policies, You Switch On Payments and Shipping](#lab-4--ai-drafts-the-policies-you-switch-on-payments-and-shipping)
+  - [Key Concepts for Lab 3](#key-concepts-for-lab-3)
+  - [Lab 3 — AI Drafts the Policies, You Switch On Payments and Shipping](#lab-3--ai-drafts-the-policies-you-switch-on-payments-and-shipping)
   - [Activity — Discussion — Recommend Payment and Shipping for Customer Experience  (15 minutes)](#activity--discussion--recommend-payment-and-shipping-for-customer-experience--15-minutes)
 - [Topic 04 — Manage Sales with AI  (LU4 · ELO4 · A5, K5)](#topic-04--manage-sales-with-ai--lu4--elo4--a5-k5)
   - [4.1 Manage Orders and Issues](#41-manage-orders-and-issues)
   - [4.2 Manage Refund](#42-manage-refund)
   - [4.3 Manage Coupon and Promotion](#43-manage-coupon-and-promotion)
   - [4.4 Customer Replies Drafted with AI](#44-customer-replies-drafted-with-ai)
-  - [Key Concepts for Lab 5](#key-concepts-for-lab-5)
-  - [Lab 5 — Run a Day of Orders — Refund, Restock, Reply with AI](#lab-5--run-a-day-of-orders--refund-restock-reply-with-ai)
+  - [Key Concepts for Lab 4](#key-concepts-for-lab-4)
+  - [Lab 4 — Run a Day of Orders — Refund, Restock, Reply with AI](#lab-4--run-a-day-of-orders--refund-restock-reply-with-ai)
 - [Topic 05 — Manage Store Performance with AI  (LU5 · ELO5 · A2, K6, K7)](#topic-05--manage-store-performance-with-ai--lu5--elo5--a2-k6-k7)
   - [5.1 Sales Reports](#51-sales-reports)
   - [5.2 Dashboard Widgets](#52-dashboard-widgets)
   - [5.3 Google Analytics Integration](#53-google-analytics-integration)
   - [Activity — Discussion — Metrics to Measure Store Performance  (15 minutes)](#activity--discussion--metrics-to-measure-store-performance--15-minutes)
   - [5.4 Search Performance: SEO in the Age of AI Search](#54-search-performance-seo-in-the-age-of-ai-search)
-  - [Key Concepts for Lab 6](#key-concepts-for-lab-6)
-  - [Lab 6 — Get Found — AI Writes the SEO, You Approve It](#lab-6--get-found--ai-writes-the-seo-you-approve-it)
   - [5.5 Campaign Performance: AI Marketing That Measures Itself](#55-campaign-performance-ai-marketing-that-measures-itself)
-  - [Key Concepts for Lab 7](#key-concepts-for-lab-7)
-  - [Lab 7 — Launch the Resort Linen Drop — Social, Newsletter, Results](#lab-7--launch-the-resort-linen-drop--social-newsletter-results)
+  - [Key Concepts for Lab 5](#key-concepts-for-lab-5)
+  - [Lab 5 — Get Found, Then Launch the Resort Linen Drop — SEO, Social, Results](#lab-5--get-found-then-launch-the-resort-linen-drop--seo-social-results)
 - [Putting It Together — One Store, End to End](#putting-it-together--one-store-end-to-end)
 - [Rebuild the Store at Home](#rebuild-the-store-at-home)
 - [Glossary](#glossary)
@@ -67,7 +63,7 @@
 
 This Learner Guide accompanies the WSQ course AI for eCommerce (TGS-2026064474), conducted by Tertiary Infotech Academy Pte Ltd. It is a one-day (8-hour) course mapped to the Skills Framework TSC Content Management System Utilisation (RET-CIE-4002-1.1, Level 4).
 
-You will build one online store from an empty WordPress site, with Generative AI as your co-worker: set the store up (Labs 1–5), get it found in search (Lab 6), and market its launch (Lab 7). AI drafts the homepage, product photos and copy, the catalogue CSV, the policies, the SEO and the campaign; you check every fact and approve anything public.
+You will build one online store from an empty WordPress site, with Generative AI as your co-worker: set the store up (Labs 1–4), then get it found in search and market its launch (Lab 5) — one lab per topic. AI drafts the homepage, product photos and copy, the catalogue CSV, the policies, the SEO and the campaign; you check every fact and approve anything public.
 
 This guide holds the full step-by-step instructions and every prompt. Each lab also has its own folder (labs/lab-NN-…/) with an instructions PDF, COPY-PROMPTS.txt, data, product assets and templates. Keep this guide for the assessment — it is open book.
 
@@ -93,32 +89,29 @@ The course has five topics, one for each learning unit of the approved Course Pr
 | Topic | Sub-topics | Labs |
 |---|---|---|
 | Topic 1 — Overview of AI for eCommerce Store (LU1 · ELO1) | 1.1 Generative AI Tools for WooCommerce; 1.2 Setup WooCommerce CMS; 1.3 Configure WooCommerce Themes; 1.4 WooCommerce Settings and Options | Lab 1 |
-| Topic 2 — Manage Products with AI (LU2 · ELO2a, ELO2b) | 2.1 Adding and Managing Products; 2.2 Adding Product Images and Galleries; 2.3 Variable Product; 2.4 Product Shipping Classes; 2.5 Managing Product Categories, Tags and Attributes; 2.6 Digital/Downloadable Product Handling; 2.7 Set up Related Products, Up-Sells and Cross-Sells; 2.8 Product CSV Importer and Exporter; 2.9 WooCommerce Customizer; 2.10 WooCommerce Blocks | Lab 2, Lab 3 |
-| Topic 3 — Manage Payments and Shipping with AI (LU3 · ELO3) | 3.1 Payment Methods; 3.2 Shipping Options; 3.3 Store Policies Drafted with AI | Lab 4 |
-| Topic 4 — Manage Sales with AI (LU4 · ELO4) | 4.1 Manage Orders and Issues; 4.2 Manage Refund; 4.3 Manage Coupon and Promotion; 4.4 Customer Replies Drafted with AI | Lab 5 |
-| Topic 5 — Manage Store Performance with AI (LU5 · ELO5) | 5.1 Sales Reports; 5.2 Dashboard Widgets; 5.3 Google Analytics Integration; 5.4 Search Performance: SEO in the Age of AI Search; 5.5 Campaign Performance: AI Marketing That Measures Itself | Lab 6, Lab 7 |
+| Topic 2 — Manage Products with AI (LU2 · ELO2a, ELO2b) | 2.1 Adding and Managing Products; 2.2 Adding Product Images and Galleries; 2.3 Variable Product; 2.4 Product Shipping Classes; 2.5 Managing Product Categories, Tags and Attributes; 2.6 Digital/Downloadable Product Handling; 2.7 Set up Related Products, Up-Sells and Cross-Sells; 2.8 Product CSV Importer and Exporter; 2.9 WooCommerce Customizer; 2.10 WooCommerce Blocks | Lab 2 |
+| Topic 3 — Manage Payments and Shipping with AI (LU3 · ELO3) | 3.1 Payment Methods; 3.2 Shipping Options; 3.3 Store Policies Drafted with AI | Lab 3 |
+| Topic 4 — Manage Sales with AI (LU4 · ELO4) | 4.1 Manage Orders and Issues; 4.2 Manage Refund; 4.3 Manage Coupon and Promotion; 4.4 Customer Replies Drafted with AI | Lab 4 |
+| Topic 5 — Manage Store Performance with AI (LU5 · ELO5) | 5.1 Sales Reports; 5.2 Dashboard Widgets; 5.3 Google Analytics Integration; 5.4 Search Performance: SEO in the Age of AI Search; 5.5 Campaign Performance: AI Marketing That Measures Itself | Lab 5 |
 
 
 ## How This Course Is Assessed
 
-- Practical Performance (PP) — 75 minutes, open book, individual. Eight screenshot tasks drawn from Labs 1–7. Covers A1–A6.
+- Practical Performance (PP) — 75 minutes, open book, individual. Five screenshot tasks, one per topic, each from that topic's lab (Labs 1–5). Covers A1–A6.
 - Oral Questioning (OQ) — 15 minutes, open book, conducted 1:1. Covers K1–K7.
 - Open book: you may refer to the course slides, this Learner Guide and approved materials.
 - A minimum of 75% attendance is required to be eligible for assessment and funding.
 - An appeal process is available if you disagree with the assessment outcome.
 
-The Practical Performance asks for eight screenshots of work you complete in the labs — keep your demo site as it is after Lab 7:
+The Practical Performance has five tasks, one per topic. Each is ONE screenshot of the result of that topic's lab — keep your demo site as it is after Lab 5:
 
 | PP task | From | Your screenshot shows |
 |---|---|---|
 | Task 1 — Launch the storefront | Lab 1 | ONE screenshot of your store's front page in the browser, showing the AI-designed homepage, the site address of your demo site, and at least one product price in S$. |
-| Task 2 — Publish an AI-created product | Lab 2 | ONE screenshot of the live product page showing the AI product photo, the short description, the price and the category. |
-| Task 3 — Maintain the catalogue in bulk | Lab 3 | ONE screenshot of Products > All Products showing the variable product (with its price range) and the CSV-imported products in parent > child categories. |
-| Task 4 — Make checkout keep the store's promises | Lab 4 | ONE screenshot of the checkout page showing the shipping options, the payment methods and the privacy / terms link at checkout. |
-| Task 5 — Resolve a sales issue | Lab 5 | ONE screenshot of the order's edit page (WooCommerce > Orders) showing the coupon, the refund and the order notes. |
-| Task 6 — Optimise a product for search | Lab 6 | ONE screenshot of the product's AIOSEO Settings > Appearance tab showing the SERP Preview, the Product Title and the Meta Description with their counters. |
-| Task 7 — Create the campaign social post | Lab 7 | ONE screenshot of your social media post (published, scheduled, or in templates/social-post-mockup.html). |
-| Task 8 — Measure the campaign | Lab 7 | ONE screenshot of Analytics > Coupons (or Analytics > Orders) for the current period showing your campaign coupon and its order. |
+| Task 2 — Build the catalogue with AI | Lab 2 | ONE screenshot of Products > All Products showing your AI-photographed product (with its image thumbnail), the CSV-imported products, the variable product with its price range, and parent > child categories. |
+| Task 3 — Make checkout keep the store's promises | Lab 3 | ONE screenshot of the checkout page showing the shipping options, the payment methods and the privacy / terms link at checkout. |
+| Task 4 — Resolve a sales issue | Lab 4 | ONE screenshot of the order's edit page (WooCommerce > Orders) showing the coupon, the refund and the order notes. |
+| Task 5 — Measure the campaign | Lab 5 | ONE screenshot of Analytics > Coupons (or Analytics > Orders) for the current period showing your campaign coupon and its order. |
 
 
 ## Skills Framework Mapping
@@ -178,11 +171,9 @@ The trainer assigns each learner one demo WordPress site. Open its /wp-admin pag
 
 Harbour & Co is a Singapore fashion label selling breathable city wear — linen shirts, polos, tees, skirts, trousers and accessories — from a studio shop at 71 Ayer Rajah Crescent. The founder, Rachel Lim, wants to sell online before the Resort Linen season launches. You are her eCommerce lead for the day: set the store up with Generative AI, get it found in search, then market the launch.
 
-- Phase 1 · Set up the store with GenAI (Labs 1–5) — WooCommerce, an AI-designed homepage, AI product photos and copy, an AI-built catalogue, AI-drafted policies, and the orders that follow.
+- Phase 1 · Set up the store with GenAI (Labs 1–4) — WooCommerce, an AI-designed homepage, AI product photos and copy, an AI-built catalogue, AI-drafted policies, and the orders that follow.
 
-- Phase 2 · Get found — SEO with GenAI (Lab 6) — Keyword research, meta titles, meta descriptions and alt text, written by AI and applied in All in One SEO.
-
-- Phase 3 · Get customers — digital marketing with GenAI (Lab 7) — Social posts, a MailPoet newsletter and a tracked campaign coupon — then the numbers that prove it worked.
+- Phase 2 · Get found and get customers with GenAI (Lab 5) — Keyword research and meta text applied in All in One SEO, then social posts, a MailPoet newsletter and a tracked campaign coupon — and the numbers that prove it worked.
 
 **The brand brief — attach it to every ChatGPT chat**
 
@@ -460,9 +451,9 @@ Username: daniel.koh · Email: daniel.koh@harbourandco.example · Role: Shop man
 - Step 11 · YOU · Add the logo and the main menu
 - Step 12 · YOU · Give the shop manager the right role
 
-![The Harbour & Co homepage after Lab 1 (docker test store).](assets/screenshots/harbour-home.png)
+![The Harbour & Co homepage after Lab 1 (docker test store) — the PP Task 1 screenshot.](assets/screenshots/harbour-home.png)
 
-*The Harbour & Co homepage after Lab 1 (docker test store).*
+*The Harbour & Co homepage after Lab 1 (docker test store) — the PP Task 1 screenshot.*
 
 **Checkpoint**
 
@@ -534,168 +525,6 @@ With AI: AI flat-lay photos and fact-checked AI copy.
 - Alt text — Colour, product and setting in plain words, for screen readers and image search.
 
 
-### Key Concepts for Lab 2
-
-- A simple product carries the title, long and short descriptions, price, SKU, stock, category, tags and images.
-- Prompt the photo with composition, background, light and what to leave out (text, logos, people).
-- AI copy is a draft: keep only facts the spec sheet proves; delete banned or unprovable claims.
-- Alt text describes the image for screen readers and image search.
-
-
-### Lab 2 — Shoot and Write a Product with AI
-
-Phase 1 · 9 minutes · ELO2a · A6, K2 · folder labs/lab-02-ai-product-photos-and-copy/
-
-ChatGPT makes the product photo and writes the copy. You publish the Classic Cotton T-Shirt.
-
-Objective: Edit and curate product web content on the WooCommerce CMS (A6, K2, K4).
-
-**The business scenario**
-
-Harbour & Co's best-seller, the Classic Cotton T-Shirt, has no photo and no copy. A photo shoot costs S$800 and takes a week. You have nine minutes and ChatGPT. Generate an on-brand product photo, write the description from the spec sheet, and publish the product.
-
-**You will deliver**
-
-- An AI-generated product photo that follows the brand photography rules
-- A short description (under 30 words) and a long description written by AI, checked by you
-- The Classic Cotton T-Shirt published: S$29.90, sale S$24.90, SKU, stock 50, category, tags, image, alt text
-
-**Who does what**
-
-- AI does — ChatGPT generates the product photo and drafts the short and long descriptions.
-- You decide — You reject any photo or sentence that breaks the brand brief, and you enter the facts (price, SKU, stock) yourself.
-
-**Plugins and themes**
-
-- WooCommerce (from Lab 1) — Already active
-
-**Lab files**
-
-| File | What it is |
-|---|---|
-| data/brand-brief.txt | Brand voice and photography rules |
-| data/product-spec-TSHIRT-CLASSIC-001.txt | The facts AI must use — fabric, fit, care, price |
-| templates/product-description-template.html | The long-description structure (hook · fabric & fit · size guide · care) |
-| assets/images/TSHIRT-CLASSIC-001.jpg | Starter image — use it if image generation is slow |
-| assets/images/CAP-COTTON-001.jpg | Starter image for the stretch challenge |
-| assets/descriptions/TSHIRT-CLASSIC-001.txt | Reference copy — compare after you write yours |
-
-**Step by step**
-
-1. Generate the product photo — ChatGPT (chatgpt.com) — a new chat
-
-Attach data/brand-brief.txt and data/product-spec-TSHIRT-CLASSIC-001.txt, then paste the prompt. Download the image you like.
-
-```text
-ROLE: You are a fashion product photographer.
-CONTEXT: Harbour & Co (brand brief attached) sells the Classic Cotton T-Shirt (spec attached): a white, relaxed-fit 180 gsm combed-cotton tee.
-TASK: Create ONE square (1:1) product photo for the online store.
-CONSTRAINTS: Flat lay, viewed from directly above, on a warm sand (#EFE6D8) linen background. Soft daylight from the left, gentle shadow, no harsh flash. The tee is neatly folded at the sleeves. No people, no text, no logos, no props except one small sprig of green leaves in a corner.
-FORMAT: Generate the image.
-```
-
-✓ Expected: A square, on-brand flat-lay photo. If it takes too long, use assets/images/TSHIRT-CLASSIC-001.jpg.
-
-2. Write the descriptions from the facts — Same ChatGPT chat
-
-```text
-ROLE: You are Harbour & Co's copywriter.
-CONTEXT: Use ONLY the facts in the attached product spec and the voice rules in the brand brief.
-TASK: Write (a) a product SHORT description of at most 30 words, and (b) a LONG description that follows this structure: a 2-sentence hook; 'Fabric & fit'; 'Size guide' as a small table S–XL with chest width in cm from the spec; 'Care'.
-CONSTRAINTS: Use British spelling. Prices in S$ including 9% GST. Do not invent facts, reviews, awards or sustainability claims. No claims about cooling, sweat or sustainability.
-FORMAT: Two headed sections: SHORT DESCRIPTION and LONG DESCRIPTION (Markdown).
-```
-
-✓ Expected: Copy that only uses spec facts. Compare with assets/descriptions/TSHIRT-CLASSIC-001.txt.
-
-3. Fact-check before you paste — You
-
-Read every sentence against the spec. Delete adjectives the brief bans and any fact you cannot find in the spec. This check is the content guideline a CMS policy enforces.
-
-```text
-✓ fabric 180 gsm combed cotton   ✓ relaxed unisex fit   ✓ pre-shrunk   ✗ 'cooling'   ✗ 'eco-friendly'
-```
-
-4. Create the product — Products > Add new product
-
-Enter the title, paste the LONG description into the editor and the SHORT description into 'Product short description'.
-
-```text
-Title: Classic Cotton T-Shirt
-```
-
-5. Price, SKU and stock — Product data > General / Inventory / Shipping
-
-Leave the type as Simple product. Enter the prices, then the SKU; tick the stock-tracking box and set the quantity. Add weight.
-
-```text
-Regular price 29.90 · Sale price 24.90
-SKU TSHIRT-CLASSIC-001 · Track stock quantity ✓ · Quantity 50
-Weight 0.2 kg · Dimensions 30 × 20 × 2 cm
-```
-
-6. Category and tags — Product categories / Product tags (right sidebar)
-
-Add the category Apparel, then a child category Shirts under it, and tick Shirts. Add three tags.
-
-```text
-Category: Apparel > Shirts   ·   Tags: cotton, unisex, casual
-```
-
-7. Product image and alt text — Product image > Set product image
-
-Upload your AI photo. In the Media panel fill Alternative Text with a plain description a screen reader can read — this also feeds image search in Lab 6.
-
-```text
-Alt text: White Harbour & Co classic cotton t-shirt laid flat on a sand background
-```
-
-8. Publish and view it as a customer — Publish > View product
-
-Publish, then open the product in a private window. Check photo, price, short description, tabs, category and tags.
-
-✓ Expected: S$29.90 struck through, S$24.90 sale price, your photo and copy, Apparel > Shirts in the breadcrumb.
-
-**Prompt Playbook — step → prompt → step → prompt**
-
-- Step 1 · AI PROMPT · Generate the product photo
-- Step 2 · AI PROMPT · Write the descriptions from the facts
-- Step 3 · YOU · Fact-check before you paste
-- Step 4 · YOU · Create the product
-- Step 5 · YOU · Price, SKU and stock
-- Step 6 · YOU · Category and tags
-- Step 7 · YOU · Product image and alt text
-- Step 8 · YOU · Publish and view it as a customer
-
-![A finished product page after Lab 2.](assets/screenshots/harbour-product.png)
-
-*A finished product page after Lab 2.*
-
-**Checkpoint**
-
-The product page shows your AI photo, the short description beside it, S$24.90 sale price and the Apparel > Shirts category.
-
-- ☐ The product photo is AI-generated (or the starter image) and follows the brand photo rules
-- ☐ Short description ≤ 30 words; long description uses only spec facts
-- ☐ Regular S$29.90, sale S$24.90, SKU TSHIRT-CLASSIC-001, stock 50
-- ☐ Category Apparel > Shirts and tags cotton, unisex, casual
-- ☐ Alt text filled on the product image
-
-**Troubleshooting**
-
-| Symptom | Fix |
-|---|---|
-| ChatGPT refuses or is slow to make images | Use the starter image in assets/images/ and continue — the copy step does not depend on it. |
-| The image has text or a logo on it | Reply: 'Regenerate with no text, no logos, nothing printed on the shirt.' |
-| The sale price does not show | Check the sale price is lower than the regular price and that no sale schedule dates are set in the future. |
-
-**Stretch challenge**
-
-Repeat for the Cotton Cap (CAP-COTTON-001, S$19.90, Accessories) and ask ChatGPT for three photo variations — pick the one that best matches the brief.
-
-> **Note:** PP Task 2: ONE screenshot of the live product page showing the AI product photo, the short description, the price and the category.
-
-
 ### 2.3 Variable Product
 
 With AI: One polo, every size and colour.
@@ -763,47 +592,54 @@ With AI: Put products in any page.
 - Cart and Checkout blocks — The block-based cart and checkout that new stores use by default.
 
 
-### Key Concepts for Lab 3
+### Key Concepts for Lab 2
 
-- Variable products carry attributes used for variations; every variation needs its own price.
-- Categories are hierarchical (Apparel > Shirts); tags are flat; up-sells show on the product page, cross-sells in the cart.
-- The CSV importer needs exact headers; for a first import leave 'Update existing products' unticked — it skips new SKUs.
-- AI can turn messy notes into a CSV, but you check every SKU, price and stock figure before importing.
+- A simple product carries the title, long and short descriptions, price, SKU, stock, category, tags and images.
+- Prompt the photo with composition, background, light and what to leave out (text, logos, people).
+- AI copy is a draft: keep only facts the spec sheet proves; delete banned or unprovable claims.
+- Alt text describes the image for screen readers and image search.
 
 
-### Lab 3 — Let AI Build the New-Season Catalogue
+### Lab 2 — Shoot, Write and Import the New-Season Catalogue with AI
 
-Phase 1 · 9 minutes · ELO2b · A4, K4 · folder labs/lab-03-ai-builds-the-catalogue/
+Phase 1 · 18 minutes · ELO2a, ELO2b · A6, K2, A4, K4 · folder labs/lab-02-ai-product-catalogue/
 
-Rachel's WhatsApp notes become a WooCommerce CSV. Import it, add the polo's six variations, link the up-sells.
+ChatGPT shoots the T-shirt photo, writes its copy and turns Rachel's notes into an import-ready CSV. You check every fact.
 
-Objective: Ensure smooth maintenance and consistent bulk updates of the product catalogue (A4, K2, K4).
+Objective: Edit and curate product web content (A6, K2) and keep the catalogue consistent through bulk updates (A4, K4) on the WooCommerce CMS.
 
 **The business scenario**
 
-The Resort Linen pieces arrive next week. Rachel's product details are scattered WhatsApp messages. Typing four products by hand invites typos in SKUs and prices. ChatGPT turns her notes into an import-ready CSV; you import it with the core range, build the Premium Polo's size and colour variations, and link up-sells so customers see the next-best item.
+Harbour & Co's best-seller, the Classic Cotton T-Shirt, has no photo and no copy, and the Resort Linen pieces arrive next week as scattered WhatsApp notes. A photo shoot costs S$800 and takes a week. In Part A ChatGPT shoots and writes the T-shirt and you publish it. In Part B ChatGPT turns Rachel's notes into an import-ready CSV; you import it with the core range, build the Premium Polo's variations and link up-sells.
 
 **You will deliver**
 
-- harbour-co-new-season.csv generated by AI from the supplier notes and checked by you
-- Nine products imported by CSV into Apparel > Shirts, Apparel > Bottoms, Apparel > Outerwear and Accessories
-- The Premium Polo Shirt as a variable product: 3 sizes × 2 colours = 6 priced, stocked variations
+- The Classic Cotton T-Shirt with an AI photo and fact-checked AI copy: S$29.90, sale S$24.90, SKU, stock, category, alt text
+- harbour-co-new-season.csv, generated by AI from the supplier notes and checked by you
+- Nine products imported by CSV into Apparel > Shirts / Bottoms / Outerwear and Accessories
+- The Premium Polo as a variable product: 3 sizes × 2 colours = 6 priced variations
 - Up-sell and cross-sell links on the Classic Cotton T-Shirt
 
 **Who does what**
 
-- AI does — ChatGPT converts messy notes into a CSV with WooCommerce's exact column headers.
-- You decide — You check SKUs, prices and stock against the notes before importing — the importer will not.
+- AI does — ChatGPT generates the product photo, drafts the descriptions and converts messy notes into a CSV with WooCommerce's exact column headers.
+- You decide — You reject any photo or sentence that breaks the brand brief, and check every SKU, price and stock figure before it goes live — the importer will not.
 
 **Plugins and themes**
 
+- WooCommerce (from Lab 1) — Already active
 - WooCommerce product CSV importer — Built in — Products > All Products > Import
 
 **Lab files**
 
 | File | What it is |
 |---|---|
-| data/brand-brief.txt | Brand brief |
+| data/brand-brief.txt | Brand voice and photography rules |
+| data/product-spec-TSHIRT-CLASSIC-001.txt | The facts AI must use — fabric, fit, care, price |
+| templates/product-description-template.html | The long-description structure (hook · fabric & fit · size guide · care) |
+| assets/images/TSHIRT-CLASSIC-001.jpg | Starter image — use it if image generation is slow |
+| assets/images/CAP-COTTON-001.jpg | Starter image for the stretch challenge |
+| assets/descriptions/TSHIRT-CLASSIC-001.txt | Reference copy — compare after you write yours |
 | data/supplier-notes.txt | Rachel's WhatsApp notes for the four new-season products |
 | data/harbour-co-products.csv | Core range — five products, ready to import |
 | data/harbour-co-new-season-reference.csv | Reference answer — import this if your AI CSV fails |
@@ -813,7 +649,85 @@ The Resort Linen pieces arrive next week. Rachel's product details are scattered
 
 **Step by step**
 
-1. Turn the supplier notes into a CSV — ChatGPT (chatgpt.com) — a new chat
+**Part A — Shoot and Write a Product with AI**
+
+1. Generate the product photo — ChatGPT (chatgpt.com) — a new chat
+
+Attach data/brand-brief.txt and data/product-spec-TSHIRT-CLASSIC-001.txt, then paste the prompt. Download the image you like.
+
+```text
+ROLE: You are a fashion product photographer.
+CONTEXT: Harbour & Co (brand brief attached) sells the Classic Cotton T-Shirt (spec attached): a white, relaxed-fit 180 gsm combed-cotton tee.
+TASK: Create ONE square (1:1) product photo for the online store.
+CONSTRAINTS: Flat lay, viewed from directly above, on a warm sand (#EFE6D8) linen background. Soft daylight from the left, gentle shadow, no harsh flash. The tee is neatly folded at the sleeves. No people, no text, no logos, no props except one small sprig of green leaves in a corner.
+FORMAT: Generate the image.
+```
+
+✓ Expected: A square, on-brand flat-lay photo. If it takes too long, use assets/images/TSHIRT-CLASSIC-001.jpg.
+
+2. Write the descriptions from the facts — Same ChatGPT chat
+
+```text
+ROLE: You are Harbour & Co's copywriter.
+CONTEXT: Use ONLY the facts in the attached product spec and the voice rules in the brand brief.
+TASK: Write (a) a product SHORT description of at most 30 words, and (b) a LONG description that follows this structure: a 2-sentence hook; 'Fabric & fit'; 'Size guide' as a small table S–XL with chest width in cm from the spec; 'Care'.
+CONSTRAINTS: Use British spelling. Prices in S$ including 9% GST. Do not invent facts, reviews, awards or sustainability claims. No claims about cooling, sweat or sustainability.
+FORMAT: Two headed sections: SHORT DESCRIPTION and LONG DESCRIPTION (Markdown).
+```
+
+✓ Expected: Copy that only uses spec facts. Compare with assets/descriptions/TSHIRT-CLASSIC-001.txt.
+
+3. Fact-check before you paste — You
+
+Read every sentence against the spec. Delete adjectives the brief bans and any fact you cannot find in the spec. This check is the content guideline a CMS policy enforces.
+
+```text
+✓ fabric 180 gsm combed cotton   ✓ relaxed unisex fit   ✓ pre-shrunk   ✗ 'cooling'   ✗ 'eco-friendly'
+```
+
+4. Create the product — Products > Add new product
+
+Enter the title, paste the LONG description into the editor and the SHORT description into 'Product short description'.
+
+```text
+Title: Classic Cotton T-Shirt
+```
+
+5. Price, SKU and stock — Product data > General / Inventory / Shipping
+
+Leave the type as Simple product. Enter the prices, then the SKU; tick the stock-tracking box and set the quantity. Add weight.
+
+```text
+Regular price 29.90 · Sale price 24.90
+SKU TSHIRT-CLASSIC-001 · Track stock quantity ✓ · Quantity 50
+Weight 0.2 kg · Dimensions 30 × 20 × 2 cm
+```
+
+6. Category and tags — Product categories / Product tags (right sidebar)
+
+Add the category Apparel, then a child category Shirts under it, and tick Shirts. Add three tags.
+
+```text
+Category: Apparel > Shirts   ·   Tags: cotton, unisex, casual
+```
+
+7. Product image and alt text — Product image > Set product image
+
+Upload your AI photo. In the Media panel fill Alternative Text with a plain description a screen reader can read — this also feeds image search in Lab 5.
+
+```text
+Alt text: White Harbour & Co classic cotton t-shirt laid flat on a sand background
+```
+
+8. Publish and view it as a customer — Publish > View product
+
+Publish, then open the product in a private window. Check photo, price, short description, tabs, category and tags.
+
+✓ Expected: S$29.90 struck through, S$24.90 sale price, your photo and copy, Apparel > Shirts in the breadcrumb.
+
+**Part B — Let AI Build the New-Season Catalogue**
+
+9. Turn the supplier notes into a CSV — ChatGPT (chatgpt.com) — a new chat
 
 Attach data/supplier-notes.txt and data/brand-brief.txt, then paste the prompt.
 
@@ -828,7 +742,7 @@ FORMAT: One CSV code block only, then a table listing each SKU with its price an
 
 ✓ Expected: Four rows. Save the code block as harbour-co-new-season.csv (UTF-8).
 
-2. Check the CSV against the notes — You (a spreadsheet or text editor)
+10. Check the CSV against the notes — You (a spreadsheet or text editor)
 
 Compare each SKU, price, sale price, stock and category with the notes. Fix mistakes in the file, not in ChatGPT.
 
@@ -839,19 +753,19 @@ SKIRT-MIDI-001 54.90 / sale 46.90 · 25
 BAG-RATTAN-001 45.90 · 20 · Accessories
 ```
 
-3. Import the core range — Products > All Products > Import
+11. Import the core range — Products > All Products > Import
 
 Choose data/harbour-co-products.csv, click Continue, review the column mapping, then Run the importer.
 
 ✓ Expected: 'Import complete! 5 products imported.'
 
-4. Import your AI-generated CSV — Products > All Products > Import
+12. Import your AI-generated CSV — Products > All Products > Import
 
 Repeat with harbour-co-new-season.csv. If the importer rejects it, import data/harbour-co-new-season-reference.csv instead and compare the two files to see why.
 
 ✓ Expected: 4 products imported; Apparel > Bottoms is created automatically.
 
-5. Create the variable polo — Products > Add new product
+13. Create the variable polo — Products > Add new product
 
 Title Premium Polo Shirt. In Product data change Simple product to Variable product.
 
@@ -859,7 +773,7 @@ Title Premium Polo Shirt. In Product data change Simple product to Variable prod
 Title: Premium Polo Shirt   ·   Product data: Variable product   ·   Category: Apparel > Shirts
 ```
 
-6. Add Size and Colour attributes — Product data > Attributes
+14. Add Size and Colour attributes — Product data > Attributes
 
 Add a custom attribute Size, then Colour. Tick 'Used for variations' on both and Save attributes.
 
@@ -868,7 +782,7 @@ Size:  S | M | L
 Colour:  Black | White
 ```
 
-7. Generate and price the six variations — Product data > Variations
+15. Generate and price the six variations — Product data > Variations
 
 Click Generate variations. Expand each one and enter its SKU, price and stock (see data/polo-variations.csv). Set the default form values to M / Black. Publish.
 
@@ -879,7 +793,7 @@ POLO-S-WHT 39.90 · POLO-M-WHT 39.90 · POLO-L-WHT 41.90   ·   Stock 25 each
 
 ✓ Expected: The product page shows S$39.90 – S$41.90 and Size / Colour dropdowns.
 
-8. Link up-sells and cross-sells — Classic Cotton T-Shirt > Product data > Linked Products
+16. Link up-sells and cross-sells — Classic Cotton T-Shirt > Product data > Linked Products
 
 Up-sell the more premium polo on the product page; cross-sell the cap and tote in the cart. Update.
 
@@ -887,7 +801,7 @@ Up-sell the more premium polo on the product page; cross-sell the cap and tote i
 Upsells: Premium Polo Shirt   ·   Cross-sells: Cotton Cap, Canvas Tote Bag
 ```
 
-9. Ask AI for a catalogue audit — Same ChatGPT chat
+17. Ask AI for a catalogue audit — Same ChatGPT chat
 
 Export the catalogue (Products > All Products > Export > Generate CSV), attach the file and paste the prompt.
 
@@ -902,24 +816,37 @@ FORMAT: A table: SKU · problem · fix. Then the three fixes that matter most fo
 
 **Prompt Playbook — step → prompt → step → prompt**
 
-- Step 1 · AI PROMPT · Turn the supplier notes into a CSV
-- Step 2 · YOU · Check the CSV against the notes
-- Step 3 · YOU · Import the core range
-- Step 4 · YOU · Import your AI-generated CSV
-- Step 5 · YOU · Create the variable polo
-- Step 6 · YOU · Add Size and Colour attributes
-- Step 7 · YOU · Generate and price the six variations
-- Step 8 · YOU · Link up-sells and cross-sells
-- Step 9 · AI PROMPT · Ask AI for a catalogue audit
+- Step 1 · AI PROMPT · Generate the product photo
+- Step 2 · AI PROMPT · Write the descriptions from the facts
+- Step 3 · YOU · Fact-check before you paste
+- Step 4 · YOU · Create the product
+- Step 5 · YOU · Price, SKU and stock
+- Step 6 · YOU · Category and tags
+- Step 7 · YOU · Product image and alt text
+- Step 8 · YOU · Publish and view it as a customer
+- Step 9 · AI PROMPT · Turn the supplier notes into a CSV
+- Step 10 · YOU · Check the CSV against the notes
+- Step 11 · YOU · Import the core range
+- Step 12 · YOU · Import your AI-generated CSV
+- Step 13 · YOU · Create the variable polo
+- Step 14 · YOU · Add Size and Colour attributes
+- Step 15 · YOU · Generate and price the six variations
+- Step 16 · YOU · Link up-sells and cross-sells
+- Step 17 · AI PROMPT · Ask AI for a catalogue audit
 
-![Products > All Products after Lab 3: imported products, the polo's price range, the category hierarchy.](assets/screenshots/harbour-products-admin.png)
+![Products > All Products after Lab 2: the AI-photographed T-shirt, imported products, the polo's price range, the category hierarchy — the PP Task 2 screenshot.](assets/screenshots/harbour-products-admin.png)
 
-*Products > All Products after Lab 3: imported products, the polo's price range, the category hierarchy.*
+*Products > All Products after Lab 2: the AI-photographed T-shirt, imported products, the polo's price range, the category hierarchy — the PP Task 2 screenshot.*
 
 **Checkpoint**
 
-All Products lists 11 products, the polo shows S$39.90 – S$41.90, and Apparel has Shirts, Bottoms and Outerwear under it.
+All Products lists 11 products with your AI-photographed Classic Cotton T-Shirt among them, the polo shows S$39.90 – S$41.90, and Apparel has Shirts, Bottoms and Outerwear under it.
 
+- ☐ The product photo is AI-generated (or the starter image) and follows the brand photo rules
+- ☐ Short description ≤ 30 words; long description uses only spec facts
+- ☐ Regular S$29.90, sale S$24.90, SKU TSHIRT-CLASSIC-001, stock 50
+- ☐ Category Apparel > Shirts and tags cotton, unisex, casual
+- ☐ Alt text filled on the product image
 - ☐ Nine CSV-imported products plus the T-shirt and polo appear in All Products
 - ☐ Categories: Apparel > Shirts, Apparel > Bottoms, Apparel > Outerwear and Accessories
 - ☐ The polo has six variations, each with SKU, price and stock
@@ -929,17 +856,20 @@ All Products lists 11 products, the polo shows S$39.90 – S$41.90, and Apparel 
 
 | Symptom | Fix |
 |---|---|
+| ChatGPT refuses or is slow to make images | Use the starter image in assets/images/ and continue — the copy step does not depend on it. |
+| The image has text or a logo on it | Reply: 'Regenerate with no text, no logos, nothing printed on the shirt.' |
+| The sale price does not show | Check the sale price is lower than the regular price and that no sale schedule dates are set in the future. |
 | Importer: 'Invalid file type' | Save as .csv (UTF-8). In Excel use 'CSV UTF-8 (Comma delimited)'. |
 | Columns land in the wrong fields | On the mapping screen choose the right WooCommerce field for each column, or fix the header spelling. |
 | 'Import complete' but 0 products imported | You ticked 'Update existing products'. That option only updates SKUs already in the store and skips new ones — untick it for a first import. |
 | A variation is missing from the dropdown | Every variation needs its own price. Expand it and enter the Regular price. |
-| Cotton Cap is not in the cross-sell search | Create it first (Lab 2 challenge) or pick another accessory. |
+| Cotton Cap is not in the cross-sell search | Create it first (the stretch challenge) or pick another accessory. |
 
 **Stretch challenge**
 
-Add the starter images to the nine imported products and ask ChatGPT to write a 2-line category description for Apparel > Bottoms.
+Repeat for the Cotton Cap (CAP-COTTON-001, S$19.90, Accessories) and ask ChatGPT for three photo variations — pick the one that best matches the brief.
 
-> **Note:** PP Task 3: ONE screenshot of Products > All Products showing the variable product (with its price range) and the CSV-imported products in parent > child categories.
+> **Note:** PP Task 2: ONE screenshot of Products > All Products showing your AI-photographed product (with its image thumbnail), the CSV-imported products, the variable product with its price range, and parent > child categories.
 
 
 ## Topic 03 — Manage Payments and Shipping with AI  (LU3 · ELO3 · A3, K3)
@@ -975,17 +905,17 @@ Added to this course: Privacy, returns, shipping and payment pages in minutes.
 - Not legal advice — The owner reviews and signs off every policy before it is published.
 
 
-### Key Concepts for Lab 4
+### Key Concepts for Lab 3
 
-- Customers read four pages before paying: Privacy (PDPA), Returns & Refunds, Shipping & Delivery, Payment Methods.
-- Offline payments (PayNow / bank transfer, pay at pickup) hold the order until payment is confirmed.
-- A shipping zone holds methods: flat rate, free shipping above a minimum, local pickup.
-- Shipping costs are entered excluding tax — enter 4.59 (taxable) to charge S$5.00.
+- Variable products carry attributes used for variations; every variation needs its own price.
+- Categories are hierarchical (Apparel > Shirts); tags are flat; up-sells show on the product page, cross-sells in the cart.
+- The CSV importer needs exact headers; for a first import leave 'Update existing products' unticked — it skips new SKUs.
+- AI can turn messy notes into a CSV, but you check every SKU, price and stock figure before importing.
 
 
-### Lab 4 — AI Drafts the Policies, You Switch On Payments and Shipping
+### Lab 3 — AI Drafts the Policies, You Switch On Payments and Shipping
 
-Phase 1 · 18 minutes · ELO3 · A3, K3 (with A1, K1) · folder labs/lab-04-ai-policies-payments-shipping/
+Phase 1 · 18 minutes · ELO3 · A3, K3 (with A1, K1) · folder labs/lab-03-ai-policies-payments-shipping/
 
 ChatGPT drafts the privacy, returns, shipping and payment pages. You make the checkout keep every promise.
 
@@ -1119,9 +1049,9 @@ Add the T-shirt to the cart, go to Checkout, enter a Singapore address (fill Cit
 - Step 8 · YOU · Add the Customer care footer menu
 - Step 9 · YOU · Test the checkout as a customer
 
-![Checkout after Lab 4: delivery options, PayNow / bank transfer and the privacy / terms notice.](assets/screenshots/harbour-checkout.png)
+![Checkout after Lab 3: delivery options, PayNow / bank transfer and the privacy / terms notice — the PP Task 3 screenshot.](assets/screenshots/harbour-checkout.png)
 
-*Checkout after Lab 4: delivery options, PayNow / bank transfer and the privacy / terms notice.*
+*Checkout after Lab 3: delivery options, PayNow / bank transfer and the privacy / terms notice — the PP Task 3 screenshot.*
 
 **Checkpoint**
 
@@ -1146,7 +1076,7 @@ Checkout shows three delivery options, two payment methods, and links to the Pri
 
 Ask ChatGPT for Terms and Conditions using the same facts, publish it, and point WooCommerce > Advanced > Terms and conditions at it.
 
-> **Note:** PP Task 4: ONE screenshot of the checkout page showing the shipping options, the payment methods and the privacy / terms link at checkout.
+> **Note:** PP Task 3: ONE screenshot of the checkout page showing the shipping options, the payment methods and the privacy / terms link at checkout.
 
 
 ### Activity — Discussion — Recommend Payment and Shipping for Customer Experience  (15 minutes)
@@ -1207,17 +1137,17 @@ Added to this course: The apology email, with the right refund figure.
 - Send from the order — Order notes > Note to customer emails the reply and keeps it on the record.
 
 
-### Key Concepts for Lab 5
+### Key Concepts for Lab 4
 
-- Order statuses: Pending payment → On hold (bank transfer) → Processing → Completed; Refunded, Cancelled, Failed.
-- Refunds can restock items so inventory stays accurate.
-- Coupons: percentage, fixed cart or fixed product, with minimum spend, usage limits and expiry.
-- A Note to customer on the order emails the reply and keeps it on the record.
+- Customers read four pages before paying: Privacy (PDPA), Returns & Refunds, Shipping & Delivery, Payment Methods.
+- Offline payments (PayNow / bank transfer, pay at pickup) hold the order until payment is confirmed.
+- A shipping zone holds methods: flat rate, free shipping above a minimum, local pickup.
+- Shipping costs are entered excluding tax — enter 4.59 (taxable) to charge S$5.00.
 
 
-### Lab 5 — Run a Day of Orders — Refund, Restock, Reply with AI
+### Lab 4 — Run a Day of Orders — Refund, Restock, Reply with AI
 
-Phase 1 · 18 minutes · ELO4 · A5, K5 · folder labs/lab-05-orders-refunds-ai-replies/
+Phase 1 · 18 minutes · ELO4 · A5, K5 · folder labs/lab-04-orders-refunds-ai-replies/
 
 Take an order with WELCOME10, refund a damaged item with restocking, and send a reply ChatGPT drafted.
 
@@ -1345,9 +1275,9 @@ FORMAT: A table: issue · status · action · reply.
 - Step 7 · YOU · Enter a phone order by hand
 - Step 8 · AI PROMPT · Triage the rest of the inbox with AI
 
-![The order screen after Lab 5: coupon, restocked refund and the note to the customer.](assets/screenshots/harbour-order-refund.png)
+![The order screen after Lab 4: coupon, restocked refund and the note to the customer — the PP Task 4 screenshot.](assets/screenshots/harbour-order-refund.png)
 
-*The order screen after Lab 5: coupon, restocked refund and the note to the customer.*
+*The order screen after Lab 4: coupon, restocked refund and the note to the customer — the PP Task 4 screenshot.*
 
 **Checkpoint**
 
@@ -1371,7 +1301,7 @@ The order shows WELCOME10, a refund for the tote, a stock-increase order note, a
 
 Ask ChatGPT for a polite 'back in stock soon' message, then set the Classic Denim Jacket stock to 0 and check how the product page reports it.
 
-> **Note:** PP Task 5: ONE screenshot of the order's edit page (WooCommerce > Orders) showing the coupon, the refund and the order notes.
+> **Note:** PP Task 4: ONE screenshot of the order's edit page (WooCommerce > Orders) showing the coupon, the refund and the order notes.
 
 
 ## Topic 05 — Manage Store Performance with AI  (LU5 · ELO5 · A2, K6, K7)
@@ -1433,40 +1363,53 @@ Added to this course: AI writes the meta titles, descriptions and alt text.
 - On-page SEO — Meta title ≈ 60 characters (AIOSEO: 600 pixels), meta description ≈ 155, clean URLs, a sitemap and alt text.
 
 
-### Key Concepts for Lab 6
+### 5.5 Campaign Performance: AI Marketing That Measures Itself
 
-- One primary keyword per page; meta title ≈ 60 characters (AIOSEO: 600 pixels), meta description ≈ 155.
-- AI cannot see live search volumes — treat its estimates as guesses and decide yourself.
-- Alt text and an XML sitemap help crawlers find and understand the store.
+Added to this course: Social posts and a newsletter with a coupon and UTM tags.
+
+- One campaign, three channels — Instagram, Facebook and a MailPoet newsletter, each in its own format.
+- UTM tags plus a coupon — utm_source, utm_medium and utm_campaign, plus RESORT15, attribute each sale to a channel.
+- Read the result — Analytics > Coupons and the order's attribution show which channel sold.
 
 
-### Lab 6 — Get Found — AI Writes the SEO, You Approve It
+### Key Concepts for Lab 5
 
-Phase 2 · 9 minutes · ELO5 · A2, K6 (with A4, A6) · folder labs/lab-06-ai-seo/
+- Order statuses: Pending payment → On hold (bank transfer) → Processing → Completed; Refunded, Cancelled, Failed.
+- Refunds can restock items so inventory stays accurate.
+- Coupons: percentage, fixed cart or fixed product, with minimum spend, usage limits and expiry.
+- A Note to customer on the order emails the reply and keeps it on the record.
 
-Keywords from ChatGPT, meta titles under 60 characters, descriptions under 155, alt text on every image.
 
-Objective: Maintain web content that search engines and AI answers can find, and set the search metrics you will track (A4, A6, K2).
+### Lab 5 — Get Found, Then Launch the Resort Linen Drop — SEO, Social, Results
+
+Phase 2 · 18 minutes · ELO5 · A2, K6, K7 (with A3, A4, A6) · folder labs/lab-05-ai-seo-and-campaign/
+
+ChatGPT writes the SEO and the campaign; RESORT15 and UTM tags prove which channel sold.
+
+Objective: Maintain content that search engines and AI answers can find, then develop and review the metrics that show whether the store and its campaign perform (A2, K6, K7).
 
 **The business scenario**
 
-The store works, but nobody can find it. 'Linen shirt singapore' should land on Harbour & Co, not a marketplace. You ask ChatGPT for buyer keywords, map one keyword to each page, write meta titles and descriptions in All in One SEO, fill the alt text, and check the sitemap Google will crawl.
+The store works, but nobody can find it — and the Resort Linen Drop goes live today. In Part A ChatGPT researches buyer keywords and writes the meta titles, descriptions and alt text you apply in All in One SEO. In Part B you create RESORT15, ChatGPT writes the posts, the post image and the newsletter, you tag every link, place a test order through the Instagram link and read the results.
 
 **You will deliver**
 
 - A keyword map: one primary keyword per page, from AI research checked by you
-- Meta title (≤ 60 characters) and meta description (≤ 155 characters) on the home page and three products
-- Alt text on every product image
-- The XML sitemap live at /sitemap.xml
+- Meta titles (≤ 60) and descriptions (≤ 155) on the home page and three products; alt text on every image
+- RESORT15: 15% off the four Resort Linen pieces, 14 days, one use per customer
+- AI-drafted Instagram and Facebook posts and a MailPoet newsletter, every link UTM-tagged
+- A test order through the Instagram link and a one-page results review
 
 **Who does what**
 
-- AI does — ChatGPT researches buyer keywords and writes titles, descriptions and alt text to the character limits.
-- You decide — You choose the keyword for each page and approve the wording — AI cannot see your rankings.
+- AI does — ChatGPT researches keywords, writes meta text to the character limits, drafts the posts, image and newsletter, and analyses the week-1 results.
+- You decide — You choose the keyword for each page, approve every word before it is public, and decide what to change from the numbers.
 
 **Plugins and themes**
 
 - All in One SEO (AIOSEO) — Plugins > Add Plugin > search 'All in One SEO' > Install Now > Activate
+- MailPoet — Plugins > Add Plugin > search 'MailPoet' > Install Now > Activate
+- WooCommerce Analytics — Built in — Analytics > Coupons / Orders
 
 **Lab files**
 
@@ -1477,8 +1420,17 @@ The store works, but nobody can find it. 'Linen shirt singapore' should land on 
 | data/keyword-map-template.csv | Fill in: page · primary keyword · title · description |
 | data/seo-meta-reference.csv | Reference answer for all 12 products |
 | data/product-catalogue.csv | Every product with its short description — context for the prompts |
+| data/campaign-brief.txt | Offer, channels, hashtag, UTM links and KPIs |
+| data/campaign-week1.csv | Mock week-1 results for the AI review |
+| templates/social-post-mockup.html | Open in a browser: load your image, paste your caption, screenshot the post |
+| templates/newsletter-resort-linen.html | Reference newsletter |
+| templates/social-posts-reference.txt | Reference captions |
+| assets/images/social-resort-linen-1080.jpg | Starter post image (1080 × 1080) |
+| assets/images/newsletter-header.jpg | Newsletter header image |
 
 **Step by step**
+
+**Part A — Get Found — AI Writes the SEO, You Approve It**
 
 1. Install All in One SEO — Plugins > Add Plugin
 
@@ -1546,107 +1498,9 @@ Confirm 'Enable Sitemap' is on, then click Open Sitemap. Products, pages and pro
 https://YOUR-SITE/sitemap.xml
 ```
 
-**Prompt Playbook — step → prompt → step → prompt**
+**Part B — Launch the Resort Linen Drop — Social, Newsletter, Results**
 
-- Step 1 · YOU · Install All in One SEO
-- Step 2 · AI PROMPT · Research buyer keywords
-- Step 3 · AI PROMPT · Write the meta titles and descriptions
-- Step 4 · YOU · Apply them to the products
-- Step 5 · YOU · Set the home page meta
-- Step 6 · AI PROMPT · Write alt text for every image
-- Step 7 · YOU · Check the sitemap
-
-![AIOSEO Settings after Lab 6: SERP Preview, Product Title and Meta Description.](assets/screenshots/harbour-aioseo.png)
-
-*AIOSEO Settings after Lab 6: SERP Preview, Product Title and Meta Description.*
-
-**Checkpoint**
-
-The AIOSEO snippet preview for the Resort Linen Camp Shirt shows a keyword-led title under 60 characters and a description under 155.
-
-- ☐ AIOSEO is active
-- ☐ Home page and three products carry keyword-led titles ≤ 60 characters and descriptions ≤ 155
-- ☐ Each of the four pages targets a different primary keyword
-- ☐ Every product image has alt text
-- ☐ /sitemap.xml lists products and pages
-
-**Troubleshooting**
-
-| Symptom | Fix |
-|---|---|
-| No AIOSEO Settings panel on the product | Open Screen Options at the top of the editor and tick AIOSEO Settings. |
-| The snippet preview shows the old title | Click Update, then reload — the preview reads the saved value. |
-| ChatGPT's counts are wrong | Trust AIOSEO's counters: the title must stay under 600 pixels (about 60 characters), the description under 160 characters. |
-
-**Stretch challenge**
-
-Ask ChatGPT for an FAQ block for the Resort Linen Camp Shirt (AEO) and add it to the long description.
-
-> **Note:** PP Task 6: ONE screenshot of the product's AIOSEO Settings > Appearance tab showing the SERP Preview, the Product Title and the Meta Description with their counters.
-
-
-### 5.5 Campaign Performance: AI Marketing That Measures Itself
-
-Added to this course: Social posts and a newsletter with a coupon and UTM tags.
-
-- One campaign, three channels — Instagram, Facebook and a MailPoet newsletter, each in its own format.
-- UTM tags plus a coupon — utm_source, utm_medium and utm_campaign, plus RESORT15, attribute each sale to a channel.
-- Read the result — Analytics > Coupons and the order's attribution show which channel sold.
-
-
-### Key Concepts for Lab 7
-
-- Each channel needs its own format: Instagram caption + image, Facebook post, newsletter subject + preheader.
-- UTM tags (source, medium, campaign) plus a campaign coupon attribute each sale to a channel.
-- A useful metric is actionable, comparable over time, attributable and tied to a decision.
-
-
-### Lab 7 — Launch the Resort Linen Drop — Social, Newsletter, Results
-
-Phase 3 · 9 minutes · ELO5 · A2, K6, K7 (with A5, A6) · folder labs/lab-07-ai-digital-marketing/
-
-AI writes the posts and the newsletter; RESORT15 and UTM tags prove which one sold.
-
-Objective: Develop and review the metrics that measure whether the store and its campaign are performing (A2, K6, K7).
-
-**The business scenario**
-
-The Resort Linen Drop goes live today. Rachel wants an Instagram post, a Facebook post and a newsletter — and proof of what worked. You create the RESORT15 coupon, ask ChatGPT for the posts, the post image and the newsletter, tag every link, place a test order through the Instagram link, and read the results.
-
-**You will deliver**
-
-- RESORT15: 15% off the four Resort Linen pieces, 14 days, one use per customer
-- An Instagram post and a Facebook post (caption, hashtags, image) drafted by AI and approved by you
-- A MailPoet newsletter with UTM-tagged links
-- A test order through the Instagram link showing its source in the order
-- A one-page results review: three metrics, what they mean, what to change
-
-**Who does what**
-
-- AI does — ChatGPT writes the captions, generates the post image, drafts the newsletter and analyses week-1 results.
-- You decide — You approve every word before it is public and decide what to change from the numbers.
-
-**Plugins and themes**
-
-- MailPoet — Plugins > Add Plugin > search 'MailPoet' > Install Now > Activate
-- WooCommerce Analytics — Built in — Analytics > Coupons / Orders
-
-**Lab files**
-
-| File | What it is |
-|---|---|
-| data/brand-brief.txt | Brand brief |
-| data/campaign-brief.txt | Offer, channels, hashtag, UTM links and KPIs |
-| data/campaign-week1.csv | Mock week-1 results for the AI review |
-| templates/social-post-mockup.html | Open in a browser: load your image, paste your caption, screenshot the post |
-| templates/newsletter-resort-linen.html | Reference newsletter |
-| templates/social-posts-reference.txt | Reference captions |
-| assets/images/social-resort-linen-1080.jpg | Starter post image (1080 × 1080) |
-| assets/images/newsletter-header.jpg | Newsletter header image |
-
-**Step by step**
-
-1. Create the RESORT15 coupon — Marketing > Coupons > Add coupon
+8. Create the RESORT15 coupon — Marketing > Coupons > Add coupon
 
 Limit it to the four Resort Linen products and give it a 14-day expiry.
 
@@ -1656,7 +1510,7 @@ Usage restriction > Products: Resort Linen Camp Shirt, Linen Wide-Leg Trousers, 
 Usage limits: Usage limit per user 1
 ```
 
-2. Write the social posts — ChatGPT (chatgpt.com) — a new chat
+9. Write the social posts — ChatGPT (chatgpt.com) — a new chat
 
 Attach data/brand-brief.txt and data/campaign-brief.txt, then paste the prompt.
 
@@ -1670,7 +1524,7 @@ FORMAT: Three headed sections.
 
 ✓ Expected: Three on-brand drafts. Compare with templates/social-posts-reference.txt.
 
-3. Generate the post image — Same ChatGPT chat
+10. Generate the post image — Same ChatGPT chat
 
 ```text
 TASK: Create a square 1080 × 1080 Instagram image for the Resort Linen Drop.
@@ -1679,13 +1533,13 @@ CONSTRAINTS: Flat lay on sand linen: a sand linen camp-collar shirt with a sea-g
 
 ✓ Expected: A square image with clear space. If slow, use assets/images/social-resort-linen-1080.jpg.
 
-4. Mock up the post for approval — templates/social-post-mockup.html (browser)
+11. Mock up the post for approval — templates/social-post-mockup.html (browser)
 
 Open the mock-up, load your image, paste the Instagram caption. This is what Rachel approves — and what you screenshot for the assessment.
 
 ✓ Expected: An Instagram-style post preview with your image, caption and hashtags.
 
-5. Draft the newsletter in MailPoet — MailPoet > Emails > Create > Newsletter
+12. Draft the newsletter in MailPoet — MailPoet > Emails > Create > Newsletter
 
 Ask ChatGPT for the copy, pick a simple template, paste the copy and add the header image. Every button links to the newsletter-tagged URL. Use Preview to view it in the browser — do not send to a real list.
 
@@ -1699,7 +1553,7 @@ CONSTRAINTS: Use British spelling. Prices in S$ including 9% GST. Do not invent 
 FORMAT: Subject, preheader, then the body as plain text with [BUTTON] markers.
 ```
 
-6. Place a test order through the Instagram link — Private browser window
+13. Place a test order through the Instagram link — Private browser window
 
 Open the Instagram-tagged link, add the Resort Linen Camp Shirt, apply RESORT15 and check out.
 
@@ -1709,13 +1563,13 @@ https://YOUR-SITE/product-category/apparel/?utm_source=instagram&utm_medium=soci
 
 ✓ Expected: RESORT15 takes 15% off the shirt only; the order's Order attribution panel shows Source: instagram.
 
-7. Read the campaign numbers — Analytics > Coupons · Analytics > Orders
+14. Read the campaign numbers — Analytics > Coupons · Analytics > Orders
 
 Set the date range to today. Note orders, net sales and discount for RESORT15. Open the order and check its attribution.
 
 ✓ Expected: RESORT15 listed with 1 order and its discounted amount.
 
-8. Ask AI to evaluate week 1 — Same ChatGPT chat
+15. Ask AI to evaluate week 1 — Same ChatGPT chat
 
 Attach data/campaign-week1.csv and paste the prompt.
 
@@ -1731,23 +1585,35 @@ FORMAT: Table: metric · value · criteria met · meaning. Then two recommendati
 
 **Prompt Playbook — step → prompt → step → prompt**
 
-- Step 1 · YOU · Create the RESORT15 coupon
-- Step 2 · AI PROMPT · Write the social posts
-- Step 3 · AI PROMPT · Generate the post image
-- Step 4 · YOU · Mock up the post for approval
-- Step 5 · AI PROMPT · Draft the newsletter in MailPoet
-- Step 6 · YOU · Place a test order through the Instagram link
-- Step 7 · YOU · Read the campaign numbers
-- Step 8 · AI PROMPT · Ask AI to evaluate week 1
+- Step 1 · YOU · Install All in One SEO
+- Step 2 · AI PROMPT · Research buyer keywords
+- Step 3 · AI PROMPT · Write the meta titles and descriptions
+- Step 4 · YOU · Apply them to the products
+- Step 5 · YOU · Set the home page meta
+- Step 6 · AI PROMPT · Write alt text for every image
+- Step 7 · YOU · Check the sitemap
+- Step 8 · YOU · Create the RESORT15 coupon
+- Step 9 · AI PROMPT · Write the social posts
+- Step 10 · AI PROMPT · Generate the post image
+- Step 11 · YOU · Mock up the post for approval
+- Step 12 · AI PROMPT · Draft the newsletter in MailPoet
+- Step 13 · YOU · Place a test order through the Instagram link
+- Step 14 · YOU · Read the campaign numbers
+- Step 15 · AI PROMPT · Ask AI to evaluate week 1
 
-![Analytics > Coupons after Lab 7: the campaign coupon with its orders.](assets/screenshots/harbour-analytics-coupons.png)
+![Analytics > Coupons after Lab 5: the campaign coupon with its orders — the PP Task 5 screenshot.](assets/screenshots/harbour-analytics-coupons.png)
 
-*Analytics > Coupons after Lab 7: the campaign coupon with its orders.*
+*Analytics > Coupons after Lab 5: the campaign coupon with its orders — the PP Task 5 screenshot.*
 
 **Checkpoint**
 
 Analytics > Coupons shows RESORT15 with your test order, and that order's Order attribution says Source: instagram.
 
+- ☐ AIOSEO is active
+- ☐ Home page and three products carry keyword-led titles ≤ 60 characters and descriptions ≤ 155
+- ☐ Each of the four pages targets a different primary keyword
+- ☐ Every product image has alt text
+- ☐ /sitemap.xml lists products and pages
 - ☐ RESORT15 applies to the four Resort Linen pieces only
 - ☐ Social posts and newsletter were drafted by AI and approved by you
 - ☐ Every campaign link carries utm_source, utm_medium and utm_campaign
@@ -1758,6 +1624,9 @@ Analytics > Coupons shows RESORT15 with your test order, and that order's Order 
 
 | Symptom | Fix |
 |---|---|
+| No AIOSEO Settings panel on the product | Open Screen Options at the top of the editor and tick AIOSEO Settings. |
+| The snippet preview shows the old title | Click Update, then reload — the preview reads the saved value. |
+| ChatGPT's counts are wrong | Trust AIOSEO's counters: the title must stay under 600 pixels (about 60 characters), the description under 160 characters. |
 | RESORT15 'is not applicable to selected products' | Add a Resort Linen product to the cart — the coupon is product-restricted. |
 | Analytics shows nothing | Analytics refreshes on a schedule. In the Data status box (top right) click Update now, then reload the report. |
 | Order attribution says 'Direct' | Open the tagged link in a NEW private window before adding to cart; the source is captured on arrival. |
@@ -1767,20 +1636,18 @@ Analytics > Coupons shows RESORT15 with your test order, and that order's Order 
 
 Ask ChatGPT to turn the week-1 review into a 5-slide summary for Rachel, with one chart idea per slide.
 
-> **Note:** PP Task 7: ONE screenshot of your social media post (published, scheduled, or in templates/social-post-mockup.html). PP Task 8: ONE screenshot of Analytics > Coupons (or Analytics > Orders) for the current period showing your campaign coupon and its order.
+> **Note:** PP Task 5: ONE screenshot of Analytics > Coupons (or Analytics > Orders) for the current period showing your campaign coupon and its order.
 
 
 ## Putting It Together — One Store, End to End
 
 - Lab 1 — Launch Harbour & Co — WooCommerce Plus an AI-Designed Homepage: Your site's front page shows the Harbour & Co homepage, prices display in S$, and Users lists Daniel Koh as Shop manager.
-- Lab 2 — Shoot and Write a Product with AI: The product page shows your AI photo, the short description beside it, S$24.90 sale price and the Apparel > Shirts category.
-- Lab 3 — Let AI Build the New-Season Catalogue: All Products lists 11 products, the polo shows S$39.90 – S$41.90, and Apparel has Shirts, Bottoms and Outerwear under it.
-- Lab 4 — AI Drafts the Policies, You Switch On Payments and Shipping: Checkout shows three delivery options, two payment methods, and links to the Privacy Policy and Terms.
-- Lab 5 — Run a Day of Orders — Refund, Restock, Reply with AI: The order shows WELCOME10, a refund for the tote, a stock-increase order note, and your note to the customer.
-- Lab 6 — Get Found — AI Writes the SEO, You Approve It: The AIOSEO snippet preview for the Resort Linen Camp Shirt shows a keyword-led title under 60 characters and a description under 155.
-- Lab 7 — Launch the Resort Linen Drop — Social, Newsletter, Results: Analytics > Coupons shows RESORT15 with your test order, and that order's Order attribution says Source: instagram.
+- Lab 2 — Shoot, Write and Import the New-Season Catalogue with AI: All Products lists 11 products with your AI-photographed Classic Cotton T-Shirt among them, the polo shows S$39.90 – S$41.90, and Apparel has Shirts, Bottoms and Outerwear under it.
+- Lab 3 — AI Drafts the Policies, You Switch On Payments and Shipping: Checkout shows three delivery options, two payment methods, and links to the Privacy Policy and Terms.
+- Lab 4 — Run a Day of Orders — Refund, Restock, Reply with AI: The order shows WELCOME10, a refund for the tote, a stock-increase order note, and your note to the customer.
+- Lab 5 — Get Found, Then Launch the Resort Linen Drop — SEO, Social, Results: Analytics > Coupons shows RESORT15 with your test order, and that order's Order attribution says Source: instagram.
 
-> **Note:** If you can repeat these seven checkpoints on your own store, you are ready for the Practical Performance and the Oral Questioning.
+> **Note:** If you can repeat these five checkpoints on your own store, you are ready for the Practical Performance and the Oral Questioning.
 
 
 ## Rebuild the Store at Home

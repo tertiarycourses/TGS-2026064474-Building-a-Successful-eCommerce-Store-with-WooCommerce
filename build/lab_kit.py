@@ -341,7 +341,7 @@ PRODUCT_DESC_TEMPLATE = """<!-- Long-description structure used in Lab 2. Keep e
 <p>[Care instructions from the spec.]</p>
 """
 
-POLICY_FACTS = f"""HARBOUR & CO — POLICY FACTS (Lab 4) · the only source of numbers for the policy pages
+POLICY_FACTS = f"""HARBOUR & CO — POLICY FACTS (Lab 3) · the only source of numbers for the policy pages
 =====================================================================================
 Business            Harbour & Co Pte Ltd · UEN 201900000H (training data) · {C.STORE_ADDRESS}
 Contact             {C.STORE_EMAIL} · replies within 1 working day
@@ -364,7 +364,7 @@ Prices              in S$, inclusive of 9% GST
 """
 
 def _policy(title, sections):
-    out = [f"<!-- Reference draft for Lab 4 — {title}. Not legal advice: the owner must review before publishing. -->"]
+    out = [f"<!-- Reference draft for Lab 3 — {title}. Not legal advice: the owner must review before publishing. -->"]
     for h, body in sections:
         out.append(f"<h2>{h}</h2>")
         out += [f"<p>{b}</p>" if not b.startswith("•") else f"<ul>{''.join(f'<li>{x.strip()}</li>' for x in b.split('•') if x.strip())}</ul>" for b in body]
@@ -405,7 +405,7 @@ POLICIES = {
     ]),
 }
 
-CUSTOMER_TWL = f"""MOCK CUSTOMER — Lab 5
+CUSTOMER_TWL = f"""MOCK CUSTOMER — Lab 4
 =====================
 Name      Tan Wei Ling
 Email     tan.weiling@example.com
@@ -434,7 +434,7 @@ ORDER_ISSUES = [
     ["I-05", "Daniel Wong", "Classic Cotton T-Shirt x3", "Processing", "Coupon WELCOME10 rejected; cart was S$74.70"],
 ]
 
-CUSTOMER_REPLIES = """REFERENCE CUSTOMER REPLIES (Lab 5) — compare with your AI drafts
+CUSTOMER_REPLIES = """REFERENCE CUSTOMER REPLIES (Lab 4) — compare with your AI drafts
 =====================================================================
 1) Faulty item — refund, no return needed
 Hi Wei Ling, thank you for the photo, and sorry about the strap. That stitching should not have
@@ -498,7 +498,7 @@ CAMPAIGN_WEEK1 = [
     ["direct", "760", "11", "590.20", "1", "1", "", "", ""],
 ]
 
-SOCIAL_REFERENCE = f"""REFERENCE SOCIAL POSTS — {C.CAMPAIGN['name']} (Lab 7)
+SOCIAL_REFERENCE = f"""REFERENCE SOCIAL POSTS — {C.CAMPAIGN['name']} (Lab 5)
 =================================================
 INSTAGRAM FEED
 Linen that breathes at 32°C and still looks sharp at 20°C.
@@ -519,7 +519,7 @@ and a rattan bag made for Singapore days. RESORT15 takes 15% off the four pieces
 Free delivery from S$100. https://YOUR-SITE/product-category/apparel/?{C.CAMPAIGN['utm'].replace('instagram', 'facebook')}
 """
 
-NEWSLETTER_HTML = f"""<!-- Reference newsletter for Lab 7 (MailPoet). Subject: New: linen made for 32°C · Preheader: The Resort Linen Drop is here — 15% off for 14 days with RESORT15 -->
+NEWSLETTER_HTML = f"""<!-- Reference newsletter for Lab 5 (MailPoet). Subject: New: linen made for 32°C · Preheader: The Resort Linen Drop is here — 15% off for 14 days with RESORT15 -->
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#EFE6D8;font-family:Lato,Arial,sans-serif;color:#1B2A41">
 <tr><td align="center" style="padding:24px">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:12px;overflow:hidden">
@@ -556,7 +556,7 @@ body{margin:0;background:#EFE6D8;font-family:-apple-system,"Segoe UI",Roboto,Ari
 .cap b{font-weight:600}
 </style></head><body>
 <div class="tools">
-<b>Lab 7 — load your AI image, then click the caption to paste yours.</b> Screenshot the white post for PP Task 7.
+<b>Lab 5 — load your AI image, then click the caption to paste yours.</b> Screenshot the white post for your campaign review.
 <label>Image: <input type="file" id="f" accept="image/*"></label>
 </div>
 <div class="post">

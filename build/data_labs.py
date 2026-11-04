@@ -1,11 +1,12 @@
 """
-The seven connected labs — single source for the deck, Learner Guide, Lesson Plan, labs/ folders,
-instruction PDFs, the Lab Prompts page and the PP alignment.
+The five connected labs — one per topic — single source for the deck, Learner Guide, Lesson Plan,
+labs/ folders, instruction PDFs, the Lab Prompts page and the PP (one task per lab, v16.3).
 
 One store, one storyline: Harbour & Co, a Singapore fashion label.
-  Phase 1  Set up the store with GenAI   Labs 1–5
-  Phase 2  Get found — SEO with GenAI    Lab 6
-  Phase 3  Get customers — marketing     Lab 7
+  Phase 1  Set up the store with GenAI                     Labs 1–4
+  Phase 2  Get found and get customers with GenAI          Lab 5
+The labs are composed from seven source parts (_PARTS, the v16.2 labs). Lab 2 runs parts 2+3 and Lab 5 runs
+parts 6+7 as Part A and Part B of one 18-minute lab.
 Menu paths verified on WordPress 7.1.4 + WooCommerce 11.2.1 + Storefront 4.6.2 (docker/, 4 Nov 2026).
 
 Step keys: title, body, where (menu path / tool), value (shaded box: exact values to enter),
@@ -17,7 +18,7 @@ import mock_data as M
 CHATGPT = "ChatGPT (chatgpt.com) — a new chat"
 RULES = M.PROMPT_RULES
 
-LABS = [
+_PARTS = [
 # ====================================================================== LAB 1
 dict(num=1, slug="lab-01-launch-harbour-and-co", phase=1, topic=1, lu="LU1", minutes=18, icon="store",
      short="Launch the store",
@@ -199,7 +200,7 @@ dict(num=2, slug="lab-02-ai-product-photos-and-copy", phase=1, topic=2, lu="LU2"
              value="Category: Apparel > Shirts   ·   Tags: cotton, unisex, casual"),
         dict(title="Product image and alt text", where="Product image > Set product image",
              body=("Upload your AI photo. In the Media panel fill Alternative Text with a plain description a screen reader "
-                   "can read — this also feeds image search in Lab 6."),
+                   "can read — this also feeds image search in Lab 5."),
              value="Alt text: White Harbour & Co classic cotton t-shirt laid flat on a sand background"),
         dict(title="Publish and view it as a customer", where="Publish > View product",
              body="Publish, then open the product in a private window. Check photo, price, short description, tabs, category and tags.",
@@ -300,7 +301,7 @@ dict(num=3, slug="lab-03-ai-builds-the-catalogue", phase=1, topic=2, lu="LU2", m
               ("Columns land in the wrong fields", "On the mapping screen choose the right WooCommerce field for each column, or fix the header spelling."),
               ("'Import complete' but 0 products imported", "You ticked 'Update existing products'. That option only updates SKUs already in the store and skips new ones — untick it for a first import."),
               ("A variation is missing from the dropdown", "Every variation needs its own price. Expand it and enter the Regular price."),
-              ("Cotton Cap is not in the cross-sell search", "Create it first (Lab 2 challenge) or pick another accessory.")],
+              ("Cotton Cap is not in the cross-sell search", "Create it first (the stretch challenge) or pick another accessory.")],
      challenge="Add the starter images to the nine imported products and ask ChatGPT to write a 2-line category description for Apparel > Bottoms.",
      pp=3),
 
@@ -642,13 +643,91 @@ dict(num=7, slug="lab-07-ai-digital-marketing", phase=3, topic=5, lu="LU5", minu
      pp=7),
 ]
 
+# ------------------------------------------------------------------ v16.3: five labs, one per topic
+def _dedupe(xs, key):
+    seen, out = set(), []
+    for x in xs:
+        if key(x) not in seen: seen.add(key(x)); out.append(x)
+    return out
+
+def _lab(part, num, slug, **kw):
+    L = dict(part, num=num, slug=slug, pp=num, parts=[part["num"]], part_titles=[], split=None); L.update(kw); return L
+
+def _merge(a, b, num, slug, **kw):
+    L = dict(a, num=num, slug=slug, pp=num, minutes=a["minutes"] + b["minutes"], parts=[a["num"], b["num"]],
+             part_titles=[a["title"], b["title"]], split=len(a["steps"]))
+    for k in ("deliverables", "plugins", "kit", "steps", "verify", "trouble"):
+        L[k] = _dedupe(a[k] + b[k], (lambda x: x[0]) if k in ("plugins", "kit") else repr)
+    L.update(kw); return L
+
+_P = {L["num"]: L for L in _PARTS}
+LABS = [
+    _lab(_P[1], 1, "lab-01-launch-harbour-and-co"),
+    _merge(_P[2], _P[3], 2, "lab-02-ai-product-catalogue", icon="layers", short="AI builds the catalogue",
+           title="Shoot, Write and Import the New-Season Catalogue with AI",
+           hook="ChatGPT shoots the T-shirt photo, writes its copy and turns Rachel's notes into an import-ready CSV. You check every fact.",
+           lo="ELO2a, ELO2b · A6, K2, A4, K4",
+           deliverables=["The Classic Cotton T-Shirt with an AI photo and fact-checked AI copy: S$29.90, sale S$24.90, SKU, stock, category, alt text",
+                         "harbour-co-new-season.csv, generated by AI from the supplier notes and checked by you",
+                         "Nine products imported by CSV into Apparel > Shirts / Bottoms / Outerwear and Accessories",
+                         "The Premium Polo as a variable product: 3 sizes × 2 colours = 6 priced variations",
+                         "Up-sell and cross-sell links on the Classic Cotton T-Shirt"],
+           objective=("Edit and curate product web content (A6, K2) and keep the catalogue consistent through bulk updates "
+                      "(A4, K4) on the WooCommerce CMS."),
+           scenario=("Harbour & Co's best-seller, the Classic Cotton T-Shirt, has no photo and no copy, and the Resort Linen "
+                     "pieces arrive next week as scattered WhatsApp notes. A photo shoot costs S$800 and takes a week. In Part A "
+                     "ChatGPT shoots and writes the T-shirt and you publish it. In Part B ChatGPT turns Rachel's notes into an "
+                     "import-ready CSV; you import it with the core range, build the Premium Polo's variations and link up-sells."),
+           ai=("ChatGPT generates the product photo, drafts the descriptions and converts messy notes into a CSV with "
+               "WooCommerce's exact column headers."),
+           human=("You reject any photo or sentence that breaks the brand brief, and check every SKU, price and stock figure "
+                  "before it goes live — the importer will not."),
+           flow=[("image", "AI shoots the photo", "A 1:1 flat lay on sand, from the brand rules.", "ai"),
+                 ("pen", "AI writes the copy", "Short and long description from the spec only.", "ai"),
+                 ("cart", "You publish the T-shirt", "Every field filled; every claim checked.", "human"),
+                 ("wand", "AI writes the CSV", "Rachel's notes → WooCommerce headers.", "ai"),
+                 ("download", "You check and import", "SKU, price and stock against the notes.", "human"),
+                 ("layers", "Variations and up-sells", "Polo Size × Colour; link the next-best item.", "human")],
+           check=("All Products lists 11 products with your AI-photographed Classic Cotton T-Shirt among them, the polo shows "
+                  "S$39.90 – S$41.90, and Apparel has Shirts, Bottoms and Outerwear under it."),
+           challenge=_P[2]["challenge"]),
+    _lab(_P[4], 3, "lab-03-ai-policies-payments-shipping"),
+    _lab(_P[5], 4, "lab-04-orders-refunds-ai-replies"),
+    _merge(_P[6], _P[7], 5, "lab-05-ai-seo-and-campaign", phase=2, icon="megaphone", short="SEO & campaign with AI",
+           title="Get Found, Then Launch the Resort Linen Drop — SEO, Social, Results",
+           hook="ChatGPT writes the SEO and the campaign; RESORT15 and UTM tags prove which channel sold.",
+           lo="ELO5 · A2, K6, K7 (with A3, A4, A6)",
+           deliverables=["A keyword map: one primary keyword per page, from AI research checked by you",
+                         "Meta titles (≤ 60) and descriptions (≤ 155) on the home page and three products; alt text on every image",
+                         "RESORT15: 15% off the four Resort Linen pieces, 14 days, one use per customer",
+                         "AI-drafted Instagram and Facebook posts and a MailPoet newsletter, every link UTM-tagged",
+                         "A test order through the Instagram link and a one-page results review"],
+           objective=("Maintain content that search engines and AI answers can find, then develop and review the metrics that "
+                      "show whether the store and its campaign perform (A2, K6, K7)."),
+           scenario=("The store works, but nobody can find it — and the Resort Linen Drop goes live today. In Part A ChatGPT "
+                     "researches buyer keywords and writes the meta titles, descriptions and alt text you apply in All in One "
+                     "SEO. In Part B you create RESORT15, ChatGPT writes the posts, the post image and the newsletter, you tag "
+                     "every link, place a test order through the Instagram link and read the results."),
+           ai=("ChatGPT researches keywords, writes meta text to the character limits, drafts the posts, image and newsletter, "
+               "and analyses the week-1 results."),
+           human=("You choose the keyword for each page, approve every word before it is public, and decide what to change "
+                  "from the numbers."),
+           flow=[("search", "AI finds keywords", "Buyer-intent terms for Singapore.", "ai"),
+                 ("pen", "AI writes the meta", "Titles ≤ 60, descriptions ≤ 155, alt text.", "ai"),
+                 ("tag", "You create RESORT15", "15% off the four pieces, 14 days.", "human"),
+                 ("chat", "AI writes the campaign", "Posts, post image, newsletter — links UTM-tagged.", "ai"),
+                 ("eyecheck", "You approve", "Nothing goes public without you.", "human"),
+                 ("chart", "Read the results", "The coupon's orders and each order's source.", "human")],
+           check=_P[7]["check"], challenge=_P[7]["challenge"]),
+]
 BY_NUM = {L["num"]: L for L in LABS}
-assert [L["num"] for L in LABS] == list(range(1, 8))
+assert [L["num"] for L in LABS] == list(range(1, 6))
 assert sum(L["minutes"] for L in LABS) == 90
 
-# ------------------------------------------------------------------ PP v16.1 — one screenshot per task, aligned to the labs
+
+# ------------------------------------------------------------------ PP v16.3 — five tasks, one per topic, ONE screenshot each from that topic's lab
 PP_TASKS = [
-    dict(n=1, lab=1, codes="A1, A6", title="Launch the storefront",
+    dict(n=1, lab=1, topic=1, codes="A1", title="Launch the storefront",
          task=("Set up WooCommerce for Harbour & Co (setup wizard, Storefront theme, S$ currency, prices inclusive of 9% GST) "
                "and publish an AI-designed homepage as the front page."),
          shot=("ONE screenshot of your store's front page in the browser, showing the AI-designed homepage, the site address of "
@@ -658,25 +737,20 @@ PP_TASKS = [
               "Branding follows the brief: Harbour & Co name, navy / sea-glass / sand palette or equivalent, collections and "
               "store promises consistent with the brand brief (no unsupported claims).",
               "Prices display in S$ (Singapore dollar currency set), evidencing the store-wide settings."],
-         competent="the homepage is live as the front page, follows the brand guidelines and shows S$ pricing (A1, A6)."),
-    dict(n=2, lab=2, codes="A6", title="Publish an AI-created product",
-         task=("Create ONE simple product using an AI-generated product photo and AI-written short and long descriptions that "
-               "you have fact-checked; give it a price, SKU, managed stock, category and tag."),
-         shot="ONE screenshot of the live product page showing the AI product photo, the short description, the price and the category.",
-         key=["Product page on the candidate's store with an AI-generated (or brand-consistent) product photo as the featured image.",
-              "A short description beside the image and a structured long description; copy uses only product facts (no banned or unverifiable claims).",
-              "Price in S$ (a sale price is optional) and a real category (not 'Uncategorized') in the breadcrumb or meta."],
-         competent="a complete, on-brand product page with AI-created image and copy is published (A6)."),
-    dict(n=3, lab=3, codes="A4", title="Maintain the catalogue in bulk",
-         task=("Import at least two products from a CSV file (you may generate the CSV with AI), create ONE variable product with "
-               "two attributes and priced variations, and organise products in a category hierarchy."),
-         shot=("ONE screenshot of Products > All Products showing the variable product (with its price range) and the "
-               "CSV-imported products in parent > child categories."),
-         key=["All Products list showing at least two CSV-imported products with SKU, price and stock populated consistently.",
+         competent="the homepage is live as the front page, follows the brand guidelines and shows S$ pricing (A1)."),
+    dict(n=2, lab=2, topic=2, codes="A6, A4", title="Build the catalogue with AI",
+         task=("Publish ONE simple product with an AI-generated photo and fact-checked AI descriptions, import at least two "
+               "products from a CSV file (you may generate it with AI), create ONE variable product with priced variations, "
+               "and organise the products in a category hierarchy."),
+         shot=("ONE screenshot of Products > All Products showing your AI-photographed product (with its image thumbnail), the "
+               "CSV-imported products, the variable product with its price range, and parent > child categories."),
+         key=["All Products list on the candidate's store with the AI-created simple product and its product-photo thumbnail "
+              "(not the placeholder), with a price and a real category.",
+              "At least two CSV-imported products with SKU, price and stock populated consistently.",
               "A variable product showing a price range (e.g. S$39.90 – S$41.90), evidencing priced variations.",
               "Categories in a hierarchy (e.g. Apparel > Shirts, Apparel > Bottoms)."],
-         competent="the catalogue shows bulk-imported products, a priced variable product and a category hierarchy (A4)."),
-    dict(n=4, lab=4, codes="A3, A1", title="Make checkout keep the store's promises",
+         competent="the catalogue shows a curated AI-created product, bulk-imported products, a priced variable product and a category hierarchy (A6, A4)."),
+    dict(n=3, lab=3, topic=3, codes="A3", title="Make checkout keep the store's promises",
          task=("Publish AI-drafted policy pages (privacy, returns, shipping, payment), configure two payment methods and a "
                "Singapore shipping zone with flat rate, free shipping above a minimum order and local pickup."),
          shot=("ONE screenshot of the checkout page showing the shipping options, the payment methods and the privacy / terms "
@@ -684,8 +758,8 @@ PP_TASKS = [
          key=["Checkout on the candidate's store lists at least two shipping options from a Singapore zone (flat rate, local pickup; free shipping when the threshold is met).",
               "At least two payment methods with customer-friendly titles (e.g. PayNow or bank transfer, Pay at pickup).",
               "A privacy policy notice and/or terms and conditions link is visible — policy pages are linked to checkout."],
-         competent="checkout offers recommended payment and shipping choices and links the store's policies (A3, A1)."),
-    dict(n=5, lab=5, codes="A5", title="Resolve a sales issue",
+         competent="checkout offers recommended payment and shipping choices that improve the customer experience and links the store's policies (A3)."),
+    dict(n=4, lab=4, topic=4, codes="A5", title="Resolve a sales issue",
          task=("Place a test order using a coupon, move it to Completed, refund one item with 'Restock refunded items', and add "
                "an AI-drafted reply as a note to the customer."),
          shot="ONE screenshot of the order's edit page (WooCommerce > Orders) showing the coupon, the refund and the order notes.",
@@ -693,29 +767,16 @@ PP_TASKS = [
               "A refunded line item and amount, with an order note recording the stock increase (restock).",
               "A note to the customer (purple 'Note to customer' entry) containing the reply."],
          competent="the order evidences the coupon, a restocked refund and a customer reply (A5)."),
-    dict(n=6, lab=6, codes="A4, A3", title="Optimise a product for search",
-         task=("Install All in One SEO and, for ONE product, apply an AI-researched focus keyphrase, a meta title of at most 60 "
-               "characters and a meta description of at most 155 characters."),
-         shot="ONE screenshot of the product's AIOSEO Settings > Appearance tab showing the SERP Preview, the Product Title and the Meta Description with their counters.",
-         key=["AIOSEO Settings on a product: the SERP Preview shows a customised title and description (not the defaults).",
-              "Product Title led by the keyword and within the 600-pixel guide (~60 characters); Meta Description within ~155 characters, with a concrete fact and a reason to click.",
-              "The wording is specific to the product and the store (no keyword stuffing, no unsupported claims)."],
-         competent="a product carries keyword-led, length-compliant search metadata (A4, A3)."),
-    dict(n=7, lab=7, codes="A6, A3", title="Create the campaign social post",
-         task=("Use AI to create a social media post for the store's campaign: an image and a caption that names the offer "
-               "code and follows the brand voice."),
-         shot="ONE screenshot of your social media post (published, scheduled, or in templates/social-post-mockup.html).",
-         key=["A post with an AI-generated (or brand-consistent) image and a caption.",
-              "Caption leads with the product, names the offer code (e.g. RESORT15) and its window once, uses the campaign hashtag, and contains no unsupported claims.",
-              "Fit for the named platform (length, hashtags)."],
-         competent="an on-brand social post promotes the campaign correctly (A6, A3)."),
-    dict(n=8, lab=7, codes="A2", title="Measure the campaign",
-         task=("Create a campaign coupon, place a test order through a UTM-tagged link using it, and review the result in "
-               "WooCommerce Analytics."),
-         shot="ONE screenshot of Analytics > Coupons (or Analytics > Orders) for the current period showing your campaign coupon and its order.",
+    dict(n=5, lab=5, topic=5, codes="A2", title="Measure the campaign",
+         task=("Apply AI-written SEO metadata to a product, then run the campaign for it: create a campaign coupon, place a "
+               "test order through a UTM-tagged link using the coupon, and review the result in WooCommerce Analytics."),
+         shot=("ONE screenshot of Analytics > Coupons (or Analytics > Orders) for the current period showing your campaign "
+               "coupon and its order."),
          key=["Analytics report on the candidate's store for the current period listing the campaign coupon (e.g. RESORT15).",
               "Orders count and amount discounted / net sales for that coupon.",
               "Evidence the metric can be attributed to the campaign (coupon and/or the order's attribution source)."],
          competent="the screenshot shows a measurable campaign metric from the store's own analytics (A2)."),
 ]
 assert sorted({c.strip() for t in PP_TASKS for c in t["codes"].split(",")}) == ["A1", "A2", "A3", "A4", "A5", "A6"]
+assert [t["lab"] for t in PP_TASKS] == [L["num"] for L in LABS] and [L["topic"] for L in LABS] == [1, 2, 3, 4, 5]
+assert all(L["minutes"] == 18 for L in LABS)

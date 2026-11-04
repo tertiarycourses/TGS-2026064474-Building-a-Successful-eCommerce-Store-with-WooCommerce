@@ -1,5 +1,5 @@
 """
-SINGLE SOURCE OF TRUTH — AI for eCommerce (TGS-2026064474), v16.2.
+SINGLE SOURCE OF TRUTH — AI for eCommerce (TGS-2026064474), v16.3.
 
 TSC: RET-CIE-4002-1.1 Content Management System Utilisation (Retail, Level 4).
 Approved Course Proposal: CA-WSQ-2020-002216-v3 — 1 day, 8 h: Classroom 300 min (5 LUs x 60),
@@ -9,8 +9,8 @@ v16.1 follows the Course Proposal structure: five topics, one per Learning Unit,
 the CP topic list as its sub-topics (plus the Generative-AI sub-topics this course adds). LU tables keep the CP LU titles
 verbatim; v16.2 gives each topic an AI-forward title (Topic 1 Overview of AI for eCommerce Store, ...).
 Teaching content comes from the trainer-merged master deck (build/source/AI for eCommerce - Merged.pptx).
-Seven connected labs run one storyline: Harbour & Co, a Singapore fashion label, set up with GenAI
-(Labs 1-5) -> found in search (Lab 6) -> marketed (Lab 7).
+Five connected labs, one per topic (v16.3), run one storyline: Harbour & Co, a Singapore fashion label, set
+up with GenAI (Labs 1-4) -> found in search and marketed (Lab 5). The PP has one screenshot task per lab.
 
 Every artifact reads from this module + data_labs.py + mock_data.py:
   build_slides.py (deck, Claude Code course design via ccdeck.py), build_lesson_plan.py (LP),
@@ -21,7 +21,7 @@ Every artifact reads from this module + data_labs.py + mock_data.py:
 TITLE        = "AI for eCommerce"
 SHORT_TITLE  = "AI for eCommerce"
 COURSE_CODE  = "TGS-2026064474"
-VERSION      = "v16.2"
+VERSION      = "v16.3"
 VERSION_DATE = "4 November 2026"
 ORG          = "Tertiary Infotech Academy Pte Ltd"
 UEN          = "UEN: 201200696W"
@@ -66,9 +66,8 @@ SCENARIO = ("Harbour & Co is a Singapore fashion label selling breathable city w
             "Rachel Lim, wants to sell online before the Resort Linen season launches. You are her eCommerce "
             "lead for the day: set the store up with Generative AI, get it found in search, then market the launch.")
 PHASES = [
-    (1, "Set up the store with GenAI", "Labs 1–5", "WooCommerce, an AI-designed homepage, AI product photos and copy, an AI-built catalogue, AI-drafted policies, and the orders that follow."),
-    (2, "Get found — SEO with GenAI", "Lab 6", "Keyword research, meta titles, meta descriptions and alt text, written by AI and applied in All in One SEO."),
-    (3, "Get customers — digital marketing with GenAI", "Lab 7", "Social posts, a MailPoet newsletter and a tracked campaign coupon — then the numbers that prove it worked."),
+    (1, "Set up the store with GenAI", "Labs 1–4", "WooCommerce, an AI-designed homepage, AI product photos and copy, an AI-built catalogue, AI-drafted policies, and the orders that follow."),
+    (2, "Get found and get customers with GenAI", "Lab 5", "Keyword research and meta text applied in All in One SEO, then social posts, a MailPoet newsletter and a tracked campaign coupon — and the numbers that prove it worked."),
 ]
 STORE_COUPON  = "WELCOME10 — 10% off, minimum spend S$50, one use per customer"
 CAMPAIGN      = dict(name="Resort Linen Drop", coupon="RESORT15", hashtag="#HarbourResortLinen",
@@ -111,10 +110,10 @@ LO_SHORT = ["Set up and monitor", "Edit and curate", "Maintain content", "Paymen
 # Course Proposal learning units — each 60 min classroom + 18 min practical. Topic N = LU N.
 LUS = [
     dict(lu="LU1", title="Overview of WooCommerce CMS", topics=[1], labs=[1], elo="ELO1", codes=["A1", "K1"]),
-    dict(lu="LU2", title="Manage Products on WooCommerce Store", topics=[2], labs=[2, 3], elo="ELO2a, ELO2b", codes=["A6", "K2", "A4", "K4"]),
-    dict(lu="LU3", title="Manage Payments and Shipping", topics=[3], labs=[4], elo="ELO3", codes=["A3", "K3"]),
-    dict(lu="LU4", title="Manage Sales on WooCommerce Store", topics=[4], labs=[5], elo="ELO4", codes=["A5", "K5"]),
-    dict(lu="LU5", title="Manage WooCommerce Performance", topics=[5], labs=[6, 7], elo="ELO5", codes=["A2", "K6", "K7"]),
+    dict(lu="LU2", title="Manage Products on WooCommerce Store", topics=[2], labs=[2], elo="ELO2a, ELO2b", codes=["A6", "K2", "A4", "K4"]),
+    dict(lu="LU3", title="Manage Payments and Shipping", topics=[3], labs=[3], elo="ELO3", codes=["A3", "K3"]),
+    dict(lu="LU4", title="Manage Sales on WooCommerce Store", topics=[4], labs=[4], elo="ELO4", codes=["A5", "K5"]),
+    dict(lu="LU5", title="Manage WooCommerce Performance", topics=[5], labs=[5], elo="ELO5", codes=["A2", "K6", "K7"]),
 ]
 
 # ------------------------------------------------------------------ topics
@@ -166,8 +165,7 @@ TOPICS = [
                 ("Featured image and gallery", "One main image plus a gallery; square images keep the shop grid even."),
                 ("Prompt the photo", "Square 1:1, flat lay from above, sand linen background, soft daylight, no text, logos or people."),
                 ("Fact-check the copy", "Keep only what the spec sheet proves; delete 'cooling', 'eco-friendly' and other unprovable claims."),
-                ("Alt text", "Colour, product and setting in plain words, for screen readers and image search.")],
-                labs=[2]),
+                ("Alt text", "Colour, product and setting in plain words, for screen readers and image search.")]),
             _st("2.3", "Variable Product", "One polo, every size and colour", [
                 ("Attributes used for variations", "Add Size and Colour, tick 'Used for variations', then generate the combinations."),
                 ("Each variation is its own item", "Its own SKU, price, stock and image; a variation with no price cannot be bought.")]),
@@ -195,7 +193,7 @@ TOPICS = [
             _st("2.10", "WooCommerce Blocks", "Put products in any page", [
                 ("Product blocks", "Show products by category, tag, attribute, rating or newest in any post or page."),
                 ("Cart and Checkout blocks", "The block-based cart and checkout that new stores use by default.")],
-                labs=[3]),
+                labs=[2]),
          ]),
     dict(num=3, code="03", lu="LU3", elo="ELO3", codes="A3, K3", title="Manage Payments and Shipping with AI",
          short="Open the checkout",
@@ -214,7 +212,7 @@ TOPICS = [
                 ("Four pages customers read", "Privacy (PDPA 2012), Returns & Refunds, Shipping & Delivery, Payment Methods."),
                 ("Facts in, policy out", "Give the AI the policy fact sheet; every number must match the checkout."),
                 ("Not legal advice", "The owner reviews and signs off every policy before it is published.")],
-                cp=False, labs=[4]),
+                cp=False, labs=[3]),
          ]),
     dict(num=4, code="04", lu="LU4", elo="ELO4", codes="A5, K5", title="Manage Sales with AI",
          short="Run the day's orders",
@@ -235,7 +233,7 @@ TOPICS = [
                 ("Facts first", "Give the AI the order, the complaint and the decision you have already made."),
                 ("Check the maths", "Tote S$24.90 less its share of WELCOME10 = S$22.41, the figure WooCommerce shows."),
                 ("Send from the order", "Order notes > Note to customer emails the reply and keeps it on the record.")],
-                cp=False, labs=[5]),
+                cp=False, labs=[4]),
          ]),
     dict(num=5, code="05", lu="LU5", elo="ELO5", codes="A2, K6, K7", title="Manage Store Performance with AI",
          short="Prove what sells",
@@ -257,12 +255,12 @@ TOPICS = [
                 ("SEO, AEO and GEO", "Rank in results, win the featured answer, and get cited in AI Overviews."),
                 ("E-E-A-T", "Experience, Expertise, Authoritativeness and Trustworthiness."),
                 ("On-page SEO", "Meta title ≈ 60 characters (AIOSEO: 600 pixels), meta description ≈ 155, clean URLs, a sitemap and alt text.")],
-                cp=False, labs=[6]),
+                cp=False),
             _st("5.5", "Campaign Performance: AI Marketing That Measures Itself", "Social posts and a newsletter with a coupon and UTM tags", [
                 ("One campaign, three channels", "Instagram, Facebook and a MailPoet newsletter, each in its own format."),
                 ("UTM tags plus a coupon", "utm_source, utm_medium and utm_campaign, plus RESORT15, attribute each sale to a channel."),
                 ("Read the result", "Analytics > Coupons and the order's attribution show which channel sold.")],
-                cp=False, labs=[7]),
+                cp=False, labs=[5]),
          ]),
 ]
 SUBTOPICS = {s["n"]: s for t in TOPICS for s in t["subtopics"]}
@@ -310,25 +308,21 @@ _AM = [
     (34, "topic", "LU1", "Topic 1 · 1.2–1.4 — Setup WooCommerce CMS (installing it, the setup wizard, taxonomies), Configure WooCommerce Themes (themes, widgets, shortcodes, AI-written pages) and WooCommerce Settings and Options (currency, 9% GST, roles); facilitated discussion 'Content Management Policies for Your Store'."),
     (18, "lab", "LU1", "HANDS-ON — Lab 1: Launch Harbour & Co — WooCommerce Plus an AI-Designed Homepage"),
     (15, "break", "", "Tea break"),
-    (15, "topic", "LU2", "Topic 2 · 2.1–2.2 — Adding and Managing Products (product types, the Product Data panel, descriptions, grouped products, catalogue visibility) and Adding Product Images and Galleries (prompting ChatGPT for product photos and fact-checked copy)."),
-    (9, "lab", "LU2", "HANDS-ON — Lab 2: Shoot and Write a Product with AI"),
-    (25, "topic", "LU2", "Topic 2 · 2.3–2.10 — Variable Product, Product Shipping Classes, Categories, Tags and Attributes, Digital/Downloadable Products, Related Products, Up-Sells and Cross-Sells, the Product CSV Importer and Exporter (an AI-built catalogue), the WooCommerce Customizer and WooCommerce Blocks."),
-    (9, "lab", "LU2", "HANDS-ON — Lab 3: Let AI Build the New-Season Catalogue"),
+    (40, "topic", "LU2", "Topic 2 · 2.1–2.10 — Adding and Managing Products, Adding Product Images and Galleries (prompting ChatGPT for product photos and fact-checked copy), Variable Product, Product Shipping Classes, Categories, Tags and Attributes, Digital/Downloadable Products, Related Products, Up-Sells and Cross-Sells, the Product CSV Importer and Exporter (an AI-built catalogue), the WooCommerce Customizer and WooCommerce Blocks."),
+    (18, "lab", "LU2", "HANDS-ON — Lab 2: Shoot, Write and Import the New-Season Catalogue with AI"),
 ]
 _PM = [
     (10, "admin", "", "Mandatory digital attendance (PM)"),
     (33, "topic", "LU3", "Topic 3 · 3.1–3.3 — Payment Methods (online gateways, choosing a gateway, offline methods), Shipping Options (zones, flat rate, free shipping, local pickup) and Store Policies Drafted with AI; facilitated discussion 'Recommend Payment and Shipping for Customer Experience'."),
-    (18, "lab", "LU3", "HANDS-ON — Lab 4: AI Drafts the Policies, You Switch On Payments and Shipping"),
+    (18, "lab", "LU3", "HANDS-ON — Lab 3: AI Drafts the Policies, You Switch On Payments and Shipping"),
     (15, "break", "", "Tea break"),
     (30, "topic", "LU4", "Topic 4 · 4.1–4.4 — Manage Orders and Issues (statuses, editing and manual orders, stock issues), Manage Refund (refunds and restocking), Manage Coupon and Promotion (the three discount types) and Customer Replies Drafted with AI."),
-    (18, "lab", "LU4", "HANDS-ON — Lab 5: Run a Day of Orders — Refund, Restock, Reply with AI"),
+    (18, "lab", "LU4", "HANDS-ON — Lab 4: Run a Day of Orders — Refund, Restock, Reply with AI"),
     (25, "topic", "LU5", "Topic 5 · 5.1–5.3 — Sales Reports (reports, eCommerce metrics and the criteria for evaluating them), Dashboard Widgets and Google Analytics Integration; facilitated discussion 'Metrics to Measure Store Performance'."),
-    (20, "topic", "LU5", "Topic 5 · 5.4 — Search Performance: how search works, SEO / AEO / GEO, E-E-A-T, prompting AI for SEO, meta titles, descriptions, URLs, sitemaps and alt text."),
-    (9, "lab", "LU5", "HANDS-ON — Lab 6: Get Found — AI Writes the SEO, You Approve It"),
-    (8, "topic", "LU5", "Topic 5 · 5.5 — Campaign Performance: AI-written social posts and a newsletter carrying a coupon and UTM tags, so Analytics shows which channel sold."),
-    (9, "lab", "LU5", "HANDS-ON — Lab 7: Launch the Resort Linen Drop — Social, Newsletter, Results"),
+    (28, "topic", "LU5", "Topic 5 · 5.4–5.5 — Search Performance (how search works, SEO / AEO / GEO, E-E-A-T, prompting AI for SEO, meta titles, descriptions, URLs, sitemaps and alt text) and Campaign Performance (AI-written social posts and a newsletter carrying a coupon and UTM tags, so Analytics shows which channel sold)."),
+    (18, "lab", "LU5", "HANDS-ON — Lab 5: Get Found, Then Launch the Resort Linen Drop — SEO, Social, Results"),
     (15, "admin", "", "Course summary and Q&A, TRAQOM survey, Assessment digital attendance, and Briefing for Assessment"),
-    (75, "assess", "ASSESS", "Practical Performance (PP) — 75 minutes, open book, individually completed: eight screenshot tasks from the labs. Assesses abilities A1–A6."),
+    (75, "assess", "ASSESS", "Practical Performance (PP) — 75 minutes, open book, individually completed: five screenshot tasks, one per topic, each from that topic's lab. Assesses abilities A1–A6."),
     (15, "assess", "ASSESS", "Oral Questioning (OQ) — 15 minutes, open book, conducted 1:1. Assesses knowledge K1–K7."),
 ]
 
@@ -379,11 +373,11 @@ def slide_range(text, kind, MARK, labs):
 
 # ------------------------------------------------------------------ assessment (Course Proposal)
 ASSESSMENT = dict(
-    practical="Practical Performance (PP) — 75 minutes, open book, individual. Eight screenshot tasks drawn from Labs 1–7. Covers A1–A6.",
+    practical="Practical Performance (PP) — 75 minutes, open book, individual. Five screenshot tasks, one per topic, each from that topic's lab (Labs 1–5). Covers A1–A6.",
     oral="Oral Questioning (OQ) — 15 minutes, open book, conducted 1:1. Covers K1–K7.",
     note="A minimum of 75% attendance is required to be eligible for assessment and funding.",
 )
-PP_VERSION = "v16.1"
+PP_VERSION = "v16.3"
 
 RECOMMENDED = [
     ("Search Engine Optimization (SEO)", "Enhance brand awareness and drive organic traffic to your new store."),

@@ -10,7 +10,7 @@
 ![Code](https://img.shields.io/badge/Course%20code-TGS--2026064474-5FA8A0)
 ![Duration](https://img.shields.io/badge/Duration-1%20day%20%C2%B7%208%20h-5FA8A0)
 ![TSC](https://img.shields.io/badge/TSC-RET--CIE--4002--1.1%20%C2%B7%20Level%204-5FA8A0)
-![Labs](https://img.shields.io/badge/Hands--on%20labs-7-E4774F)
+![Labs](https://img.shields.io/badge/Hands--on%20labs-5-E4774F)
 ![Assessment](https://img.shields.io/badge/Assessment-PP%20%2B%20Oral%20Questioning-E4774F)
 
 **[📝 Register for this course →](https://www.tertiarycourses.com.sg/casl-ai-for-ecommerce.html)**
@@ -44,15 +44,15 @@ Enabling Learning Outcomes, as approved in the Course Proposal — one per learn
 
 Five topics, one per Course Proposal learning unit. The sub-topics follow the CP topic list in order; the ✦ sub-topics are the Generative-AI content this course adds.
 
-| Topic | Sub-topics | Labs (each in its own folder) |
+| Topic | Sub-topics | Lab (one per topic, in its own folder) |
 |---|---|---|
 | **1 · Overview of AI for eCommerce Store**<br>LU1 Overview of WooCommerce CMS · ELO1 | 1.1 Generative AI Tools for WooCommerce ✦ · 1.2 Setup WooCommerce CMS · 1.3 Configure WooCommerce Themes · 1.4 WooCommerce Settings and Options | [Lab 1 — Launch Harbour & Co — WooCommerce Plus an AI-Designed Homepage](labs/lab-01-launch-harbour-and-co/) |
-| **2 · Manage Products with AI**<br>LU2 Manage Products on WooCommerce Store · ELO2a, ELO2b | 2.1 Adding and Managing Products · 2.2 Adding Product Images and Galleries · 2.3 Variable Product · 2.4 Product Shipping Classes · 2.5 Managing Product Categories, Tags and Attributes · 2.6 Digital/Downloadable Product Handling · 2.7 Set up Related Products, Up-Sells and Cross-Sells · 2.8 Product CSV Importer and Exporter · 2.9 WooCommerce Customizer · 2.10 WooCommerce Blocks | [Lab 2 — Shoot and Write a Product with AI](labs/lab-02-ai-product-photos-and-copy/) · [Lab 3 — Let AI Build the New-Season Catalogue](labs/lab-03-ai-builds-the-catalogue/) |
-| **3 · Manage Payments and Shipping with AI**<br>LU3 Manage Payments and Shipping · ELO3 | 3.1 Payment Methods · 3.2 Shipping Options · 3.3 Store Policies Drafted with AI ✦ | [Lab 4 — AI Drafts the Policies, You Switch On Payments and Shipping](labs/lab-04-ai-policies-payments-shipping/) |
-| **4 · Manage Sales with AI**<br>LU4 Manage Sales on WooCommerce Store · ELO4 | 4.1 Manage Orders and Issues · 4.2 Manage Refund · 4.3 Manage Coupon and Promotion · 4.4 Customer Replies Drafted with AI ✦ | [Lab 5 — Run a Day of Orders — Refund, Restock, Reply with AI](labs/lab-05-orders-refunds-ai-replies/) |
-| **5 · Manage Store Performance with AI**<br>LU5 Manage WooCommerce Performance · ELO5 | 5.1 Sales Reports · 5.2 Dashboard Widgets · 5.3 Google Analytics Integration · 5.4 Search Performance: SEO in the Age of AI Search ✦ · 5.5 Campaign Performance: AI Marketing That Measures Itself ✦ | [Lab 6 — Get Found — AI Writes the SEO, You Approve It](labs/lab-06-ai-seo/) · [Lab 7 — Launch the Resort Linen Drop — Social, Newsletter, Results](labs/lab-07-ai-digital-marketing/) |
+| **2 · Manage Products with AI**<br>LU2 Manage Products on WooCommerce Store · ELO2a, ELO2b | 2.1 Adding and Managing Products · 2.2 Adding Product Images and Galleries · 2.3 Variable Product · 2.4 Product Shipping Classes · 2.5 Managing Product Categories, Tags and Attributes · 2.6 Digital/Downloadable Product Handling · 2.7 Set up Related Products, Up-Sells and Cross-Sells · 2.8 Product CSV Importer and Exporter · 2.9 WooCommerce Customizer · 2.10 WooCommerce Blocks | [Lab 2 — Shoot, Write and Import the New-Season Catalogue with AI](labs/lab-02-ai-product-catalogue/) |
+| **3 · Manage Payments and Shipping with AI**<br>LU3 Manage Payments and Shipping · ELO3 | 3.1 Payment Methods · 3.2 Shipping Options · 3.3 Store Policies Drafted with AI ✦ | [Lab 3 — AI Drafts the Policies, You Switch On Payments and Shipping](labs/lab-03-ai-policies-payments-shipping/) |
+| **4 · Manage Sales with AI**<br>LU4 Manage Sales on WooCommerce Store · ELO4 | 4.1 Manage Orders and Issues · 4.2 Manage Refund · 4.3 Manage Coupon and Promotion · 4.4 Customer Replies Drafted with AI ✦ | [Lab 4 — Run a Day of Orders — Refund, Restock, Reply with AI](labs/lab-04-orders-refunds-ai-replies/) |
+| **5 · Manage Store Performance with AI**<br>LU5 Manage WooCommerce Performance · ELO5 | 5.1 Sales Reports · 5.2 Dashboard Widgets · 5.3 Google Analytics Integration · 5.4 Search Performance: SEO in the Age of AI Search ✦ · 5.5 Campaign Performance: AI Marketing That Measures Itself ✦ | [Lab 5 — Get Found, Then Launch the Resort Linen Drop — SEO, Social, Results](labs/lab-05-ai-seo-and-campaign/) |
 
-The labs run as one storyline: **set up the store with GenAI** (Labs 1–5) → **get found** (Lab 6) → **get customers** (Lab 7). Every lab folder holds:
+The labs run as one storyline: **set up the store with GenAI** (Labs 1–4) → **get found and get customers** (Lab 5). The last screen of each lab is that topic's Practical Performance screenshot. Every lab folder holds:
 
 - `LAB-NN-Instructions.pdf` — steps, values, logins, plugins, and a **Prompt Playbook** page (step → prompt → step → prompt)
 - `COPY-PROMPTS.txt` — every ChatGPT prompt, ready to paste; or open [`labs/prompts/index.html`](labs/prompts/index.html) for copy buttons (works offline)
@@ -67,9 +67,9 @@ The labs run as one storyline: **set up the store with GenAI** (Labs 1–5) → 
 |---|---|
 | [WordPress](https://wordpress.org) + [WooCommerce](https://woocommerce.com) + Storefront | The store (tested on WordPress 7.1.4, WooCommerce 11.2.1, Storefront 4.6.2) |
 | [ChatGPT](https://chatgpt.com) (or Gemini / Claude) | Homepage HTML, product photos and copy, CSV, policies, SEO, posts, newsletter, analysis |
-| [All in One SEO](https://wordpress.org/plugins/all-in-one-seo-pack/) | Meta titles, descriptions, focus keyphrase, sitemap (Lab 6) |
-| [MailPoet](https://wordpress.org/plugins/mailpoet/) | Campaign newsletter (Lab 7) |
-| WooCommerce Analytics + order attribution | Coupon and UTM results (Lab 7) |
+| [All in One SEO](https://wordpress.org/plugins/all-in-one-seo-pack/) | Meta titles, descriptions, focus keyphrase, sitemap (Lab 5) |
+| [MailPoet](https://wordpress.org/plugins/mailpoet/) | Campaign newsletter (Lab 5) |
+| WooCommerce Analytics + order attribution | Coupon and UTM results (Lab 5) |
 
 **Demo training sites** — one per learner, reset before every class:
 
@@ -97,7 +97,7 @@ The plugin zip is built by `build/build_labs.py` and is not stored in git — zi
 ```
 ├── courseware/                 Slide deck (PPT + PDF), Lesson Plan, Learner Guide (DOCX + PDF), archive/
 ├── labs/
-│   ├── lab-01-launch-harbour-and-co/          … lab-07-ai-digital-marketing/
+│   ├── lab-01-launch-harbour-and-co/          … lab-05-ai-seo-and-campaign/
 │   │   ├── LAB-NN-Instructions.pdf · COPY-PROMPTS.txt
 │   │   └── data/ · assets/ · templates/ · plugin/ (Lab 1)
 │   └── prompts/index.html      Lab Prompts page (copy buttons, offline)
@@ -118,9 +118,9 @@ The confidential `assessment/` folder (question papers and answer keys), the Fac
 | **Skills Framework TSC** | Content Management System Utilisation — RET-CIE-4002-1.1 (Retail) |
 | **Proficiency level** | Level 4 |
 | **Duration** | 1 day · 8 hours (9:30 am – 6:30 pm, 1-hour lunch) |
-| **Assessment** | Practical Performance 75 min (eight screenshots of your own lab work) + Oral Questioning 15 min |
+| **Assessment** | Practical Performance 75 min (five screenshots, one per topic, each from that topic's lab) + Oral Questioning 15 min |
 | **Mode** | Classroom, instructor-led, hands-on |
-| **Version** | Courseware v16.2 · 4 November 2026 |
+| **Version** | Courseware v16.3 · 4 November 2026 |
 | **Training provider** | Tertiary Infotech Academy Pte Ltd (UEN 201200696W) |
 
 **Funding** — SkillsFuture-funded (up to 70%). Check eligibility and the latest fees on the [course page](https://www.tertiarycourses.com.sg/casl-ai-for-ecommerce.html).
@@ -133,11 +133,11 @@ Everything is generated from one source, so the deck, Lesson Plan, Learner Guide
 bash build/build_courseware.sh
 ```
 
-`build/course_data.py` (metadata, topics, schedule) · `build/data_labs.py` (the seven labs and their prompts) · `build/mock_data.py` + `build/lab_kit.py` (the Harbour & Co company pack, plugin and templates) · `build/build_slides.py` (deck, Claude Code course design via `ccdeck.py`).
+`build/course_data.py` (metadata, topics, schedule) · `build/data_labs.py` (the five labs and their prompts) · `build/mock_data.py` + `build/lab_kit.py` (the Harbour & Co company pack, plugin and templates) · `build/build_slides.py` (deck, Claude Code course design via `ccdeck.py`).
 
 | Artifact | File |
 |---|---|
-| Trainer slide deck (244 slides) | [courseware/AI for eCommerce-v16.2.pptx](courseware/AI%20for%20eCommerce-v16.2.pptx) · [PDF](courseware/AI%20for%20eCommerce-v16.2.pdf) |
+| Trainer slide deck (244 slides) | [courseware/AI for eCommerce-v16.3.pptx](courseware/AI%20for%20eCommerce-v16.3.pptx) · [PDF](courseware/AI%20for%20eCommerce-v16.3.pdf) |
 | Lesson Plan | [courseware/LP-AI for eCommerce.docx](courseware/LP-AI%20for%20eCommerce.docx) · [PDF](courseware/LP-AI%20for%20eCommerce.pdf) |
 | Learner Guide | [courseware/LG-AI for eCommerce.docx](courseware/LG-AI%20for%20eCommerce.docx) · [PDF](courseware/LG-AI%20for%20eCommerce.pdf) · [Markdown](LG-AI%20for%20eCommerce.md) |
 

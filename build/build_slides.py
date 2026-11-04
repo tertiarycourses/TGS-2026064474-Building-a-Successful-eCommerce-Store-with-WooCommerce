@@ -165,12 +165,17 @@ def lab_block(L, shots=()):
         if i < n - 1: line(s, x + cw + 0.01, top + ch / 2, x + cw + gap - 0.01, top + ch / 2, ACC, 1.75, arrow=True)
     rich(s, 0.6, 6.25, 12.1, 0.5, [[("Checkpoint  ", dict(color=ACC, bold=True, size=13)), (L["check"], dict(color=SOFT, size=13))]])
     # steps table
-    table(D, kick_, f"Lab {L['num']} — The Steps", ["#", "Step", "Where"],
-          [(str(i), st["title"] + ("  [AI prompt]" if st.get("prompt") else ""), st.get("where", ""))
-           for i, st in enumerate(L["steps"], 1)], colw=[0.5, 6.6, 5.0], size=11,
-          tipt=f"Full instructions, values and the Prompt Playbook: labs/{L['slug']}/LAB-{L['num']:02d}-Instructions.pdf")
-    # prompts (copy-ready)
-    for i, st in [(i, st) for i, st in enumerate(L["steps"], 1) if st.get("prompt")][:3]:
+    rows_ = [(str(i), st["title"] + ("  [AI prompt]" if st.get("prompt") else ""), st.get("where", ""))
+             for i, st in enumerate(L["steps"], 1)]
+    parts = ([(f"The Steps — Part A: {L['part_titles'][0]}", rows_[:L["split"]]),
+              (f"The Steps — Part B: {L['part_titles'][1]}", rows_[L["split"]:])] if L["split"] else [("The Steps", rows_)])
+    for ttl, rr in parts:
+        table(D, kick_, f"Lab {L['num']} — {ttl}", ["#", "Step", "Where"], rr, colw=[0.5, 6.6, 5.0], size=11,
+              tipt=f"Full instructions, values and the Prompt Playbook: labs/{L['slug']}/LAB-{L['num']:02d}-Instructions.pdf")
+    # prompts (copy-ready): up to three, or two from each part of a two-part lab
+    pr = [(i, st) for i, st in enumerate(L["steps"], 1) if st.get("prompt")]
+    pr = [x for x in pr if x[0] <= L["split"]][:2] + [x for x in pr if x[0] > L["split"]][:2] if L["split"] else pr[:3]
+    for i, st in pr:
         if len(st["prompt"]) > 820:
             s = prompt(D, kick_, f"Step {i} · {st['title']}", st["prompt"], label="PROMPT  ·  copy from labs/prompts/index.html or COPY-PROMPTS.txt")
         else:
@@ -242,9 +247,9 @@ cards(D, "What you'll achieve · Course Proposal ELOs", "Learning Outcomes", [
 table(D, "Approved Course Proposal", "Learning Units, Topics and Labs", ["Learning unit (Course Proposal)", "Topic", "ELO", "Labs", "TSC"],
       [(f"{u['lu']} · {u['title']}", f"{u['topics'][0]} · {C.TOPICS[u['topics'][0] - 1]['title']}", u["elo"],
         ", ".join(f"Lab {l}" for l in u["labs"]), ", ".join(u["codes"])) for u in C.LUS] +
-      [("Assessment", "Practical Performance 75 min + Oral Questioning 15 min", "All", "PP 1–8", "A1–A6 · K1–K7")],
+      [("Assessment", "Practical Performance 75 min + Oral Questioning 15 min", "All", "PP 1–5", "A1–A6 · K1–K7")],
       colw=[4.1, 3.9, 1.3, 1.2, 1.6], size=12, sub="Each LU: 60 min classroom + 18 min hands-on, per the approved Course Proposal.")
-s = D.new(); header(D, s, "Five topics · five learning units · seven labs", "Course Outline")
+s = D.new(); header(D, s, "Five topics · five learning units · five labs", "Course Outline")
 _hs = [0.72, 1.34, 0.64, 0.72, 0.9]; y = 1.7
 for i, tp in enumerate(C.TOPICS):
     h = _hs[i]; dk = i % 2 == 1
@@ -273,17 +278,19 @@ for i, (ic, t, d) in enumerate([("shirt", "City wear for the tropics", "Linen sh
     card(s, x, y, 5.95, 1.85, fill=PANEL, shadow=False); icon(s, ic, x + 0.28, y + 0.3, 0.6)
     text(s, x + 1.08, y + 0.28, 4.7, 0.5, t, 17, WHITE, bold=True, font=SERIF)
     text(s, x + 1.08, y + 0.82, 4.65, 0.95, d, 13, SOFT)
-s = D.new(); header(D, s, "Hands-on · one storyline", "Seven Labs, One Fashion Store", "Set up with GenAI → get found in search → get customers.")
-ph_x = {1: (0.6, 5), 2: (0.6, 1), 3: (0.6, 1)}
+s = D.new(); header(D, s, "Hands-on · one storyline", "Five Labs, One Fashion Store",
+                    "One lab per topic. The last screen of each lab is your Practical Performance screenshot.")
 for i, L in enumerate(LABS):
-    col = i if i < 5 else i - 5; row = 0 if i < 5 else 1
-    x = 0.6 + col * 2.46 if row == 0 else 0.6 + (col) * 6.15; w = 2.3 if row == 0 else 5.95
-    y = 2.55 if row == 0 else 4.85; dk = L["phase"] > 1
-    card(s, x, y, w, 1.95, fill=CHAR if dk else WHITE)
-    text(s, x + 0.18, y + 0.14, w - 0.3, 0.3, f"LAB {L['num']}  ·  PHASE {L['phase']}", 10, ACC, bold=True, autofit=False)
+    x = 0.6 + i * 2.46; w = 2.3; y = 2.5; h = 3.9; dk = L["phase"] > 1
+    tp = C.TOPICS[L["topic"] - 1]; t_ = next(t for t in PP_TASKS if t["lab"] == L["num"])
+    card(s, x, y, w, h, fill=CHAR if dk else WHITE)
+    text(s, x + 0.18, y + 0.14, w - 0.3, 0.3, f"LAB {L['num']}  ·  TOPIC {L['topic']}", 10, ACC, bold=True, autofit=False)
     icon(s, L["icon"], x + 0.18, y + 0.5, 0.48, fill=ACC if dk else TEAL)
-    text(s, x + 0.18, y + 1.05, w - 0.35, 0.55, L["short"], 14, WHITE if dk else INK, bold=True, font=SERIF, minpt=10)
-    text(s, x + 0.18, y + 1.55, w - 0.35, 0.35, PHASE[L["phase"]], 9.5, SOFT if dk else MUTED, minpt=8)
+    text(s, x + 0.18, y + 1.08, w - 0.35, 0.62, L["short"], 14, WHITE if dk else INK, bold=True, font=SERIF, minpt=10)
+    text(s, x + 0.18, y + 1.72, w - 0.35, 0.62, tp["title"], 10.5, SOFT if dk else MUTED, minpt=8)
+    text(s, x + 0.18, y + 2.42, w - 0.35, 0.3, f"PP TASK {t_['n']}  ·  {t_['codes']}", 9.5, ACC, bold=True, autofit=False)
+    text(s, x + 0.18, y + 2.72, w - 0.35, 1.05, t_["title"], 11, WHITE if dk else INK, minpt=8.5)
+tip(D, s, "Phase 1 (Labs 1–4): set up the store with GenAI.   Phase 2 (Lab 5): get found in search and get customers.", y=6.55, label="▸")
 s = D.new(); header(D, s, "Hands-on lab environment · tertiarytraining.com", "Your Demo WordPress Site and Login",
                     "The trainer assigns ONE site per learner. Sites are wiped and re-imaged before every class — experiment freely.")
 gt = s.shapes.add_table(6, 4, K.Inches(0.6), K.Inches(2.45), K.Inches(12.1), K.Inches(3.4)).table
@@ -321,7 +328,7 @@ text(s, 7.9, 2.3, 4.6, 0.5, "Criteria for Funding", 19, WHITE, bold=True, font=S
 text(s, 7.2, 3.15, 5.3, 3.2, "Minimum 75% attendance\nBased on SSG digital attendance records.\n\nAssessed as 'Competent'\nComplete both the PP and the OQ.\n\nDigital attendance\nAM, PM and Assessment attendance must all be taken.", 14, SOFT, lh=1.2)
 ASSESS_FLOW = [("clipboard", "TRAQOM", "Scan the TRAQOM QR code on the LMS and complete the survey."),
                ("phone", "Attendance", "Take the Assessment digital attendance (SSG QR)."),
-               ("camera", "Practical Performance", "Eight screenshot tasks from your labs — 75 min, open book."),
+               ("camera", "Practical Performance", "Five screenshot tasks, one per lab — 75 min, open book."),
                ("chat", "Oral Questioning", "1:1 with your assessor — 15 min, open book."),
                ("send", "Submit & sign", "Upload your PP document to the LMS; sign the Assessment Summary Record.")]
 flow(D, "On assessment day", "Assessment Flow", ASSESS_FLOW, sub="Follow these five steps in order.")
@@ -448,7 +455,6 @@ cards(D, "Topic 2 · AI product content", "Prompt the Photo, Then Fact-Check the
     ("Fact-check", "Delete 'cooling', 'eco-friendly', 'luxurious' — anything the spec cannot prove.", "eyecheck"),
     ("Alt text", "Plain description for screen readers and image search: colour + product + setting.", "image")], cols=4,
     tipt="A product shoot costs time and money; an AI flat lay takes a minute. The facts still come from you.")
-lab_block(LAB[2], shots=[(os.path.join(SHOT, "harbour-product.png"), "What Done Looks Like", "Product photo, short description, S$ price, stock and the Apparel > Shirts breadcrumb.")])
 sub("2.3")
 M_cards(89, cols=3, title="Creating a Variable Product")
 sub("2.4")
@@ -485,7 +491,8 @@ sub("2.9")
 for n in (104, 105, 106): M_image(n)
 sub("2.10")
 M_image(107)
-lab_block(LAB[3], shots=[(os.path.join(SHOT, "harbour-products-admin.png"), "What Done Looks Like", "CSV-imported products, the polo's S$39.90 – S$41.90 range, and Apparel > Shirts / Bottoms / Outerwear."),
+lab_block(LAB[2], shots=[(os.path.join(SHOT, "harbour-product.png"), "Part A Done: the T-Shirt Page", "Product photo, short description, S$ price, stock and the Apparel > Shirts breadcrumb."),
+                         (os.path.join(SHOT, "harbour-products-admin.png"), "Part B Done: Your PP Task 2 Screenshot", "CSV-imported products, the polo's S$39.90 – S$41.90 range, and Apparel > Shirts / Bottoms / Outerwear."),
                          (os.path.join(SHOT, "harbour-shop.png"), "The Catalogue on the Storefront", "The catalogue with starter images — replace them with your AI photos.")])
 
 # ====================================================================== TOPIC 3 — LU3 Manage Payments and Shipping
@@ -507,7 +514,7 @@ cards(D, "Topic 3 · Store policies", "Four Pages Customers Read Before They Pay
     ("Shipping & Delivery", "Where, cost, free threshold, days, pickup hours.", "truck"),
     ("Payment Methods", "PayNow / bank transfer, pay at pickup, cards — and what happens to unpaid orders.", "wallet")], cols=4,
     tipt="AI drafts are not legal advice. Every number must match the checkout, and the owner signs off.")
-lab_block(LAB[4], shots=[(os.path.join(SHOT, "harbour-checkout.png"), "What Done Looks Like", "Flat rate S$5.00, studio pickup, PayNow or bank transfer, and the Terms / Privacy notice at checkout.")])
+lab_block(LAB[3], shots=[(os.path.join(SHOT, "harbour-checkout.png"), "What Done Looks Like", "Flat rate S$5.00, studio pickup, PayNow or bank transfer, and the Terms / Privacy notice at checkout.")])
 discussion(1)
 
 # ====================================================================== TOPIC 4 — LU4 Manage Sales on WooCommerce Store
@@ -530,7 +537,7 @@ cards(D, "Topic 4 · AI customer care", "AI Drafts the Reply. You Check the Numb
     ("Constrain the tone", "Apologise once, exact refund figure, timing, no bribes, under 120 words.", "chat"),
     ("Check the maths", "Tote S$24.90 less its share of WELCOME10 = S$22.41 — WooCommerce shows the same.", "coins"),
     ("Send from the order", "Order notes → Note to customer: emailed and kept on the record.", "send")], cols=4)
-lab_block(LAB[5], shots=[(os.path.join(SHOT, "harbour-order-refund.png"), "What Done Looks Like", "WELCOME10 applied, the tote refunded with restock, and the note to the customer on the order.")])
+lab_block(LAB[4], shots=[(os.path.join(SHOT, "harbour-order-refund.png"), "What Done Looks Like", "WELCOME10 applied, the tote refunded with restock, and the note to the customer on the order.")])
 
 # ====================================================================== TOPIC 5 — LU5 Manage WooCommerce Performance
 topic(5)
@@ -590,7 +597,7 @@ image(D, "Topic 5 · E-E-A-T", "Experience, Expertise, Authoritativeness, Trustw
 compare(D, "Topic 5 · E-E-A-T", "Building Authoritativeness and Trustworthiness",
         ("Authoritativeness", "medal", ["Earn quality backlinks with unique, high-value content", "Highlight mentions: an 'As Seen On' section",
                                         "Consistent public profiles: LinkedIn, Google Business Profile, directories"]),
-        ("Trustworthiness", "shield", ["Secure the site with HTTPS", "Make About Us, Contact and Policies easy to find (Lab 4)",
+        ("Trustworthiness", "shield", ["Secure the site with HTTPS", "Make About Us, Contact and Policies easy to find (Lab 3)",
                                        "Show genuine Google reviews and testimonials"]))
 cards(D, "Topic 5 · AI for SEO", "Using AI Tools for SEO — Part 1", [
     ("Define the OBJECTIVE", "Informational (posts) · Transactional (products, services) · Navigational (brand, location).\nExample: a landing page for linen shirts to rank for Harbour & Co in Singapore.", "target"),
@@ -640,14 +647,13 @@ M_cards(186, cols=2)
 M_crop(187, caption="AI cannot crawl your site — use your SEO plugin's sitemap (AIOSEO: /sitemap.xml), then submit it in Search Console.")
 M_cards(188)
 M_image(189)
-cards(D, "Topic 5 · Lab 6 setup", "Keyword → Page → Meta → Alt Text", [
+cards(D, "Topic 5 · Lab 5 setup · SEO", "Keyword → Page → Meta → Alt Text", [
     ("One keyword per page", "Two pages chasing the same phrase compete with each other.", "target"),
     ("AI estimates, you decide", "ChatGPT cannot see live search volumes — treat its numbers as guesses.", "eyecheck"),
     ("Apply in AIOSEO", "Appearance tab: Product Title + Meta Description · Optimization tab: Focus Keyphrase.", "gear"),
     ("Alt text everywhere", "Describe colour, product and setting in ≤ 125 characters.", "image")], cols=4)
-lab_block(LAB[6], shots=[(os.path.join(SHOT, "harbour-aioseo.png"), "What Done Looks Like", "A keyword-led title and description in the SERP Preview, inside the length guides.")])
 sub("5.5")
-section(D, "Topic 5 · 5.5 · Phase 3 · Get customers", "Campaigns That Measure Themselves", ["Social posts", "Newsletter", "Campaign coupon", "UTM links", "Analytics"],
+section(D, "Topic 5 · 5.5 · Phase 2 · Get customers", "Campaigns That Measure Themselves", ["Social posts", "Newsletter", "Campaign coupon", "UTM links", "Analytics"],
         sub="The Resort Linen Drop: AI writes, you approve, the numbers decide.")
 cards(D, "Topic 5 · Digital marketing", "What Each Channel Needs from the AI", [
     ("Instagram", "Product first, ≤ 150 words, 5 hashtags incl. #HarbourResortLinen, a 1080 × 1080 image with clear space.", "camera"),
@@ -661,8 +667,9 @@ table(D, "Topic 5 · Digital marketing", "UTM Tags + a Coupon = Proof of What So
        ("Coupon", "RESORT15 — 15% off four pieces, 14 days, one per customer", "Analytics > Coupons"),
        ("Test order", "Open the tagged link in a NEW private window, then buy", "Analytics > Orders, the order screen")],
       colw=[2.0, 5.3, 4.8], size=13, tipt="Verified on WooCommerce 11: an order placed via the tagged link stored utm_source = instagram.")
-lab_block(LAB[7], shots=[(os.path.join(SHOT, "harbour-social-post.png"), "The Post Rachel Approves", "templates/social-post-mockup.html — load your AI image, paste the caption, screenshot it."),
-                         (os.path.join(SHOT, "harbour-analytics-coupons.png"), "Reading the Results", "Analytics > Coupons: RESORT15 and WELCOME10 with orders and amount discounted. Click Update now if empty.")])
+lab_block(LAB[5], shots=[(os.path.join(SHOT, "harbour-aioseo.png"), "Part A Done: Search Metadata", "A keyword-led title and description in the SERP Preview, inside the length guides."),
+                         (os.path.join(SHOT, "harbour-social-post.png"), "The Post Rachel Approves", "templates/social-post-mockup.html — load your AI image, paste the caption, screenshot it."),
+                         (os.path.join(SHOT, "harbour-analytics-coupons.png"), "Reading the Results", "Your PP Task 5 screenshot — Analytics > Coupons: RESORT15 and WELCOME10 with orders and amount discounted. Click Update now if empty.")])
 
 CUR[0] = None
 # ====================================================================== CLOSE
@@ -698,12 +705,12 @@ cards(D, "We're here to help — during and after the class", "Support", [
 mark("assess")
 s = D.new(); header(D, s, "Assessment · 90 minutes", "Final Assessment")
 for i, (ic, t, d, dk) in enumerate([
-        ("camera", "Practical Performance (PP) — 75 min", "Eight tasks, one screenshot each, straight from your labs: storefront, AI product page, catalogue, checkout, refunded order, SEO panel, social post, campaign analytics. Assesses A1–A6.", False),
+        ("camera", "Practical Performance (PP) — 75 min", "Five tasks, one per topic. Each is ONE screenshot of that topic's lab result: storefront, product catalogue, checkout, refunded order, campaign analytics. Assesses A1–A6.", False),
         ("chat", "Oral Questioning (OQ) — 15 min", "Open-ended questions, 1:1 with your assessor, on K1–K7. Open book.", True)]):
     x = 0.6 + i * 6.15; card(s, x, 1.95, 5.95, 3.4, fill=CHAR if dk else WHITE); icon(s, ic, x + 0.3, 2.25, 0.6)
     text(s, x + 1.05, 2.3, 4.7, 0.5, t, 18, WHITE if dk else INK, bold=True, font=SERIF)
     text(s, x + 0.35, 3.1, 5.3, 2.1, d, 14, SOFT if dk else MUTED, lh=1.25)
-tip(D, s, "Keep your demo site as it is after Lab 7 — every PP screenshot comes from it. Submit on https://lms-tms.tertiaryinfotech.com/.", y=5.7)
+tip(D, s, "Keep your demo site as it is after Lab 5 — every PP screenshot comes from it. Submit on https://lms-tms.tertiaryinfotech.com/.", y=5.7)
 flow(D, "On assessment day", "Assessment Flow", ASSESS_FLOW, sub="Follow these five steps in order.")
 s = D.new(dark=True); header(D, s, "TRAQOM · SSG digital attendance", "Digital Attendance & TRAQOM Survey (Mandatory)")
 card(s, 0.6, 1.95, 6.0, 4.3, fill=PANEL, shadow=False); icon(s, "clipboard", 0.9, 2.25, 0.6)

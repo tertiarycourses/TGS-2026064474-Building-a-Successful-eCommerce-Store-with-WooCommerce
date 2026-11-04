@@ -33,9 +33,15 @@ V161 = ("16.1", "4 November 2026",
         "3.3 Store Policies Drafted with AI, 4.4 Customer Replies Drafted with AI, 5.4 Search Performance (SEO in the Age of AI Search) "
         "and 5.5 Campaign Performance. New sub-topic 2.4 Product Shipping Classes; teaching slides re-ordered into CP order. Learning "
         "outcomes relabelled to the CP ELOs. Labs, schedule minutes and assessment unchanged.", C.TRAINER)
-V162 = (C.VERSION.lstrip("v"), C.VERSION_DATE,
+V162 = ("16.2", "4 November 2026",
         "Topics retitled to put AI up front: 1 Overview of AI for eCommerce Store; 2 Manage Products with AI; 3 Manage Payments and "
         "Shipping with AI; 4 Manage Sales with AI; 5 Manage Store Performance with AI. Each topic still maps one-to-one to its Course "
         "Proposal LU, and the learning-unit tables keep the CP LU titles verbatim. Sub-topics, labs, schedule "
         "and assessment unchanged.", C.TRAINER)
-ROWS = PRIOR + [V16, V161, V162]
+V163 = (C.VERSION.lstrip("v"), C.VERSION_DATE,
+        "Labs streamlined to five, one per topic: Lab 1 Launch Harbour & Co (Topic 1); Lab 2 Shoot, Write and Import the "
+        "New-Season Catalogue with AI (Topic 2, former Labs 2 and 3 as Part A and Part B); Lab 3 AI Drafts the Policies (Topic 3); "
+        "Lab 4 Run a Day of Orders (Topic 4); Lab 5 Get Found, Then Launch the Resort Linen Drop (Topic 5, former Labs 6 and 7). "
+        "Every lab step is kept; each lab runs 18 minutes at the end of its topic. Practical Performance v16.3: five tasks, one "
+        "per topic, each ONE screenshot of that topic's lab result, together covering A1–A6. Oral Questioning unchanged.", C.TRAINER)
+ROWS = PRIOR + [V16, V161, V162, V163]
