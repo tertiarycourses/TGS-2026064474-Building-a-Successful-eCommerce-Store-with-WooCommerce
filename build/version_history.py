@@ -38,10 +38,16 @@ V162 = ("16.2", "4 November 2026",
         "Shipping with AI; 4 Manage Sales with AI; 5 Manage Store Performance with AI. Each topic still maps one-to-one to its Course "
         "Proposal LU, and the learning-unit tables keep the CP LU titles verbatim. Sub-topics, labs, schedule "
         "and assessment unchanged.", C.TRAINER)
-V163 = (C.VERSION.lstrip("v"), C.VERSION_DATE,
+V163 = ("16.3", "4 November 2026",
         "Labs streamlined to five, one per topic: Lab 1 Launch Harbour & Co (Topic 1); Lab 2 Shoot, Write and Import the "
         "New-Season Catalogue with AI (Topic 2, former Labs 2 and 3 as Part A and Part B); Lab 3 AI Drafts the Policies (Topic 3); "
         "Lab 4 Run a Day of Orders (Topic 4); Lab 5 Get Found, Then Launch the Resort Linen Drop (Topic 5, former Labs 6 and 7). "
         "Every lab step is kept; each lab runs 18 minutes at the end of its topic. Practical Performance v16.3: five tasks, one "
         "per topic, each ONE screenshot of that topic's lab result, together covering A1–A6. Oral Questioning unchanged.", C.TRAINER)
-ROWS = PRIOR + [V16, V161, V162, V163]
+V164 = (C.VERSION.lstrip("v"), C.VERSION_DATE,
+        "Topics retitled to match the published course page: 1 AI-Enabled eCommerce Store Setup and Content Management; "
+        "2 AI-Assisted Product Catalogue and Web Content Management; 3 Payment, Shipping and Customer Experience Optimisation; "
+        "4 AI-Powered Sales, Order and Promotion Management; 5 eCommerce Analytics and Performance Optimisation. Each topic still "
+        "maps one-to-one to its Course Proposal LU (LU titles kept verbatim). Sub-topics, labs, schedule and assessment unchanged; "
+        "the Written Assessment (Q&A) paper is retitled AI for eCommerce, and all assessment papers are re-versioned v16.4; questions unchanged.", C.TRAINER)
+ROWS = PRIOR + [V16, V161, V162, V163, V164]

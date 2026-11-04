@@ -45,3 +45,11 @@ build/source/
 build/slide_map.json
 .playwright-mcp/
 **/pushed_links.json
+
+# Course admin set (brochure build data, Assessment Summary Record, Courseware Mapping) — Drive only
+courseware/brochure/
+**/Assessment Summary Record*
+**/Courseware Mapping*
+
+# Superseded courseware versions — only the current version is published
+courseware/archive/

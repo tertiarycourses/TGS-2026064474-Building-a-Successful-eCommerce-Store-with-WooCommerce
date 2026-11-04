@@ -330,7 +330,7 @@ text(s, 7.9, 2.3, 4.6, 0.5, "Criteria for Funding", 19, WHITE, bold=True, font=S
 text(s, 7.2, 3.15, 5.3, 3.2, "Minimum 75% attendance\nBased on SSG digital attendance records.\n\nAssessed as 'Competent'\nComplete both the PP and the OQ.\n\nDigital attendance\nAM, PM and Assessment attendance must all be taken.", 14, SOFT, lh=1.2)
 ASSESS_FLOW = [("clipboard", "TRAQOM", "Scan the TRAQOM QR code on the LMS and complete the survey."),
                ("phone", "Attendance", "Take the Assessment digital attendance (SSG QR)."),
-               ("camera", "Practical Performance", "Five screenshot tasks, one per lab — 75 min, open book."),
+               ("camera", "PP Tasks", "Practical Performance: five screenshot tasks, one per lab — 75 min, open book."),
                ("chat", "Oral Questioning", "1:1 with your assessor — 15 min, open book."),
                ("send", "Submit & sign", "Upload your PP document to the LMS; sign the Assessment Summary Record.")]
 flow(D, "On assessment day", "Assessment Flow", ASSESS_FLOW, sub="Follow these five steps in order.")

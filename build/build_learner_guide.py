@@ -267,8 +267,16 @@ from docx.oxml.ns import qn
 def _shade_para(para, hexc):
     pPr = para._p.get_or_add_pPr(); shd = OxmlElement("w:shd")
     shd.set(qn("w:val"), "clear"); shd.set(qn("w:color"), "auto"); shd.set(qn("w:fill"), hexc); pPr.append(shd)
-def mono(text, dark=False):
+def _wrap(text, width=68):
+    import textwrap, re
+    out = []
     for line in text.split("\n"):
+        m = re.match(r"\s*\S.*?\s{2,}(?=\S)", line)          # "Label      value" -> hang under the value column
+        hang = " " * (m.end() if m else len(line) - len(line.lstrip()) + 2)
+        out += textwrap.wrap(line, width, subsequent_indent=hang, break_long_words=False, break_on_hyphens=False) or [line]
+    return out
+def mono(text, dark=False):
+    for line in _wrap(text):
         para = doc.add_paragraph(); para.paragraph_format.space_after = Pt(0)
         _shade_para(para, "2B2924" if dark else "F3F1EB")
         r = para.add_run(line if line else " "); r.font.name = "Consolas"; r.font.size = Pt(9); r.font.color.rgb = CODEFG if dark else INK

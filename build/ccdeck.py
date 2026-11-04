@@ -258,7 +258,8 @@ def section(D, label, title, items, sub=None, nums=None):
     circle(s, -1.7, 5.0, 4.4, ACC)
     tw = 6.2 if nums else 7.9
     text(s, 0.9, 2.0, tw - 0.3, 0.5, _case(label.upper()), 18, ACC, bold=True, autofit=False)
-    text(s, 0.85, 2.55, tw, 2.2, title, 40 if not nums else 36, WHITE, bold=True, font=SERIF, cw=0.52, lh=1.04)
+    long_ = len(title) > 40                          # v16.4 topic titles run to ~55 characters
+    text(s, 0.85, 2.55, tw, 2.2, title, 40 if not nums else (30 if long_ else 36), WHITE, bold=True, font=SERIF, cw=0.52, lh=1.04)
     if sub: text(s, 0.9, 4.3 if nums else 4.75, tw - 0.3, 0.65 if nums else 0.9, sub, 15, SOFT, minpt=12)
     n = len(items); rowh = (0.56 if n <= 6 else 0.46) if not nums else (0.62 if n <= 5 else 0.52)
     ph = 0.45 + n * rowh

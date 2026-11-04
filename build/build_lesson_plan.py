@@ -50,6 +50,8 @@ def grid(header, rows, widths, size=9.5, fills=None):
     t = doc.add_table(rows=0, cols=len(header)); t.style = "Table Grid"; t.alignment = WD_TABLE_ALIGNMENT.CENTER
     hc = t.add_row().cells
     for i, h in enumerate(header): set_cell(hc[i], h, bold=True, size=size + 0.5, color=WHITE, fill=HEADER_FILL)
+    for c in hc:                                    # never strand a header row at a page foot
+        for para in c.paragraphs: para.paragraph_format.keep_with_next = True
     for k, r in enumerate(rows):
         cells = t.add_row().cells
         for i, v in enumerate(r): set_cell(cells[i], str(v), bold=(i == 0), size=size, fill=(fills[k] if fills else None))
@@ -120,7 +122,7 @@ H(f"Day 1 — {C.DAY_THEMES[1]}", 2)
 rows, fills = [], []
 for a, b, m, k, t, lu in C.SCHEDULE[1]:
     rows.append((f"{a}–{b}", f"{m} min", t, lu or "—", slides_for(t, k))); fills.append(KIND_FILL.get(k))
-grid(["Time", "Duration", "Topic / Activity", "LU", "Resources"], rows, [1.0, 0.6, 3.5, 0.5, 1.2], size=8.5, fills=fills)
+grid(["Time", "Duration", "Topic / Activity", "LU", "Resources"], rows, [0.95, 0.75, 3.35, 0.5, 1.25], size=8.5, fills=fills)
 p = doc.add_paragraph(); r = p.add_run(
     f"Day 1 training time: {cr + pp + asm} minutes (8 hours), excluding the 1-hour lunch. Classroom Facilitation {cr} min · "
     f"Practical/Practicum {pp} min · Assessment {asm} min.")
