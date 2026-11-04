@@ -26,11 +26,16 @@ V16 = ("16.0", "4 November 2026",
        "in a docker sandbox (docker/). Deck redesigned in the 'Agentic AI Applications with Claude Code' house design. Schedule re-timed to the "
        "Course Proposal (each LU 60 min classroom + 18 min hands-on). Practical Performance updated to v16.1: eight screenshot tasks, one per lab "
        "outcome; Oral Questioning unchanged.", C.TRAINER)
-V161 = (C.VERSION.lstrip("v"), C.VERSION_DATE,
+V161 = ("16.1", "4 November 2026",
         "Topics restructured to the approved Course Proposal (CA-WSQ-2020-002216-v3): five topics, one per Learning Unit, titled as the CP "
         "LUs, each with its CP ELO (ELO1, ELO2a/ELO2b, ELO3, ELO4, ELO5) and the CP topic list as numbered sub-topics (1.2–1.4, 2.1–2.10, "
         "3.1–3.2, 4.1–4.3, 5.1–5.3). The Generative-AI content is kept as added sub-topics: 1.1 Generative AI Tools for WooCommerce, "
         "3.3 Store Policies Drafted with AI, 4.4 Customer Replies Drafted with AI, 5.4 Search Performance (SEO in the Age of AI Search) "
         "and 5.5 Campaign Performance. New sub-topic 2.4 Product Shipping Classes; teaching slides re-ordered into CP order. Learning "
         "outcomes relabelled to the CP ELOs. Labs, schedule minutes and assessment unchanged.", C.TRAINER)
-ROWS = PRIOR + [V16, V161]
+V162 = (C.VERSION.lstrip("v"), C.VERSION_DATE,
+        "Topics retitled to put AI up front: 1 Overview of AI for eCommerce Store; 2 Manage Products with AI; 3 Manage Payments and "
+        "Shipping with AI; 4 Manage Sales with AI; 5 Manage Store Performance with AI. Each topic still maps one-to-one to its Course "
+        "Proposal LU, and the learning-unit tables keep the CP LU titles verbatim. Sub-topics, labs, schedule "
+        "and assessment unchanged.", C.TRAINER)
+ROWS = PRIOR + [V16, V161, V162]

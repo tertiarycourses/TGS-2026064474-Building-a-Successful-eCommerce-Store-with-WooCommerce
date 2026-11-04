@@ -1,12 +1,13 @@
 """
-SINGLE SOURCE OF TRUTH — AI for eCommerce (TGS-2026064474), v16.1.
+SINGLE SOURCE OF TRUTH — AI for eCommerce (TGS-2026064474), v16.2.
 
 TSC: RET-CIE-4002-1.1 Content Management System Utilisation (Retail, Level 4).
 Approved Course Proposal: CA-WSQ-2020-002216-v3 — 1 day, 8 h: Classroom 300 min (5 LUs x 60),
 Practical 90 min (5 LUs x 18), Assessment 90 min (PP 75 + OQ 15).
 
-v16.1 follows the Course Proposal structure: five topics, one per Learning Unit, titled as the CP LUs, each
-with the CP topic list as its sub-topics (plus the Generative-AI sub-topics this course adds) and its CP ELO.
+v16.1 follows the Course Proposal structure: five topics, one per Learning Unit, each with its CP ELO and
+the CP topic list as its sub-topics (plus the Generative-AI sub-topics this course adds). LU tables keep the CP LU titles
+verbatim; v16.2 gives each topic an AI-forward title (Topic 1 Overview of AI for eCommerce Store, ...).
 Teaching content comes from the trainer-merged master deck (build/source/AI for eCommerce - Merged.pptx).
 Seven connected labs run one storyline: Harbour & Co, a Singapore fashion label, set up with GenAI
 (Labs 1-5) -> found in search (Lab 6) -> marketed (Lab 7).
@@ -20,7 +21,7 @@ Every artifact reads from this module + data_labs.py + mock_data.py:
 TITLE        = "AI for eCommerce"
 SHORT_TITLE  = "AI for eCommerce"
 COURSE_CODE  = "TGS-2026064474"
-VERSION      = "v16.1"
+VERSION      = "v16.2"
 VERSION_DATE = "4 November 2026"
 ORG          = "Tertiary Infotech Academy Pte Ltd"
 UEN          = "UEN: 201200696W"
@@ -124,7 +125,7 @@ def _st(n, title, ai, concepts, cp=True, labs=()):
     return dict(n=n, title=title, ai=ai, concepts=concepts, cp=cp, labs=list(labs))
 
 TOPICS = [
-    dict(num=1, code="01", lu="LU1", elo="ELO1", codes="A1, K1", title="Overview of WooCommerce CMS",
+    dict(num=1, code="01", lu="LU1", elo="ELO1", codes="A1, K1", title="Overview of AI for eCommerce Store",
          short="Set up the store",
          pitch="Install WooCommerce, price in S$ with 9% GST, and let AI design the homepage.",
          subtopics=[
@@ -152,7 +153,7 @@ TOPICS = [
                 ("Roles as policy", "An Administrator changes settings; a Shop manager runs products, orders and coupons. That split is your content-management policy.")],
                 labs=[1]),
          ]),
-    dict(num=2, code="02", lu="LU2", elo="ELO2a, ELO2b", codes="A6, K2, A4, K4", title="Manage Products on WooCommerce Store",
+    dict(num=2, code="02", lu="LU2", elo="ELO2a, ELO2b", codes="A6, K2, A4, K4", title="Manage Products with AI",
          short="Build the catalogue",
          pitch="Shoot, write and import the new-season catalogue. AI drafts it; you check every fact.",
          subtopics=[
@@ -196,7 +197,7 @@ TOPICS = [
                 ("Cart and Checkout blocks", "The block-based cart and checkout that new stores use by default.")],
                 labs=[3]),
          ]),
-    dict(num=3, code="03", lu="LU3", elo="ELO3", codes="A3, K3", title="Manage Payments and Shipping",
+    dict(num=3, code="03", lu="LU3", elo="ELO3", codes="A3, K3", title="Manage Payments and Shipping with AI",
          short="Open the checkout",
          pitch="Give customers the checkout they expect, and the policies that back it up.",
          subtopics=[
@@ -215,7 +216,7 @@ TOPICS = [
                 ("Not legal advice", "The owner reviews and signs off every policy before it is published.")],
                 cp=False, labs=[4]),
          ]),
-    dict(num=4, code="04", lu="LU4", elo="ELO4", codes="A5, K5", title="Manage Sales on WooCommerce Store",
+    dict(num=4, code="04", lu="LU4", elo="ELO4", codes="A5, K5", title="Manage Sales with AI",
          short="Run the day's orders",
          pitch="Take the order, fix the problem, keep the customer.",
          subtopics=[
@@ -236,7 +237,7 @@ TOPICS = [
                 ("Send from the order", "Order notes > Note to customer emails the reply and keeps it on the record.")],
                 cp=False, labs=[5]),
          ]),
-    dict(num=5, code="05", lu="LU5", elo="ELO5", codes="A2, K6, K7", title="Manage WooCommerce Performance",
+    dict(num=5, code="05", lu="LU5", elo="ELO5", codes="A2, K6, K7", title="Manage Store Performance with AI",
          short="Prove what sells",
          pitch="Read the reports, get found in AI search, and run a campaign that tracks itself.",
          subtopics=[

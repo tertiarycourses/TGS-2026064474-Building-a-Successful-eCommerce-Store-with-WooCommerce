@@ -46,11 +46,11 @@ Five topics, one per Course Proposal learning unit. The sub-topics follow the CP
 
 | Topic | Sub-topics | Labs (each in its own folder) |
 |---|---|---|
-| **1 · Overview of WooCommerce CMS**<br>LU1 · ELO1 | 1.1 Generative AI Tools for WooCommerce ✦ · 1.2 Setup WooCommerce CMS · 1.3 Configure WooCommerce Themes · 1.4 WooCommerce Settings and Options | [Lab 1 — Launch Harbour & Co — WooCommerce Plus an AI-Designed Homepage](labs/lab-01-launch-harbour-and-co/) |
-| **2 · Manage Products on WooCommerce Store**<br>LU2 · ELO2a, ELO2b | 2.1 Adding and Managing Products · 2.2 Adding Product Images and Galleries · 2.3 Variable Product · 2.4 Product Shipping Classes · 2.5 Managing Product Categories, Tags and Attributes · 2.6 Digital/Downloadable Product Handling · 2.7 Set up Related Products, Up-Sells and Cross-Sells · 2.8 Product CSV Importer and Exporter · 2.9 WooCommerce Customizer · 2.10 WooCommerce Blocks | [Lab 2 — Shoot and Write a Product with AI](labs/lab-02-ai-product-photos-and-copy/) · [Lab 3 — Let AI Build the New-Season Catalogue](labs/lab-03-ai-builds-the-catalogue/) |
-| **3 · Manage Payments and Shipping**<br>LU3 · ELO3 | 3.1 Payment Methods · 3.2 Shipping Options · 3.3 Store Policies Drafted with AI ✦ | [Lab 4 — AI Drafts the Policies, You Switch On Payments and Shipping](labs/lab-04-ai-policies-payments-shipping/) |
-| **4 · Manage Sales on WooCommerce Store**<br>LU4 · ELO4 | 4.1 Manage Orders and Issues · 4.2 Manage Refund · 4.3 Manage Coupon and Promotion · 4.4 Customer Replies Drafted with AI ✦ | [Lab 5 — Run a Day of Orders — Refund, Restock, Reply with AI](labs/lab-05-orders-refunds-ai-replies/) |
-| **5 · Manage WooCommerce Performance**<br>LU5 · ELO5 | 5.1 Sales Reports · 5.2 Dashboard Widgets · 5.3 Google Analytics Integration · 5.4 Search Performance: SEO in the Age of AI Search ✦ · 5.5 Campaign Performance: AI Marketing That Measures Itself ✦ | [Lab 6 — Get Found — AI Writes the SEO, You Approve It](labs/lab-06-ai-seo/) · [Lab 7 — Launch the Resort Linen Drop — Social, Newsletter, Results](labs/lab-07-ai-digital-marketing/) |
+| **1 · Overview of AI for eCommerce Store**<br>LU1 Overview of WooCommerce CMS · ELO1 | 1.1 Generative AI Tools for WooCommerce ✦ · 1.2 Setup WooCommerce CMS · 1.3 Configure WooCommerce Themes · 1.4 WooCommerce Settings and Options | [Lab 1 — Launch Harbour & Co — WooCommerce Plus an AI-Designed Homepage](labs/lab-01-launch-harbour-and-co/) |
+| **2 · Manage Products with AI**<br>LU2 Manage Products on WooCommerce Store · ELO2a, ELO2b | 2.1 Adding and Managing Products · 2.2 Adding Product Images and Galleries · 2.3 Variable Product · 2.4 Product Shipping Classes · 2.5 Managing Product Categories, Tags and Attributes · 2.6 Digital/Downloadable Product Handling · 2.7 Set up Related Products, Up-Sells and Cross-Sells · 2.8 Product CSV Importer and Exporter · 2.9 WooCommerce Customizer · 2.10 WooCommerce Blocks | [Lab 2 — Shoot and Write a Product with AI](labs/lab-02-ai-product-photos-and-copy/) · [Lab 3 — Let AI Build the New-Season Catalogue](labs/lab-03-ai-builds-the-catalogue/) |
+| **3 · Manage Payments and Shipping with AI**<br>LU3 Manage Payments and Shipping · ELO3 | 3.1 Payment Methods · 3.2 Shipping Options · 3.3 Store Policies Drafted with AI ✦ | [Lab 4 — AI Drafts the Policies, You Switch On Payments and Shipping](labs/lab-04-ai-policies-payments-shipping/) |
+| **4 · Manage Sales with AI**<br>LU4 Manage Sales on WooCommerce Store · ELO4 | 4.1 Manage Orders and Issues · 4.2 Manage Refund · 4.3 Manage Coupon and Promotion · 4.4 Customer Replies Drafted with AI ✦ | [Lab 5 — Run a Day of Orders — Refund, Restock, Reply with AI](labs/lab-05-orders-refunds-ai-replies/) |
+| **5 · Manage Store Performance with AI**<br>LU5 Manage WooCommerce Performance · ELO5 | 5.1 Sales Reports · 5.2 Dashboard Widgets · 5.3 Google Analytics Integration · 5.4 Search Performance: SEO in the Age of AI Search ✦ · 5.5 Campaign Performance: AI Marketing That Measures Itself ✦ | [Lab 6 — Get Found — AI Writes the SEO, You Approve It](labs/lab-06-ai-seo/) · [Lab 7 — Launch the Resort Linen Drop — Social, Newsletter, Results](labs/lab-07-ai-digital-marketing/) |
 
 The labs run as one storyline: **set up the store with GenAI** (Labs 1–5) → **get found** (Lab 6) → **get customers** (Lab 7). Every lab folder holds:
 
@@ -120,7 +120,7 @@ The confidential `assessment/` folder (question papers and answer keys), the Fac
 | **Duration** | 1 day · 8 hours (9:30 am – 6:30 pm, 1-hour lunch) |
 | **Assessment** | Practical Performance 75 min (eight screenshots of your own lab work) + Oral Questioning 15 min |
 | **Mode** | Classroom, instructor-led, hands-on |
-| **Version** | Courseware v16.1 · 4 November 2026 |
+| **Version** | Courseware v16.2 · 4 November 2026 |
 | **Training provider** | Tertiary Infotech Academy Pte Ltd (UEN 201200696W) |
 
 **Funding** — SkillsFuture-funded (up to 70%). Check eligibility and the latest fees on the [course page](https://www.tertiarycourses.com.sg/casl-ai-for-ecommerce.html).
@@ -137,7 +137,7 @@ bash build/build_courseware.sh
 
 | Artifact | File |
 |---|---|
-| Trainer slide deck (244 slides) | [courseware/AI for eCommerce-v16.1.pptx](courseware/AI%20for%20eCommerce-v16.1.pptx) · [PDF](courseware/AI%20for%20eCommerce-v16.1.pdf) |
+| Trainer slide deck (244 slides) | [courseware/AI for eCommerce-v16.2.pptx](courseware/AI%20for%20eCommerce-v16.2.pptx) · [PDF](courseware/AI%20for%20eCommerce-v16.2.pdf) |
 | Lesson Plan | [courseware/LP-AI for eCommerce.docx](courseware/LP-AI%20for%20eCommerce.docx) · [PDF](courseware/LP-AI%20for%20eCommerce.pdf) |
 | Learner Guide | [courseware/LG-AI for eCommerce.docx](courseware/LG-AI%20for%20eCommerce.docx) · [PDF](courseware/LG-AI%20for%20eCommerce.pdf) · [Markdown](LG-AI%20for%20eCommerce.md) |
 

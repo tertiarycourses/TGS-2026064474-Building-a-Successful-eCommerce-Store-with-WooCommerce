@@ -1,6 +1,6 @@
 # AI for eCommerce — Learner Guide
 
-**WSQ Course Code:** TGS-2026064474  |  **Conducted by:** Tertiary Infotech Academy Pte Ltd (UEN 201200696W)  |  **Version v16.1 · 4 November 2026**
+**WSQ Course Code:** TGS-2026064474  |  **Conducted by:** Tertiary Infotech Academy Pte Ltd (UEN 201200696W)  |  **Version v16.2 · 4 November 2026**
 
 ## Contents
 
@@ -10,7 +10,7 @@
 - [How This Course Is Assessed](#how-this-course-is-assessed)
 - [Skills Framework Mapping](#skills-framework-mapping)
 - [Before You Start — Setting Up for the Hands-On Labs](#before-you-start--setting-up-for-the-hands-on-labs)
-- [Topic 01 — Overview of WooCommerce CMS  (LU1 · ELO1 · A1, K1)](#topic-01--overview-of-woocommerce-cms--lu1--elo1--a1-k1)
+- [Topic 01 — Overview of AI for eCommerce Store  (LU1 · ELO1 · A1, K1)](#topic-01--overview-of-ai-for-ecommerce-store--lu1--elo1--a1-k1)
   - [1.1 Generative AI Tools for WooCommerce](#11-generative-ai-tools-for-woocommerce)
   - [1.2 Setup WooCommerce CMS](#12-setup-woocommerce-cms)
   - [1.3 Configure WooCommerce Themes](#13-configure-woocommerce-themes)
@@ -18,7 +18,7 @@
   - [Key Concepts for Lab 1](#key-concepts-for-lab-1)
   - [Lab 1 — Launch Harbour & Co — WooCommerce Plus an AI-Designed Homepage](#lab-1--launch-harbour--co--woocommerce-plus-an-ai-designed-homepage)
   - [Activity — Discussion — Content Management Policies for Your Store  (15 minutes)](#activity--discussion--content-management-policies-for-your-store--15-minutes)
-- [Topic 02 — Manage Products on WooCommerce Store  (LU2 · ELO2a, ELO2b · A6, K2, A4, K4)](#topic-02--manage-products-on-woocommerce-store--lu2--elo2a-elo2b--a6-k2-a4-k4)
+- [Topic 02 — Manage Products with AI  (LU2 · ELO2a, ELO2b · A6, K2, A4, K4)](#topic-02--manage-products-with-ai--lu2--elo2a-elo2b--a6-k2-a4-k4)
   - [2.1 Adding and Managing Products](#21-adding-and-managing-products)
   - [2.2 Adding Product Images and Galleries](#22-adding-product-images-and-galleries)
   - [Key Concepts for Lab 2](#key-concepts-for-lab-2)
@@ -33,21 +33,21 @@
   - [2.10 WooCommerce Blocks](#210-woocommerce-blocks)
   - [Key Concepts for Lab 3](#key-concepts-for-lab-3)
   - [Lab 3 — Let AI Build the New-Season Catalogue](#lab-3--let-ai-build-the-new-season-catalogue)
-- [Topic 03 — Manage Payments and Shipping  (LU3 · ELO3 · A3, K3)](#topic-03--manage-payments-and-shipping--lu3--elo3--a3-k3)
+- [Topic 03 — Manage Payments and Shipping with AI  (LU3 · ELO3 · A3, K3)](#topic-03--manage-payments-and-shipping-with-ai--lu3--elo3--a3-k3)
   - [3.1 Payment Methods](#31-payment-methods)
   - [3.2 Shipping Options](#32-shipping-options)
   - [3.3 Store Policies Drafted with AI](#33-store-policies-drafted-with-ai)
   - [Key Concepts for Lab 4](#key-concepts-for-lab-4)
   - [Lab 4 — AI Drafts the Policies, You Switch On Payments and Shipping](#lab-4--ai-drafts-the-policies-you-switch-on-payments-and-shipping)
   - [Activity — Discussion — Recommend Payment and Shipping for Customer Experience  (15 minutes)](#activity--discussion--recommend-payment-and-shipping-for-customer-experience--15-minutes)
-- [Topic 04 — Manage Sales on WooCommerce Store  (LU4 · ELO4 · A5, K5)](#topic-04--manage-sales-on-woocommerce-store--lu4--elo4--a5-k5)
+- [Topic 04 — Manage Sales with AI  (LU4 · ELO4 · A5, K5)](#topic-04--manage-sales-with-ai--lu4--elo4--a5-k5)
   - [4.1 Manage Orders and Issues](#41-manage-orders-and-issues)
   - [4.2 Manage Refund](#42-manage-refund)
   - [4.3 Manage Coupon and Promotion](#43-manage-coupon-and-promotion)
   - [4.4 Customer Replies Drafted with AI](#44-customer-replies-drafted-with-ai)
   - [Key Concepts for Lab 5](#key-concepts-for-lab-5)
   - [Lab 5 — Run a Day of Orders — Refund, Restock, Reply with AI](#lab-5--run-a-day-of-orders--refund-restock-reply-with-ai)
-- [Topic 05 — Manage WooCommerce Performance  (LU5 · ELO5 · A2, K6, K7)](#topic-05--manage-woocommerce-performance--lu5--elo5--a2-k6-k7)
+- [Topic 05 — Manage Store Performance with AI  (LU5 · ELO5 · A2, K6, K7)](#topic-05--manage-store-performance-with-ai--lu5--elo5--a2-k6-k7)
   - [5.1 Sales Reports](#51-sales-reports)
   - [5.2 Dashboard Widgets](#52-dashboard-widgets)
   - [5.3 Google Analytics Integration](#53-google-analytics-integration)
@@ -92,11 +92,11 @@ The course has five topics, one for each learning unit of the approved Course Pr
 
 | Topic | Sub-topics | Labs |
 |---|---|---|
-| Topic 1 — Overview of WooCommerce CMS (LU1 · ELO1) | 1.1 Generative AI Tools for WooCommerce; 1.2 Setup WooCommerce CMS; 1.3 Configure WooCommerce Themes; 1.4 WooCommerce Settings and Options | Lab 1 |
-| Topic 2 — Manage Products on WooCommerce Store (LU2 · ELO2a, ELO2b) | 2.1 Adding and Managing Products; 2.2 Adding Product Images and Galleries; 2.3 Variable Product; 2.4 Product Shipping Classes; 2.5 Managing Product Categories, Tags and Attributes; 2.6 Digital/Downloadable Product Handling; 2.7 Set up Related Products, Up-Sells and Cross-Sells; 2.8 Product CSV Importer and Exporter; 2.9 WooCommerce Customizer; 2.10 WooCommerce Blocks | Lab 2, Lab 3 |
-| Topic 3 — Manage Payments and Shipping (LU3 · ELO3) | 3.1 Payment Methods; 3.2 Shipping Options; 3.3 Store Policies Drafted with AI | Lab 4 |
-| Topic 4 — Manage Sales on WooCommerce Store (LU4 · ELO4) | 4.1 Manage Orders and Issues; 4.2 Manage Refund; 4.3 Manage Coupon and Promotion; 4.4 Customer Replies Drafted with AI | Lab 5 |
-| Topic 5 — Manage WooCommerce Performance (LU5 · ELO5) | 5.1 Sales Reports; 5.2 Dashboard Widgets; 5.3 Google Analytics Integration; 5.4 Search Performance: SEO in the Age of AI Search; 5.5 Campaign Performance: AI Marketing That Measures Itself | Lab 6, Lab 7 |
+| Topic 1 — Overview of AI for eCommerce Store (LU1 · ELO1) | 1.1 Generative AI Tools for WooCommerce; 1.2 Setup WooCommerce CMS; 1.3 Configure WooCommerce Themes; 1.4 WooCommerce Settings and Options | Lab 1 |
+| Topic 2 — Manage Products with AI (LU2 · ELO2a, ELO2b) | 2.1 Adding and Managing Products; 2.2 Adding Product Images and Galleries; 2.3 Variable Product; 2.4 Product Shipping Classes; 2.5 Managing Product Categories, Tags and Attributes; 2.6 Digital/Downloadable Product Handling; 2.7 Set up Related Products, Up-Sells and Cross-Sells; 2.8 Product CSV Importer and Exporter; 2.9 WooCommerce Customizer; 2.10 WooCommerce Blocks | Lab 2, Lab 3 |
+| Topic 3 — Manage Payments and Shipping with AI (LU3 · ELO3) | 3.1 Payment Methods; 3.2 Shipping Options; 3.3 Store Policies Drafted with AI | Lab 4 |
+| Topic 4 — Manage Sales with AI (LU4 · ELO4) | 4.1 Manage Orders and Issues; 4.2 Manage Refund; 4.3 Manage Coupon and Promotion; 4.4 Customer Replies Drafted with AI | Lab 5 |
+| Topic 5 — Manage Store Performance with AI (LU5 · ELO5) | 5.1 Sales Reports; 5.2 Dashboard Widgets; 5.3 Google Analytics Integration; 5.4 Search Performance: SEO in the Age of AI Search; 5.5 Campaign Performance: AI Marketing That Measures Itself | Lab 6, Lab 7 |
 
 
 ## How This Course Is Assessed
@@ -231,7 +231,7 @@ Must never   Claim "100% sustainable", "eco-friendly" or medical/cooling benefit
 > **Note:** Every AI answer is a draft. Policies, prices and claims on a real store are your responsibility — the owner signs them off.
 
 
-## Topic 01 — Overview of WooCommerce CMS  (LU1 · ELO1 · A1, K1)
+## Topic 01 — Overview of AI for eCommerce Store  (LU1 · ELO1 · A1, K1)
 
 Install WooCommerce, price in S$ with 9% GST, and let AI design the homepage.
 
@@ -509,7 +509,7 @@ A short policy statement: the roles, the content guidelines, and how adherence i
 > **Note:** Write your answer down. The same reasoning is what the Oral Questioning asks you to show for K1.
 
 
-## Topic 02 — Manage Products on WooCommerce Store  (LU2 · ELO2a, ELO2b · A6, K2, A4, K4)
+## Topic 02 — Manage Products with AI  (LU2 · ELO2a, ELO2b · A6, K2, A4, K4)
 
 Shoot, write and import the new-season catalogue. AI drafts it; you check every fact.
 
@@ -942,7 +942,7 @@ Add the starter images to the nine imported products and ask ChatGPT to write a 
 > **Note:** PP Task 3: ONE screenshot of Products > All Products showing the variable product (with its price range) and the CSV-imported products in parent > child categories.
 
 
-## Topic 03 — Manage Payments and Shipping  (LU3 · ELO3 · A3, K3)
+## Topic 03 — Manage Payments and Shipping with AI  (LU3 · ELO3 · A3, K3)
 
 Give customers the checkout they expect, and the policies that back it up.
 
@@ -1167,7 +1167,7 @@ A recommended payment and shipping configuration with the customer-experience re
 > **Note:** Write your answer down. The same reasoning is what the Oral Questioning asks you to show for K3.
 
 
-## Topic 04 — Manage Sales on WooCommerce Store  (LU4 · ELO4 · A5, K5)
+## Topic 04 — Manage Sales with AI  (LU4 · ELO4 · A5, K5)
 
 Take the order, fix the problem, keep the customer.
 
@@ -1374,7 +1374,7 @@ Ask ChatGPT for a polite 'back in stock soon' message, then set the Classic Deni
 > **Note:** PP Task 5: ONE screenshot of the order's edit page (WooCommerce > Orders) showing the coupon, the refund and the order notes.
 
 
-## Topic 05 — Manage WooCommerce Performance  (LU5 · ELO5 · A2, K6, K7)
+## Topic 05 — Manage Store Performance with AI  (LU5 · ELO5 · A2, K6, K7)
 
 Read the reports, get found in AI search, and run a campaign that tracks itself.
 

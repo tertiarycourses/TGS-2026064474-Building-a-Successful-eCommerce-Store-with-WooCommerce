@@ -239,10 +239,11 @@ table(D, "What this course develops", "TSC Knowledge — Assessed by Oral Questi
 cards(D, "What you'll achieve · Course Proposal ELOs", "Learning Outcomes", [
     (lo.split(":")[0] + " · " + C.LO_SHORT[i], lo.split(": ", 1)[1], ["shield", "pen", "layers", "truck", "alert", "chart"][i])
     for i, lo in enumerate(C.LEARNING_OUTCOMES)], cols=3, desc_pt=13, sub="Terminal Learning Outcome — " + C.TLO)
-table(D, "Approved Course Proposal", "Learning Units, Topics and Labs", ["LU", "Topic = learning unit", "ELO", "Labs", "TSC"],
-      [(u["lu"], f"Topic {u['topics'][0]} · {u['title']}", u["elo"], ", ".join(f"Lab {l}" for l in u["labs"]), ", ".join(u["codes"])) for u in C.LUS] +
-      [("Assess", "Practical Performance 75 min + Oral Questioning 15 min", "All", "PP tasks 1–8", "A1–A6 · K1–K7")],
-      colw=[0.9, 5.2, 1.6, 1.6, 2.8], size=13, sub="Each LU: 60 min classroom + 18 min hands-on, per the approved Course Proposal.")
+table(D, "Approved Course Proposal", "Learning Units, Topics and Labs", ["Learning unit (Course Proposal)", "Topic", "ELO", "Labs", "TSC"],
+      [(f"{u['lu']} · {u['title']}", f"{u['topics'][0]} · {C.TOPICS[u['topics'][0] - 1]['title']}", u["elo"],
+        ", ".join(f"Lab {l}" for l in u["labs"]), ", ".join(u["codes"])) for u in C.LUS] +
+      [("Assessment", "Practical Performance 75 min + Oral Questioning 15 min", "All", "PP 1–8", "A1–A6 · K1–K7")],
+      colw=[4.1, 3.9, 1.3, 1.2, 1.6], size=12, sub="Each LU: 60 min classroom + 18 min hands-on, per the approved Course Proposal.")
 s = D.new(); header(D, s, "Five topics · five learning units · seven labs", "Course Outline")
 _hs = [0.72, 1.34, 0.64, 0.72, 0.9]; y = 1.7
 for i, tp in enumerate(C.TOPICS):

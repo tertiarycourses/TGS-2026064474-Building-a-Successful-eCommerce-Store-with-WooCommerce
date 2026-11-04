@@ -84,9 +84,10 @@ doc.add_paragraph()
 grid(["Code", "Knowledge (assessed by Oral Questioning)"], C.KNOWLEDGE, [0.7, 6.0])
 
 H("Learning Units (approved Course Proposal)", 1)
-grid(["LU", "Learning unit = Topic", "ELO", "Labs", "TSC", "Classroom", "Hands-on"],
-     [(u["lu"], f"Topic {u['topics'][0]} — {u['title']}", u["elo"], ", ".join(str(l) for l in u["labs"]),
-       ", ".join(u["codes"]), "60 min", "18 min") for u in C.LUS], [0.45, 2.15, 0.75, 0.5, 1.1, 0.95, 0.85], size=9)
+grid(["LU", "Learning unit (CP)", "Topic", "ELO", "Labs", "TSC", "Minutes"],
+     [(u["lu"], u["title"], f"{u['topics'][0]} — {C.TOPICS[u['topics'][0] - 1]['title']}", u["elo"],
+       ", ".join(str(l) for l in u["labs"]), ", ".join(u["codes"]), "60 + 18") for u in C.LUS],
+     [0.45, 1.6, 1.55, 0.75, 0.5, 1.05, 0.85], size=9)
 p = doc.add_paragraph(); r = p.add_run(
     "Each LU's 60 classroom minutes include its topic time plus its share of the welcome, attendance, briefing and tea-break "
     "time (85 min across the day). The 18 hands-on minutes per LU are exactly the lab rows below; the build asserts both.")
